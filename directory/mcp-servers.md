@@ -115,6 +115,7 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 - [Scout MCP](https://scout.hugen.tokyo/.well-known/x402) — Multi-source search across code, academic, social, community platforms. From $0.01 USDC on Base. ([Source](https://github.com/bartonguestier1725-collab/scout-mcp))
 - [TweetClaw](https://xquik.com/mcp) — Real-time X (Twitter) data. 7 pay-per-use endpoints via x402. ([GitHub](https://github.com/Xquik-dev/tweetclaw)) ([npm](https://www.npmjs.com/package/@xquik/tweetclaw))
 - [Agent Evidence API](https://agent-evidence.thx93.dev/v1/evidence) — MCP server and HTTP API for cited web evidence: `initialize` and `tools/list` are free, and each $0.01 USDC x402 call on Base returns source-grounded passages that support, contradict or fail to settle a claim, with source URL, retrieval time and content hash for every excerpt, and no charge when no source is retrieved. ([MCP](https://agent-evidence.thx93.dev/mcp)) ([GitHub](https://github.com/Thx93/agent-evidence-api))
+- [ClawFetch MCP](https://www.npmjs.com/package/@clawfetch/mcp) — 11-tool stdio MCP server over the ClawFetch x402 API: URL to Markdown, JS render, 17 structured extractors, document parsing, multi-source research, domain check and suggest, company enrichment; pays USDC on Base from the caller's wallet. `npx @clawfetch/mcp`. ([GitHub](https://github.com/clawfetch/clawfetch-mcp))
 
 ---
 
