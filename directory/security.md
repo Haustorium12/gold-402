@@ -76,6 +76,7 @@ Security tools, spending controls, audit resources, and best practices for x402 
 
 ---
 - [x402 Trust](https://x402-trust.com/.well-known/x402) — Autonomous trust and reliability scoring for every publicly listed x402 endpoint, derived from continuous live probing and on-chain USDC settlement. Live report via POST /v1/x402-trust, free preview via GET /v1/x402-trust-preview.
+- [x402 Web3 & Financial Security Gateway](https://x402-web3-fin-gateway.vercel.app/.well-known/x402) — Deterministic multichain address checksum and burn-trap validation, raw EVM calldata and EIP-712 typed-data risk auditing, and live Base and Solana token honeypot and liquidity scanning via x402 on Base mainnet for $0.01 to $0.02 USDC per call, settling only after handler success. ([OpenAPI](https://x402-web3-fin-gateway.vercel.app/openapi.json))
 
 ## Compliance & Sanctions
 
