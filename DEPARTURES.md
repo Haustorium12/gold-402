@@ -88,6 +88,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [CentRake](https://centrake.biz) — Universal calculator with 3-layer self-correcting verification. 5-tier dynamic pricing: $0.01 basic solve to $0.15 AI action plans. 438+ problem categories. Free for humans, paid for AI agents.
 - [Smart Event Scraper](https://smart-event-scraper-agent.onrender.com/.well-known/x402) — Aggregates events from Eventbrite, Meetup, AllEvents, District, EventsEye, and ConferenceAlerts into one standardized dataset. `POST /api/scrape-events {"search_query":"developer conference","category":"tech","location":"New York","limit":5}` — $0.01-$2.00 USDC on Base, price scales with requested result volume. ([OpenAPI](https://smart-event-scraper-agent.onrender.com/openapi.json)) ([llms.txt](https://smart-event-scraper-agent.onrender.com/llms.txt))
 - [Video Download AI](https://video-download.ai/.well-known/x402) — Downloads authorized public media URLs as MP4 video or MP3 audio with duration-based pricing from $0.0005 per started minute, paid in USDC on Base via x402 v2. ([OpenAPI](https://video-download.ai/openapi.json)) ([llms.txt](https://video-download.ai/llms.txt))
+- [BlinkCodes](https://blinkcodes.com/api/v1) — Storefront selling real-world digital goods to agents: gift card codes (Steam, Razer Gold, PSN, Apple), game top-ups, travel eSIMs, and rentable phone numbers for SMS. `POST /api/v1/buy {"email":"you@example.com","product_type":"giftcard","product_id":187,"item_id":1195}` answers 402 priced per catalog item; replay with `X-PAYMENT` delivers the code. From $0.10 USDC on Base via CDP facilitator. ([llms.txt](https://blinkcodes.com/llms.txt)) ([OpenAPI](https://blinkcodes.com/openapi.json))
 
 ### Production Deployments (High Volume)
 
@@ -106,6 +107,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [DevX Crypto Link Check](https://crypto-link-check.nextill-pos.workers.dev/v1/check) — Checks 1-10 URLs for wallet, exchange and dapp lookalikes, punycode, RDAP domain age, DNS, redirects and page code asking for seed phrases or drainer approvals before a wallet connects, for $0.005 USDC on Base via x402. Example: `GET /v1/check?url=https://example.com`. ([OpenAPI](https://crypto-link-check.nextill-pos.workers.dev/openapi.json))
 - [DevX Repo Run Check](https://repo-run-check.nextill-pos.workers.dev/v1/check) — Scans 1-3 GitHub repos' README, install scripts, package.json, VS Code tasks and Makefile for download-and-execute one-liners, obfuscated payloads, typosquatted dependencies and agent-targeted prompt injection before an AI coding agent runs them, for $0.005 USDC on Base via x402. Example: `GET /v1/check?repo=github.com/owner/repo`. ([OpenAPI](https://repo-run-check.nextill-pos.workers.dev/openapi.json))
 - [Wren Pre-sign Check](https://wren-presign-check.wrenonbase.workers.dev/check) — Returns block, review or allow for a transaction or EIP-712 message before an agent signs, flagging unlimited approvals, permits, EIP-7702 delegations and injected instructions; 0.01 USDC on Base per call. `POST /check {"tx":{"to":"0x…","data":"0x…"}}`; free examples at `/demo/<name>`.
+- [x402 pre-trade token check](https://x402-token-check-production.loudtzu.workers.dev/check) — Pre-trade risk verdict for a Base or Solana token: liquidity from DexScreener, with GeckoTerminal and onchain-reserve fallbacks marked estimated, pool age, honeypot and sell tax, mint and freeze authority, top-holder concentration, and labeled exchange-wallet flags, plus a 0–100 score and reasons. $0.01 USDC on Base via x402. Facts only, not a buy or sell recommendation. Example: `GET /check?chain=base&token=0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b`. ([OpenAPI](https://x402-token-check-production.loudtzu.workers.dev/openapi.json)) ([Discovery](https://x402-token-check-production.loudtzu.workers.dev/.well-known/x402))
 
 ### Web & Geospatial
 
@@ -164,7 +166,6 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 
 ### Quick Start Guides
 
-- [BridgeNode Solana x402 Quickstart](https://github.com/bridgenode-ai/bridgenode-skill/blob/main/examples/README.md) — Step-by-step walkthrough that teaches the x402 payment flow on Solana: trigger the 402, sign a USDC transfer (fee-sponsored, no SOL needed), retry with PAYMENT-SIGNATURE, get the 200. Curl + TypeScript + Python examples, from first payment to SDK usage.
 
 ## market-data
 

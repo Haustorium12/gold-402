@@ -18,6 +18,7 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 - [Solana x402 Developer Guide](https://solana.com/developers/guides/getstarted/intro-to-x402) — Official Solana guide for getting started with x402 payments.
 
 ---
+- [BridgeNode Solana x402 Quickstart](https://github.com/bridgenode-ai/bridgenode-skill/blob/main/examples/README.md) — Step-by-step walkthrough that teaches the x402 payment flow on Solana: trigger the 402, sign a USDC transfer (fee-sponsored, no SOL needed), retry with PAYMENT-SIGNATURE, get the 200. Curl + TypeScript + Python examples, from first payment to SDK usage.
 
 ## Interactive Learning
 
