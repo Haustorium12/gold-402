@@ -409,6 +409,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Go Bag](https://gobagesim.com/buy) — Prepaid travel eSIM data plans for a person's phone or tablet, bought by an AI agent per order in USDC on Base via x402, from $0.99 with no account, sign-up or ID; plans are listed free at `GET /catalog`, and an empty `POST /buy` answers 402 without buying anything.
 - [Carbonmark x402 Carbon Retirement API](https://x402.klimalabs.com/.well-known/x402.json) — Retires tokenized carbon credits on Base from 0.001 tonnes and returns a public Carbonmark certificate; discover, quote and certificate calls are free, `GET /api/catalog` answers 402 for $0.001 USDC, and a retirement is paid with one signed USDC authorization (credit price plus fee and relay gas) sent to `POST /api/actions/retire`.
 - [Reciprocal Ruler](https://reciprocal-ruler-x402.vercel.app/v1/quote-lock) — Deterministic settlement oracle for agent-to-agent payments that locks a SHA-256 quote hash against a rule version before execution for $0.05 USDC on Base and reconciles a settlement into matched, partial, unpaid or unmatched with idempotent replays and an audit trail for $0.25 USDC on Base. ([Manifest](https://reciprocal-ruler-x402.vercel.app/.well-known/x402))
+- [Offline Commerce Cutover QA Kit](https://gptenv-x402-catalog.defcronyke.workers.dev/commerce-kit/v1/download) — Downloads a ZIP with offline CSV import checks, inventory export reconciliation, and a cutover sign-off worksheet for 49 USDC on Base.
 
 ## Production Deployments (High Volume)
 
