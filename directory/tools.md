@@ -27,6 +27,7 @@ Development tools, CLI utilities, monitoring, analytics, and CI/CD integrations 
 - [24K Labs GitHub Action](https://github.com/Haustorium12/24klabs-action) — Automated AI code review on every PR. Runs explain, debug, review, and security audit via x402 micropayments. Drop into any GitHub Actions workflow.
 
 ---
+- [Container Image Release Check](https://container-image-release-check.defcronyke.workers.dev/v1/compare) — Compares container image indexes for missing platforms and digest changes at 0.03 USDC on Base per call.
 
 ## Monitoring & Analytics
 
