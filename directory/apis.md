@@ -413,6 +413,9 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Carbonmark x402 Carbon Retirement API](https://x402.klimalabs.com/.well-known/x402.json) — Retires tokenized carbon credits on Base from 0.001 tonnes and returns a public Carbonmark certificate; discover, quote and certificate calls are free, `GET /api/catalog` answers 402 for $0.001 USDC, and a retirement is paid with one signed USDC authorization (credit price plus fee and relay gas) sent to `POST /api/actions/retire`.
 - [Reciprocal Ruler](https://reciprocal-ruler-x402.vercel.app/v1/quote-lock) — Deterministic settlement oracle for agent-to-agent payments that locks a SHA-256 quote hash against a rule version before execution for $0.05 USDC on Base and reconciles a settlement into matched, partial, unpaid or unmatched with idempotent replays and an audit trail for $0.25 USDC on Base. ([Manifest](https://reciprocal-ruler-x402.vercel.app/.well-known/x402))
 
+- [FMF SQL Check](https://sql-check.fmf-x402.workers.dev/.well-known/x402) — Validates, lints, and formats SQL on three Base USDC x402 endpoints without executing the query (/v1/sql/validate $0.001, /v1/sql/lint $0.002, /v1/sql/format $0.001); PostgreSQL is checked with the PostgreSQL 18 parser. Example: `POST /v1/sql/validate {"sql":"SELECT 1","dialect":"postgresql"}`. ([OpenAPI](https://sql-check.fmf-x402.workers.dev/openapi.json)) ([x402scan](https://www.x402scan.com/server/fd1511c5-0465-40e2-b2be-8d83df3a3aa7)).
+
+
 ## Production Deployments (High Volume)
 
 - [AIsa](https://aisa.network) — Leading x402 payment processor. **10.5M+ cumulative transactions** on the x402 network. The benchmark for production scale.
