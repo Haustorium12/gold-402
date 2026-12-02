@@ -225,7 +225,9 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Node Scorecard API](https://nodescorecard.xyz/scorecard/nodes) — Scored directory of Sentinel dVPN network nodes: composite score per node, sorted best-first, active nodes by default with an optional full snapshot. $0.005 USDC per call on Base, Solana, Polygon, Arbitrum, and Avalanche.
 - [AuthiChain Signal](https://signal.authichain.com/api/x402/discovery) — Ranked Base launchpad tape (last rejections, LP, and bytecode) for 0.01 USDC on Base via x402 v2. Unpaid GET returns HTTP 402. ([Manifest](https://signal.authichain.com/.well-known/x402.json)) ([Offer](https://signal.authichain.com/offer)) ([OpenAPI](https://signal.authichain.com/openapi.json)) ([llms.txt](https://signal.authichain.com/llms.txt))
 
-## Finance & FX
+- [SolPulseData](https://solpulsedata.duckdns.org/v1/levels?symbol=SOL) — Pay-per-call crypto telemetry API using 1h candles for 72-candle rolling floor and ceiling levels, RSI-14, SMA-200, and dip scores (`/v1/levels`, `/v1/dipscan`, `/v1/cycle`) across SOL, BTC, ETH, XRP, DOGE, LINK, and ADA for $0.01–$0.02 USDC on Base and Solana via x402 v2. Example: `GET /v1/levels?symbol=SOL`.
+
+- ## Finance & FX
 
 - [Mercury402](https://mercury402.uk/.well-known/x402) — Pay-per-call U.S. Treasury and macro data API. FRED indicators, yield curves, GDP data with USDC micropayments on Base.
 - [Gotobi Calendar API](https://gotobi.hugen.tokyo/.well-known/x402) — Japanese FX gotobi date intelligence for trading agents. Holiday-aware USD settlement day detection. $0.01 USDC on Base and Solana.
