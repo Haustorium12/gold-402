@@ -10,6 +10,7 @@ Security tools, spending controls, audit resources, and best practices for x402 
 - [EIP-3009 Security Analysis](https://eips.ethereum.org/EIPS/eip-3009#security-considerations) — Security considerations for TransferWithAuthorization.
 - [CVE Database](https://github.com/x402-foundation/x402/security/advisories) — Known vulnerabilities and patches for the x402 protocol.
 - [Kestrova](https://kestrova-api.onrender.com/scan) — Slither static analysis of Solidity source for agents: `POST /scan/findings` returns every finding with file and line for $0.25, `POST /scan` adds an explanation and fix per finding plus PDF/SARIF for $1.00, USDC via x402 on Base or Solana mainnet, with a free `POST /preview` and an MCP server at `/mcp`; automated pattern detection, not an audit. Example: `POST /scan {"sources":{"Vault.sol":"pragma solidity ^0.8.20; contract V {}"}}`.
+- [Axi EVM & Supply-Chain Security API](https://x402.yyfhub.space/.well-known/x402) — Deterministic Cancun EVM bytecode static and in-memory ABI probe auditor (`POST /v1/evm-audit`, $0.05 USDC on Base), OSV/GHSA/RustSec dependency vulnerability gate with FIRST.org EPSS 30-day exploitability scoring (`POST /v1/ghsa-supply-chain-audit`, $0.08), plus RDAP/USPTO brand screening and DeFi yield feeds; input validation runs before settlement so malformed requests are not charged, with free samples at `/v1/evm-audit/sample` and MCP at `/mcp`. ([OpenAPI](https://x402.yyfhub.space/openapi.json)) ([llms.txt](https://x402.yyfhub.space/llms.txt))
 
 ---
 
