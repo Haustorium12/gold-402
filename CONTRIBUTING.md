@@ -94,6 +94,8 @@ That is the whole claim. It is **not** an audit of the provider, a guarantee of 
 
 **When a claim doesn't reproduce.** If your description says something our knock can't confirm — a price, a chain, a feature — we don't quietly rewrite it. We send it back to you once to fix, or it ships exactly as you wrote it with what we saw noted on the pull request. Changing your words is never something we do on our own.
 
+You keep your line true; we check it.
+
 ## When a service stops answering
 
 A listing that fails our knock on two different days isn't deleted. It moves to departures with the date it first failed, and the site shows a running count — "no answer for N days" — from that date. If it comes back, it's restored and the record shows it returned. The dates are the point: they're how a reader can tell a service that's been solid for months from one that came back yesterday.
