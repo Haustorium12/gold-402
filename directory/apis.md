@@ -227,7 +227,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 
 - [SolPulseData](https://solpulsedata.duckdns.org/v1/levels?symbol=SOL) — Pay-per-call crypto telemetry API using 1h candles for 72-candle rolling floor and ceiling levels, RSI-14, SMA-200, and dip scores (`/v1/levels`, `/v1/dipscan`, `/v1/cycle`) across SOL, BTC, ETH, XRP, DOGE, LINK, and ADA for $0.01–$0.02 USDC on Base and Solana via x402 v2. Example: `GET /v1/levels?symbol=SOL`.
 
-- ## Finance & FX
+## Finance & FX
 
 - [Mercury402](https://mercury402.uk/.well-known/x402) — Pay-per-call U.S. Treasury and macro data API. FRED indicators, yield curves, GDP data with USDC micropayments on Base.
 - [Gotobi Calendar API](https://gotobi.hugen.tokyo/.well-known/x402) — Japanese FX gotobi date intelligence for trading agents. Holiday-aware USD settlement day detection. $0.01 USDC on Base and Solana.
