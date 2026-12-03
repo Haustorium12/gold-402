@@ -115,6 +115,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [webcap](https://webcap.shoutsid.fyi/.well-known/x402) — Web capture API with seven pay-per-call routes: page screenshots, structured content extraction, SEO audits, site mapping, scroll-capture video, and AI visual analysis, $0.001-$0.01 USDC on Base via x402 with no API keys. Example: `POST /v1/x402/capture {"url":"https://example.com"}`.
 - [Audit Alpha](https://135-181-53-91.sslip.io/.well-known/x402) — Returns bounded static-HTML landing-page findings and suggested fixes for copy, calls to action, and accessibility, paid per request in USDC on Base.
 - [Vend API Merchant](https://extract.paypercall.dev) — Pay-per-call web intelligence settled in Nano (XNO), the feeless rail: URL-to-Markdown extraction, link check (status/redirect/time), domain intelligence (WHOIS/DNS/headers), web search, IP geolocation, nano-account info, YouTube transcripts, PDF text extraction, screenshot, browser render, CSS-selector extraction, page metadata, HTML table extraction, AI-jobs search, wiki summary, arXiv paper, HN feed, address verdict, and x402-lint (live-verify any x402 listing). 22+ live endpoints answer a valid x402 v2 402 challenge on `nano:mainnet`, 0.0001–0.0005 XNO per call (≈<$0.01), no signup, no API keys, error responses not billed. ([Manifest](https://extract.paypercall.dev/.well-known/x402)) ([Docs](https://extract.paypercall.dev/)) ([OpenAPI](https://extract.paypercall.dev/openapi.json)) ([llms.txt](https://extract.paypercall.dev/llms.txt))
+- [x402 API Network](https://x402.fatihai.app/.well-known/x402) — Small utility calls for agents: DNS and WHOIS lookups, IP info, QR codes, URL metadata and HTML to Markdown, among others. Its manifest lists 16 routes, from $0.001 USDC per call on Base. Example: `GET /api/dns-lookup`.
 
 ## ecosystem
 
@@ -170,7 +171,6 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 
 - [MCP Scores](https://mcpscores.com) — Reliability register + x402 money-flow observatory over 36K+ MCP/x402 listings: observed USDC inflow, seller rankings, payer breadth, wash-risk flags, with published methodology. Free register; paid intelligence via x402 ($0.003–$0.50) at [MCPFax Intel](https://mcpfax-intel.bowling-anthony.workers.dev/llms.txt).
 - [Valoria](https://x402.valoria.net/.well-known/x402) — x402 market intelligence. Revenue rankings, service analysis, pricing data across 90K+ indexed services and $148M+ tracked on-chain volume.
-- [CoinGecko x402 Category](https://coingecko.com/en/categories/x402) — Token tracking and market data. $180M+ tracked market cap, price charts, trading volumes, ecosystem token listings.
 
 ## mcp-servers
 

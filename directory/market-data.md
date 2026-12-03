@@ -33,6 +33,7 @@ On-chain analytics, live metrics, and growth timeline for the x402 ecosystem.
 - [x402scan Explorer](https://www.x402scan.com/) — Blockchain explorer for x402 payments. Transaction search, payment requirement inspection, settlement status.
 
 ---
+- [CoinGecko x402 Category](https://coingecko.com/en/categories/x402) — Token tracking and market data. $180M+ tracked market cap, price charts, trading volumes, ecosystem token listings.
 
 ## Enterprise Adoption
 
