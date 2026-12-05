@@ -191,6 +191,14 @@ def safe_open(req, timeout=PROBE_TIMEOUT):
     return _OPENER.open(req, timeout=timeout)
 
 
+def _without_www(netloc):
+    """Drop one leading `www.` label. Not str.lstrip("www."): that strips any run
+    of `w` and `.` characters, so `w402.ai` became `402.ai` and `www.wapi.dev`
+    became `api.dev` -- two different operators read as one listing."""
+    netloc = netloc.lower()
+    return netloc[4:] if netloc.startswith("www.") else netloc
+
+
 def check_already_listed(resource_url):
     """Return True if this exact endpoint URL is already in the curated
     directory (directory/*.md). Matches on host+path, not just host --
@@ -198,7 +206,7 @@ def check_already_listed(resource_url):
     """
     try:
         parsed = urllib.parse.urlparse(resource_url)
-        low_host = parsed.netloc.lower().lstrip("www.")
+        low_host = _without_www(parsed.netloc)
         low_path = parsed.path.lower().rstrip("/")
         md_url_re = re.compile(r"\((https?://[^)\s]+)\)")
         for name in os.listdir("directory"):
@@ -207,7 +215,7 @@ def check_already_listed(resource_url):
             with open(os.path.join("directory", name), "r", encoding="utf-8") as f:
                 for m in md_url_re.finditer(f.read()):
                     sp = urllib.parse.urlparse(m.group(1))
-                    if sp.netloc.lower().lstrip("www.") == low_host and \
+                    if _without_www(sp.netloc) == low_host and \
                        sp.path.lower().rstrip("/") == low_path:
                         return True, name
         return False, None
