@@ -52,7 +52,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Tollex](https://api.tollex.org/tools/chain_get_block) — Robinhood Chain mainnet data for agents (blocks, transactions, logs, balances, USDG and stock tokens; 34 capabilities) paid per call over x402 v2 in USDC on Base or USDG on Robinhood Chain, each response with a signed execution receipt. Call with `POST`.
 - [DevX Multichain Balances](https://wallet-balances.nextill-pos.workers.dev/v1/balances) — Native and major-token balances (USDC, USDT, DAI, EURC, WETH, WBTC/cbBTC) for an EVM, Solana and/or Tron address across Base, Ethereum, Arbitrum, Optimism, Polygon, Avalanche, BNB Chain, Solana and Tron in one call, with block numbers and a stablecoin total, for $0.002 USDC on Base via x402. Example: `GET /v1/balances?address=0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045&chains=base,ethereum`. ([OpenAPI](https://wallet-balances.nextill-pos.workers.dev/openapi.json))
 - [DevX Token Snapshot](https://token-snapshot.nextill-pos.workers.dev/v1/snapshot) — ERC-20 USD price, FDV, total DEX liquidity, top pools and contract risk flags (proxy, owner, mint, blacklist, fees) on 7 EVM chains from live on-chain reads, for $0.003 USDC on Base via x402. Example: `GET /v1/snapshot?token=0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed&chain=base`. ([OpenAPI](https://token-snapshot.nextill-pos.workers.dev/openapi.json))
-- [AuthiChain Signal](https://signal.authichain.com/api/x402/discovery) — Ranked Base launchpad tape (last rejections, LP, and bytecode) for 0.01 USDC on Base via x402 v2. Unpaid GET returns HTTP 402. ([Manifest](https://signal.authichain.com/.well-known/x402.json)) ([Offer](https://signal.authichain.com/offer)) ([OpenAPI](https://signal.authichain.com/openapi.json)) ([llms.txt](https://signal.authichain.com/llms.txt))
+- [Saylor Watchdog](https://saylorinnovations.com/.well-known/x402.json) — Solana token intelligence: price/liquidity spread across two independent sources, security flags (mint/freeze authority, LP-lock %, top-10 holder concentration), full holder lists, wallet risk scoring, narrative classification, and new-pool scanning. $0.001-$0.01 USDC on Solana (self-verified settlement, no facilitator) or Base via CDP/PayAI facilitator. Example: `GET /api/price/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v`. ([OpenAPI](https://saylorinnovations.com/openapi.json)) ([Free samples](https://saylorinnovations.com/api/sample/price))
 
 ### Data & Research
 
@@ -118,6 +118,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [webcap](https://webcap.shoutsid.fyi/.well-known/x402) — Web capture API with seven pay-per-call routes: page screenshots, structured content extraction, SEO audits, site mapping, scroll-capture video, and AI visual analysis, $0.001-$0.01 USDC on Base via x402 with no API keys. Example: `POST /v1/x402/capture {"url":"https://example.com"}`.
 - [Audit Alpha](https://135-181-53-91.sslip.io/.well-known/x402) — Returns bounded static-HTML landing-page findings and suggested fixes for copy, calls to action, and accessibility, paid per request in USDC on Base.
 - [x402 API Network](https://x402.fatihai.app/.well-known/x402) — Small utility calls for agents: DNS and WHOIS lookups, IP info, QR codes, URL metadata and HTML to Markdown, among others. Its manifest lists 16 routes, from $0.001 USDC per call on Base. Example: `GET /api/dns-lookup`.
+- [Vend API Merchant](https://extract.paypercall.dev) — Pay-per-call web intelligence settled in Nano (XNO), the feeless rail: URL-to-Markdown extraction, link check (status/redirect/time), domain intelligence (WHOIS/DNS/headers), web search, IP geolocation, nano-account info, YouTube transcripts, PDF text extraction, screenshot, browser render, CSS-selector extraction, page metadata, HTML table extraction, AI-jobs search, wiki summary, arXiv paper, HN feed, address verdict, and x402-lint (live-verify any x402 listing). 22+ live endpoints answer a valid x402 v2 402 challenge on `nano:mainnet`, 0.0001–0.0005 XNO per call (≈<$0.01), no signup, no API keys, error responses not billed. ([Manifest](https://extract.paypercall.dev/.well-known/x402)) ([Docs](https://extract.paypercall.dev/)) ([OpenAPI](https://extract.paypercall.dev/openapi.json)) ([llms.txt](https://extract.paypercall.dev/llms.txt))
 
 ## ecosystem
 
@@ -195,12 +196,15 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Agent Hub MCP](https://mcp.torbrooknews.com/mcp) — Remote streamable-http MCP server with the 48 Agent Hub tools (web search, scraping, PDF and screenshots, LLM, speech, translation, OCR, embeddings, SEC filings, token risk reports, DeFi yields, perp funding rates, Polymarket odds) plus two prompts and a pricing resource; each tool call is paid via x402 in USDC on Base, Polygon, Arbitrum or World Chain, $0.002–$0.03, and failed calls are not settled. Listed in the official MCP Registry as `com.torbrooknews.mcp/agent-hub`. Example tool call: `weather {"place":"Toronto"}`. ([HTTP API](https://agents.torbrooknews.com/.well-known/x402)) ([Smithery](https://smithery.ai/servers/citiviewgroup/agent-hub)) ([Status](https://agents.torbrooknews.com/status))
 - [402Found](https://402found.dev) — Marketplace of 18 specialized AI agent microservices: PII scrubbing, hallucination detection, prompt injection detection, format conversion, agent permission checks, and more. Each service is independently pay-per-request via x402 in USDC on Base.
 
+### Domain & Web
+
+- [InstaDomain](https://instadomain.fly.dev) — Domain registration accepting x402. AI agents search, check availability, buy domains autonomously.
+
 ## security
 
 ### Security Monitoring Tools
 
 - [TaskMarket Trust Score](https://95-217-164-43.sslip.io) — Requester reputation scoring for TaskMarket (taskmarket.dev): given a requester wallet address, returns a 0-100 trust score from on-platform payment history (completed tasks, cancellations-after-submission, expirations, self-awards). $0.001 USDC per call on Base, self-facilitated EIP-3009 exact scheme. Example: `GET /trust/0xADDRESS`. Discovery: `GET /.well-known/x402`.
-- [Insight Oracle](https://www.oracleinsight.xyz/api/v1/safety/pre-trade?asset=ETH&chainId=1&action=swap&tradeAmountUsd=1000) — Paid read-only oracle-integrity assessment for a proposed DeFi action, returning a signed pre-trade safety result before execution.
 
 ### Trust & Reputation
 
