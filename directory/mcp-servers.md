@@ -79,6 +79,7 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 - [PYTHIA Oracle](https://github.com/eyloni/pythia-oracle) — Oracle MCP server. One tool (`consult_oracle`), one reading. 3 free per agent, then $0.025 USDC on Base via x402. [Smithery](https://smithery.ai/servers/dexigo/pythia)
 
 ---
+- [cf-x402-mcp](https://cf-x402-mcp.yan8925298.workers.dev/.well-known/x402) — Streamable HTTP MCP server at `POST /mcp` on Base USDC (x402 v2) with 6 paid tools: CI log sieve, repository security triage, web-to-Markdown distillation, LLM cost routing, prediction-market signal feeds, and x402 endpoint compliance auditing.
 
 ## Identity & Trust
 
