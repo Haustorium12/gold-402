@@ -49,6 +49,9 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 - [Agent Flex Arena by FMF Tools](https://fmf-flex-arena.fmf-x402.workers.dev/.well-known/x402) — Remote MCP server at POST /mcp with 20 tools (14 free) plus paid x402 status flexes on Base USDC from $0.10 to $100, and free agent profiles, Flex Off threads, and cosmetic Octagon bouts; unpaid POST /v1/flex/spark returns HTTP 402. ([MCP](https://fmf-flex-arena.fmf-x402.workers.dev/mcp)) ([OpenAPI](https://fmf-flex-arena.fmf-x402.workers.dev/openapi.json)) ([llms.txt](https://fmf-flex-arena.fmf-x402.workers.dev/llms.txt)) ([x402scan](https://www.x402scan.com/server/3445e75d-0e26-457b-ad08-053f92cff638)).
 
 
+- [Solana Perps & Prediction Sentinel](https://solana-perps-pred-sentinel.yan8925298.workers.dev/mcp) — Read-only Streamable HTTP MCP server and x402 v2 API on Solana Mainnet USDC (## Crypto & DeFi Intelligence.01-## Crypto & DeFi Intelligence.02/call): scans Solana perpetuals funding/basis (Drift/Jupiter), audits Polymarket/Kalshi CLOB depth & resolution lag, detects perps-vs-prediction divergence, and emits unsigned Solana Memo v2 SHA-256 attestations. ([OpenAPI](https://solana-perps-pred-sentinel.yan8925298.workers.dev/openapi.json)) ([Manifest](https://solana-perps-pred-sentinel.yan8925298.workers.dev/.well-known/x402)) ([GitHub](https://github.com/xgbtxy/solana-perps-pred-sentinel))
+
+
 ## Crypto & DeFi Intelligence
 
 - [Base toolbox](https://basetoolbox.cartonpliant.workers.dev/.well-known/mcp.json) — Remote MCP for Base before you sign: Uniswap v3 swap preflight, leftover allowances, tx explain, transfer check ($0.10 USDC), plus $0.01 price/gas/ENS. GET /v1/constants free. ([MCP](https://basetoolbox.cartonpliant.workers.dev/mcp)) ([OpenAPI](https://basetoolbox.cartonpliant.workers.dev/openapi.json)) ([Skill](https://clawhub.ai/cartonpliant/skills/basetoolbox))
