@@ -85,6 +85,7 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 - [ALTER MCP](https://mcp.truealter.com/api/v1/mcp) — Identity infrastructure MCP for the AI economy. Verified human identity via 33-trait psychometric engine. Identity Income via x402 USDC. 16 tools free. ([Docs](https://truealter.com)) ([SDK](https://github.com/true-alter/alter-identity))
 - [Azeth MCP](https://github.com/azeth-protocol/mcp-server) — x402 payment tool (`azeth_pay`), ERC-8004 trust registry discovery, on-chain reputation scoring, payment agreements for recurring billing. ([npm](https://www.npmjs.com/package/@azeth/mcp-server))
 - [MoltGuard](https://api.moltrust.ch/.well-known/x402.json) — Agent trust scoring (0-100), Sybil detection, Polymarket integrity, Ed25519 Verifiable Credentials. 7 MCP tools. $0.005-$0.05 USDC on Base. ([GitHub](https://github.com/moltrust/moltguard))
+- [Counterparty MCP](https://counterparty-mcp.7eeshan.workers.dev/mcp) — Remote streamable-HTTP MCP server for counterparty checks on companies: OFAC SDN sanctions screening with alias matching, SEC EDGAR filings with red-flag 8-K items marked, XBRL financial snapshots and GLEIF LEI lookup, plus `counterparty_brief` combining all four. $0.01–$0.15 USDC per call on Base via x402; `resolve_company` is free. ([GitHub](https://github.com/7eeeshan/counterparty-mcp))
 
 ---
 
