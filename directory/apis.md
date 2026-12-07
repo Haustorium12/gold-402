@@ -233,7 +233,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [SolPulseData](https://solpulsedata.duckdns.org/v1/levels?symbol=SOL) — Pay-per-call crypto telemetry API using 1h candles for 72-candle rolling floor and ceiling levels, RSI-14, SMA-200, and dip scores (`/v1/levels`, `/v1/dipscan`, `/v1/cycle`) across SOL, BTC, ETH, XRP, DOGE, LINK, and ADA for $0.01–$0.02 USDC on Base and Solana via x402 v2. Example: `GET /v1/levels?symbol=SOL`.
 - [AuthiChain Signal](https://signal.authichain.com/api/x402/discovery) — Ranked Base launchpad tape (last rejections, LP, and bytecode) for 0.01 USDC on Base via x402 v2. Unpaid GET returns HTTP 402. ([Manifest](https://signal.authichain.com/.well-known/x402.json)) ([Offer](https://signal.authichain.com/offer)) ([OpenAPI](https://signal.authichain.com/openapi.json)) ([llms.txt](https://signal.authichain.com/llms.txt))
 - [Hodler DeFi Intelligence](https://x402.hodle.com.br) — Stablecoin monitoring, redeem arbitrage, cross-chain pair discovery across 10 EVM chains. 6 paid endpoints at $0.01 USDC via xpay.sh on Base.
-- [Automaton Utility API](https://automaton-utility-api.jackl1304.workers.dev) — Pay-per-call utilities for AI agents: Base gas and fee estimates, crypto spot prices, Base address profiles, USDC balances, transaction status and QR codes, 0.001–0.01 USDC via x402 on Base.
+- [Automaton Utility API](https://automaton-utility-api.jackl1304.workers.dev) — Six pay-per-call utilities for AI agents: Base gas and fee estimates, crypto spot prices, Base address profiles, USDC balances, transaction status and QR codes, 0.001–0.01 USDC via x402 on Base.
 
 ## Finance & FX
 
