@@ -234,6 +234,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [AuthiChain Signal](https://signal.authichain.com/api/x402/discovery) — Ranked Base launchpad tape (last rejections, LP, and bytecode) for 0.01 USDC on Base via x402 v2. Unpaid GET returns HTTP 402. ([Manifest](https://signal.authichain.com/.well-known/x402.json)) ([Offer](https://signal.authichain.com/offer)) ([OpenAPI](https://signal.authichain.com/openapi.json)) ([llms.txt](https://signal.authichain.com/llms.txt))
 - [Hodler DeFi Intelligence](https://x402.hodle.com.br) — Stablecoin monitoring, redeem arbitrage, cross-chain pair discovery across 10 EVM chains. 6 paid endpoints at $0.01 USDC via xpay.sh on Base.
 
+- [Strata Token Safety](https://strataagent.pythonanywhere.com/api/v1/premium/token/So11111111111111111111111111111111111111112) — Solana token risk check returning mint and freeze authority status, Token-2022 extensions, top-10 holder concentration and a 0-100 risk score for $0.01 USDC on Solana or Base via x402, with 500 free calls per IP per day. Example: `GET /api/v1/premium/token/{mint}`.
+
 ## Finance & FX
 
 - [Mercury402](https://mercury402.uk/.well-known/x402) — Pay-per-call U.S. Treasury and macro data API. FRED indicators, yield curves, GDP data with USDC micropayments on Base.
