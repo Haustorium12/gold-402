@@ -1,4 +1,4 @@
-# APIs & Pay-Per-Call Services
+﻿# APIs & Pay-Per-Call Services
 
 x402-enabled APIs and production services. No API keys. No accounts. Pay USDC per call via x402 and get the data. An entry marked * is paid in another asset, named in its line. Wallet is authentication.
 
@@ -359,6 +359,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [AgentPay Insurance Lead Analysis](https://agentpay.help/v1/insurance-analysis) — Classifies an inbound insurance lead, extracts structured fields from it, and returns a lead summary in one call. `POST` only, $0.10 USDC on Base mainnet. Example: `POST /v1/insurance-analysis {"text":"..."}`. ([Manifest](https://agentpay.help/.well-known/x402)) ([MCP](https://agentpay.help/mcp)) ([OpenAPI](https://agentpay.help/openapi.json))
 - [Tender Addendum Tracker](https://tender-addendum-tracker.defcronyke.workers.dev/v1/compare) — Compares two procurement notice revisions for changes to deadlines, submission requirements, eligibility and documents at 0.04 USDC on Base per call.
 ## Infrastructure APIs
+- [Incident Timeline Correlator](https://incident-timeline.defcronyke.workers.dev/v1/timeline) — Sorts supplied deployment, flag, metric and log events and shows temporal neighbors without asserting causation. It costs 0.04 USDC on Base per call. Example: POST /v1/timeline {"window_seconds":300,"events":[{"at":"2026-12-01T10:00:00Z","source":"deploy","service":"api","type":"release","summary":"v2.4 deployed"}]}
 
 - [Liam Tools Merchant Connect](https://liam-tools-merchant-connect.evangrant69420.workers.dev/v1/merchant-connect) — Generates an 11-file business-specific x402 digital-service integration kit with catalog, OpenAPI, XRP gateway, persistent receipts, protected delivery, and an authorized Cloudflare installer; GET /v1/merchant-connect returns an x402 v2 challenge for 1 XRP on XRPL or 2 USDC on Base (RLUSD and Solana USDC also quoted), and paid POST with the [documented business catalog](https://liam-tools-merchant-connect.evangrant69420.workers.dev/skill.md) returns the kit. [Human checkout](https://liam-tools-merchant-connect.evangrant69420.workers.dev/) | [OpenAPI](https://liam-tools-merchant-connect.evangrant69420.workers.dev/openapi.json).
 - [Arch Tools](https://archtools.dev/.well-known/x402) — 58 production API tools for AI agents. Web scraping, AI generation, crypto data, OCR, browser automation. Patent-pending agent auth. 15+ chains. ([GitHub](https://github.com/Deesmo/Arch-AI-Tools))
