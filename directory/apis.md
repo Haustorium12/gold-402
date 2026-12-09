@@ -1,4 +1,4 @@
-# APIs & Pay-Per-Call Services
+﻿# APIs & Pay-Per-Call Services
 
 x402-enabled APIs and production services. No API keys. No accounts. Pay USDC per call via x402 and get the data. An entry marked * is paid in another asset, named in its line. Wallet is authentication.
 
@@ -14,6 +14,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 > South African reference data as JSON: fuel prices, repo and prime rates, CPI, tax tables, VAT, tolls. Every answer carries its source URL and an effective date. The free public-holidays route, read 2026-11-18, lists the 4 November election-day holiday with its Gazette notice.
 
 ## AI Services
+- [MCP TaskMap](https://mcp-taskmap.defcronyke.workers.dev/v1/plan) — Selects a ranked subset of supplied MCP tools for a stated task with token-overlap scores and cost estimates. It costs 0.04 USDC on Base per call. Example: POST /v1/plan {"task":"Find a failing workflow","tools":[{"name":"read_workflow_logs","description":"Read CI logs","cost_usdc":0.01}]}
 - [Liam Tools](https://liam-tools-x402-lab.evangrant69420.workers.dev/v1/numbers) — JSON utilities for agents (numeric summaries, text metrics, normalization, budget checks). HTTP POST to /v1/numbers with {"values":[1,2,3]} returns x402 v2 HTTP 402 with XRP 0.01 on XRPL mainnet (xrpl:0); verified payment returns numeric summary JSON. [Discovery](https://liam-tools-x402-lab.evangrant69420.workers.dev/.well-known/x402) | [OpenAPI](https://liam-tools-x402-lab.evangrant69420.workers.dev/openapi.json).
 - [D-007 Document Classify and Rename Plan](https://friction-product-commerce-production.id4-score.workers.dev/v1/x402/document-classify-rename-plan) — Generates a dry-run classification, traversal-safe filename, folder proposal, and duplicate signals for one supplied document record. $0.01 USDC on Base mainnet via x402. Example: POST /v1/x402/document-classify-rename-plan {"originalFilename":"invoice-2026-09.txt","extension":".txt","size":1024,"textExcerpt":"Invoice for order","metadata":{}}.
 
