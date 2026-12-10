@@ -111,6 +111,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [DevX Repo Run Check](https://repo-run-check.nextill-pos.workers.dev/v1/check) — Scans 1-3 GitHub repos' README, install scripts, package.json, VS Code tasks and Makefile for download-and-execute one-liners, obfuscated payloads, typosquatted dependencies and agent-targeted prompt injection before an AI coding agent runs them, for $0.005 USDC on Base via x402. Example: `GET /v1/check?repo=github.com/owner/repo`. ([OpenAPI](https://repo-run-check.nextill-pos.workers.dev/openapi.json))
 - [Wren Pre-sign Check](https://wren-presign-check.wrenonbase.workers.dev/check) — Returns block, review or allow for a transaction or EIP-712 message before an agent signs, flagging unlimited approvals, permits, EIP-7702 delegations and injected instructions; 0.01 USDC on Base per call. `POST /check {"tx":{"to":"0x…","data":"0x…"}}`; free examples at `/demo/<name>`.
 - [x402 pre-trade token check](https://x402-token-check-production.loudtzu.workers.dev/check) — Pre-trade risk verdict for a Base or Solana token: liquidity from DexScreener, with GeckoTerminal and onchain-reserve fallbacks marked estimated, pool age, honeypot and sell tax, mint and freeze authority, top-holder concentration, and labeled exchange-wallet flags, plus a 0–100 score and reasons. $0.01 USDC on Base via x402. Facts only, not a buy or sell recommendation. Example: `GET /check?chain=base&token=0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b`. ([OpenAPI](https://x402-token-check-production.loudtzu.workers.dev/openapi.json)) ([Discovery](https://x402-token-check-production.loudtzu.workers.dev/.well-known/x402))
+- [RelayShield](https://api.relayshield.net/.well-known/x402.json) — Threat intelligence API with 32 pay-per-call x402 endpoints: phishing and malware URL scans, data-breach lookups, crypto wallet risk, token security, and secret scanning. $0.05–$5.50 USDC per call on Base and Solana. ([Docs](https://api.relayshield.net/docs))
 
 ### Web & Geospatial
 
@@ -208,6 +209,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 ### Security Monitoring Tools
 
 - [TaskMarket Trust Score](https://95-217-164-43.sslip.io) — Requester reputation scoring for TaskMarket (taskmarket.dev): given a requester wallet address, returns a 0-100 trust score from on-platform payment history (completed tasks, cancellations-after-submission, expirations, self-awards). $0.001 USDC per call on Base, self-facilitated EIP-3009 exact scheme. Example: `GET /trust/0xADDRESS`. Discovery: `GET /.well-known/x402`.
+- [DopamineDesk Transaction Preflight](https://ai-data-marketplace-1042299154756.us-central1.run.app/api/v1/transaction_preflight) — Checks an unsigned EVM transaction for simulation errors, gas, proxy evidence, and optional token-security or allowance issues before an agent signs it. `POST` only, $0.005 USDC on Base. ([OpenAPI](https://ai-data-marketplace-1042299154756.us-central1.run.app/openapi.json))
 
 ### Trust & Reputation
 
