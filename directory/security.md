@@ -43,6 +43,7 @@ Security tools, spending controls, audit resources, and best practices for x402 
 - [Screwtape](https://screwtape.ai/v1/payment-check) — Checks whether a seller is safe to pay before an agent pays, returning allow, review or block with a signed receipt at $0.005 USDC per call on Base and Solana via POST /v1/payment-check, with hosted MCP at https://screwtape.ai/mcp. ([OpenAPI](https://screwtape.ai/openapi.json))
 - [ZERO Payment Guard](https://zero-payment-guard.worker.beacon.host/.well-known/x402) — Hosted x402 API and remote MCP server on Base that preflights another x402 endpoint's payment terms ($0.005), verifies a USDC payment transaction ($0.002), checks token safety ($0.003) and reads wallet and transaction state ($0.001-$0.002), with an MIT-licensed Python preflight CLI on GitHub.
 - [Insight Oracle](https://www.oracleinsight.xyz/api/v1/safety/pre-trade?asset=ETH&chainId=1&action=swap&tradeAmountUsd=1000) — Paid read-only oracle-integrity assessment for a proposed DeFi action, returning a signed pre-trade safety result before execution.
+- [SafeToCall](https://safetocall.xyz/.well-known/x402) — Read-only check of an EVM token or contract before an agent swaps, approves or deposits (simulated buy and sell, owner powers, recent proxy upgrade, queued timelock change, who can change it), returning no_flags_found, caution or stop with a not_checked list on Ethereum, Base, Arbitrum, Optimism, Polygon and BSC, at $0.02 (cached) or $0.05 (fresh) USDC on Base per call.
 
 ## Spending Controls
 
