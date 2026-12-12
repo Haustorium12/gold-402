@@ -65,6 +65,7 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 - [Scrapling Data MCP](https://scraplingdata.xyz/mcp) — Remote Streamable HTTP MCP server for pay-per-call crypto, DeFi, prediction-market, stock and GPU-price datasets and lookups via x402 (USDC on Base, Polygon, Arbitrum or Solana; USDC or USDT on BNB Chain). Official registry name io.github.bnth09productions-maker/scrapling-x402-store. ([Manifest](https://scraplingdata.xyz/.well-known/x402)) ([OpenAPI](https://scraplingdata.xyz/openapi.json)) ([Glama](https://glama.ai/mcp/connectors/io.github.bnth09productions-maker/scrapling-x402-store))
 
 ---
+- [CoinGecko Long-Tail Agent](https://coingecko-longtail-agent.yan8925298.workers.dev/.well-known/x402) — Solana long-tail token due-diligence, 3-tier Jupiter exit-liquidity simulation, and multi-token comparison MCP server powered by CoinGecko API with Solana USDC x402 v2 settlement.
 
 ## Security
 
