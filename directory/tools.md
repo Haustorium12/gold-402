@@ -52,6 +52,7 @@ Development tools, CLI utilities, monitoring, analytics, and CI/CD integrations 
 - [swornly](https://swornly.luci.ws/.well-known/x402) — Testnet only (Base Sepolia, test USDC). Deterministic checks for agent builders: a dry run that says whether a shell or git command is destructive, a breaking-change diff of an MCP tool list, a stable fingerprint of an MCP tool list, and Markdown to PDF. Its manifest lists four routes, 0.005 to 0.02 test USDC per call. Example: `POST /convert`.
 - [AI Code Review API](https://x402-code-review.x402-cr.workers.dev/.well-known/x402.json) — Testnet only (Base Sepolia, test USDC). AI code review in two depths: a quick pass on naming, style and basic complexity, and a deep pass on security, performance, architecture and error handling. 0.01 test USDC for the quick review, 0.05 for the deep one. Example: `POST /review/quick`.
 - [PayGate402](https://paygate402.com/docs/seller/testnet-demo) — Publishes an existing HTTPS API as an x402 HTTP endpoint and MCP tool, with a public synthetic forecast demo using Base Sepolia test USDC.
+- [SafeRoute x402 Payment Checker](https://usesaferoute.com/x402-checker) — Inspects a public endpoint’s Base USDC challenge, payment identifier and discovery metadata with one unpaid GET or POST request.
 
 ---
 
