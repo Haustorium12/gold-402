@@ -51,6 +51,7 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 
 
 ## Crypto & DeFi Intelligence
+- [Strata Solana Tools](https://strataagent.pythonanywhere.com/mcp) — Remote Streamable HTTP MCP server with six tools: Solana token safety (mint and freeze authority, Token-2022 extensions, top-10 holder share, 0-100 risk score), batch screening of up to five mints, DEX price and liquidity, trending tokens, wallet portfolios and a text readability score. $0.01 USDC per paid call on Solana via x402 v2; 500 free calls per IP per day. ([Manifest](https://strataagent.pythonanywhere.com/.well-known/x402.json)) ([OpenAPI](https://strataagent.pythonanywhere.com/openapi.json)) ([Glama](https://glama.ai/mcp/connectors/com.pythonanywhere.strataagent/strata))
 
 - [Base toolbox](https://basetoolbox.cartonpliant.workers.dev/.well-known/mcp.json) — Remote MCP for Base before you sign: Uniswap v3 swap preflight, leftover allowances, tx explain, transfer check ($0.10 USDC), plus $0.01 price/gas/ENS. GET /v1/constants free. ([MCP](https://basetoolbox.cartonpliant.workers.dev/mcp)) ([OpenAPI](https://basetoolbox.cartonpliant.workers.dev/openapi.json)) ([Skill](https://clawhub.ai/cartonpliant/skills/basetoolbox))
 - [Cerebrus Pulse MCP](https://cerebruspulse.xyz) — Real-time crypto intelligence: technical analysis (RSI, EMAs, Bollinger Bands), sentiment, funding rates for 30+ Hyperliquid perpetuals. x402 USDC on Base.
