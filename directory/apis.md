@@ -1,4 +1,4 @@
-# APIs & Pay-Per-Call Services
+﻿# APIs & Pay-Per-Call Services
 
 x402-enabled APIs and production services. No API keys. No accounts. Pay USDC per call via x402 and get the data. An entry marked * is paid in another asset, named in its line. Wallet is authentication.
 
@@ -303,6 +303,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [CyberWareX Agent Search](https://search.cyberwarex.com/search?q=x402) — Live web search for agents returning up to 20 ranked results with title, link, snippet, source and date for $0.00435 USDC per query on Base, with page text, news, papers, batch search and cited answers on the same host, and queries with no results not charged. ([Manifest](https://search.cyberwarex.com/.well-known/x402))
 
 ## Security
+- [x402 Spend Guard](https://x402-spend-guard.defcronyke.workers.dev/v1/check) — Checks a supplied x402 quote against per-call, daily, network, asset and payee rules before a wallet signs. It costs 0.04 USDC on Base per call. Example: POST /v1/check {"quote":{"network":"eip155:8453","asset":"USDC","pay_to":"0x1111111111111111111111111111111111111111","amount_usdc":"0.04","resource":"https://example.com/v1/tool"},"policy":{"per_call_usdc":"0.10","daily_limit_usdc":"1.00","allowed_payees":["0x1111111111111111111111111111111111111111"],"allowed_networks":["eip155:8453"],"allowed_assets":["USDC"]},"spent_today_usdc":"0.20","prior_resource_calls":0}
 
 - [ShieldAPI](https://shield.vainplex.dev/.well-known/x402.json) — Security intelligence for AI agents. Password breach (900M+ HIBP hashes), email breach, domain/IP reputation, URL safety, prompt injection detection, skill security analysis. $0.001-$0.02 USDC on Base. [MCP Server](https://www.npmjs.com/package/shieldapi-mcp)
 - [AEO Scanner (Convrgent)](https://scan.convrgent.ai/.well-known/x402) — AI search visibility audit for any website. Triple scoring: AEO, GEO, Agent Readiness. 55+ checks across 12 categories. Free scan via SIWX, full audit $1, fix code $5 USDC on Base & Solana.
