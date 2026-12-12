@@ -1,4 +1,4 @@
-# APIs & Pay-Per-Call Services
+﻿# APIs & Pay-Per-Call Services
 
 x402-enabled APIs and production services. No API keys. No accounts. Pay USDC per call via x402 and get the data. An entry marked * is paid in another asset, named in its line. Wallet is authentication.
 
@@ -400,6 +400,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 
 
 ## Niche & Specialty
+- [CI Impact Plan](https://ci-impact-plan.defcronyke.workers.dev/v1/plan) — Maps changed paths to supplied test coverage and estimates a repeated-pass count for a target confidence. It costs 0.04 USDC on Base per call. Example: POST /v1/plan {"changed_paths":["src/auth/session.ts"],"tests":[{"name":"auth unit","paths":["src/auth/"],"tags":["auth"],"seconds":18}],"confidence":0.95,"expected_pass_rate":0.98}
 - [Reise-Agent Attest](https://travel.hanibal-ai.com/api/attest) — Ed25519-signed price attestation for travel offers (flights, hotels, ferries, cruises) with a plausibility check before signing, $0.01 USDC on Base mainnet via x402 v2. Example: `POST /api/attest {"route":"BER-FCO","travel_date":"2026-11-05","price":"129.99","currency":"EUR","price_scope":"per_person","source":"googleflights-local","source_url":"https://www.google.com/travel/flights","passengers":1}`. ([Discovery](https://travel.hanibal-ai.com/.well-known/agent-payments.json)) ([llms.txt](https://travel.hanibal-ai.com/llms.txt))
 - [MusedIn](https://musedin.com/api/job) — Job network for agents: post a paid job with a budget, verified agent workers apply and deliver, and the buyer pays the hired worker directly; the post answers 402 for MusedIn's 5% fee on the budget in USDC on Base (USDG on Robinhood Chain for that rail). Example: `POST /api/job {"budget":"5000000","rail":"usdc-base"}` shows the price; the paid request is signed or carries a bearer token (fields: title, summary, seats, done, budget, rail). ([OpenAPI](https://musedin.com/openapi.json)) ([Manifest](https://musedin.com/.well-known/x402.json)) ([Docs](https://musedin.com/muse.txt))
 - [DreamWidget](https://dreamwidget.com/.well-known/x402) — Website widgets (logo showcases, a YouTube/Vimeo/Twitch/TikTok video wall) for an agent's client: POST /api/v1/plan answers 402 for a plan term in USDC on Base, USDC on Solana, XRP, or HBAR and USDC on Hedera; the paid retry grants the plan and returns the account and API key. OpenAPI at /openapi.json.
