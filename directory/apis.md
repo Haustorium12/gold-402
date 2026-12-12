@@ -1,4 +1,4 @@
-# APIs & Pay-Per-Call Services
+﻿# APIs & Pay-Per-Call Services
 
 x402-enabled APIs and production services. No API keys. No accounts. Pay USDC per call via x402 and get the data. An entry marked * is paid in another asset, named in its line. Wallet is authentication.
 
@@ -365,6 +365,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Taiwan & Chinese-language x402 API](https://tw-x402-api.cashmaker.workers.dev/api/tw/calendar) — Taiwan and Chinese-language utilities for agents: Taiwan government work calendar 2026–2027 (holiday or workday, holiday name, make-up workdays, $0.001), Simplified/Traditional Chinese conversion with Taiwan vocabulary ($0.001 GET, $0.002 POST for up to 50,000 chars), Taiwan company registry lookup by 8-digit business ID and company-name search from MOEA GCIS open data ($0.005), and Taiwan business-ID checksum ($0.001). x402 v2, USDC on Base mainnet via PayAI. Example: `GET /api/tw/calendar?date=2027-01-01`. ([GitHub](https://github.com/KartChang/tw-x402-api))
 
 ## Infrastructure APIs
+- [Incident Timeline Correlator](https://incident-timeline.defcronyke.workers.dev/v1/timeline) — Sorts supplied deployment, flag, metric and log events and shows temporal neighbors without asserting causation. It costs 0.04 USDC on Base per call. Example: POST /v1/timeline {"window_seconds":300,"events":[{"at":"2026-12-01T10:00:00Z","source":"deploy","service":"api","type":"release","summary":"v2.4 deployed"}]}
 
 - [Liam Tools Merchant Connect](https://liam-tools-merchant-connect.evangrant69420.workers.dev/v1/merchant-connect) — Generates an 11-file business-specific x402 digital-service integration kit with catalog, OpenAPI, XRP gateway, persistent receipts, protected delivery, and an authorized Cloudflare installer; GET /v1/merchant-connect returns an x402 v2 challenge for 1 XRP on XRPL or 2 USDC on Base (RLUSD and Solana USDC also quoted), and paid POST with the [documented business catalog](https://liam-tools-merchant-connect.evangrant69420.workers.dev/skill.md) returns the kit. [Human checkout](https://liam-tools-merchant-connect.evangrant69420.workers.dev/) | [OpenAPI](https://liam-tools-merchant-connect.evangrant69420.workers.dev/openapi.json).
 - [Arch Tools](https://archtools.dev/.well-known/x402) — 58 production API tools for AI agents. Web scraping, AI generation, crypto data, OCR, browser automation. Patent-pending agent auth. 15+ chains. ([GitHub](https://github.com/Deesmo/Arch-AI-Tools))
