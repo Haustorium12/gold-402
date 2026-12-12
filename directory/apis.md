@@ -231,6 +231,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [SolPulseData](https://solpulsedata.duckdns.org/v1/levels?symbol=SOL) — Pay-per-call crypto telemetry API using 1h candles for 72-candle rolling floor and ceiling levels, RSI-14, SMA-200, and dip scores (`/v1/levels`, `/v1/dipscan`, `/v1/cycle`) across SOL, BTC, ETH, XRP, DOGE, LINK, and ADA for $0.01–$0.02 USDC on Base and Solana via x402 v2. Example: `GET /v1/levels?symbol=SOL`.
 - [AuthiChain Signal](https://signal.authichain.com/api/x402/discovery) — Ranked Base launchpad tape (last rejections, LP, and bytecode) for 0.01 USDC on Base via x402 v2. Unpaid GET returns HTTP 402. ([Manifest](https://signal.authichain.com/.well-known/x402.json)) ([Offer](https://signal.authichain.com/offer)) ([OpenAPI](https://signal.authichain.com/openapi.json)) ([llms.txt](https://signal.authichain.com/llms.txt))
 
+- [Strata Token Safety](https://strataagent.pythonanywhere.com/api/v1/premium/token/So11111111111111111111111111111111111111112) — Solana token risk check returning mint and freeze authority status, Token-2022 extensions, top-10 holder concentration and a 0-100 risk score for $0.01 USDC on Solana or Base via x402, with 500 free calls per IP per day. Example: `GET /api/v1/premium/token/{mint}`.
+
 ## Finance & FX
 
 - [Mercury402](https://mercury402.uk/.well-known/x402) — Pay-per-call U.S. Treasury and macro data API. FRED indicators, yield curves, GDP data with USDC micropayments on Base.
