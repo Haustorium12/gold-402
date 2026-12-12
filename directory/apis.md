@@ -301,6 +301,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [agent-exec Scrape](https://agent-exec.448c.org/scrape?via=223) — Fetches a web page and returns its title, readable text and links, no browser or key, $0.01 USDC per page. ([OpenAPI](https://agent-exec.448c.org/openapi.json?via=223))
 - [HumanShot GEO Probe](https://humanshot.dev/v1/chat) — Captures ChatGPT web search answers and available sources from browser sessions in South Korea, Japan, or the United States for 0.06 USDC per request on Solana mainnet via x402.
 - [CyberWareX Agent Search](https://search.cyberwarex.com/search?q=x402) — Live web search for agents returning up to 20 ranked results with title, link, snippet, source and date for $0.00435 USDC per query on Base, with page text, news, papers, batch search and cited answers on the same host, and queries with no results not charged. ([Manifest](https://search.cyberwarex.com/.well-known/x402))
+- [Lordevo Shop](https://shop.lordevo.com/api/quick/seo-page) — Pay-per-call on-page SEO check of one URL for AI agents: title and meta description length, H1, canonical, noindex, structured data and AI-crawler access, paid in USDC on Base via x402. Example: `GET /api/quick/seo-page?url=https://example.com`.
 
 ## Security
 
