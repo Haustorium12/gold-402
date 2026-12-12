@@ -16,8 +16,8 @@ Client and server-side libraries for building with x402. Start with the official
 
 ---
 
-> ★ **Featured — November 2026: [pay-kit](https://github.com/solana-foundation/pay-kit)**
-> The Solana Foundation's toolkit for putting a stablecoin paywall on an HTTP route, with source in nine languages: TypeScript, Rust, Go, Python, Ruby, PHP, Lua, Kotlin and Swift. Each has its own test files. Last commit 2026-11-09.
+> ★ **Featured — December 2026: [r402](https://github.com/qntx/r402)**
+> x402 in Rust, split into 22 crates, with separate ones for each chain family from EVM and Solana to Stellar, NEAR, Hedera, Tron and XRPL. Release 0.22.0 on 2026-11-28 closed six RustSec security advisories in its dependencies.
 
 ## TypeScript / JavaScript
 

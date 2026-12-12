@@ -10,8 +10,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 
 ---
 
-> ★ **Featured — November 2026: [zaref](https://zaref.dev/.well-known/x402.json)**
-> South African reference data as JSON: fuel prices, repo and prime rates, CPI, tax tables, VAT, tolls. Every answer carries its source URL and an effective date. The free public-holidays route, read 2026-11-18, lists the 4 November election-day holiday with its Gazette notice.
+> ★ **Featured — December 2026: [Bosco Labs](https://api.boscolabs.dev/.well-known/x402)**
+> Thirty routes over official records: SEC filings, company registers in the UK, Denmark and Norway, EU and Dutch law, sanctions lists, FDA drug safety and US federal awards. A free planner turns a plain question into the exact calls it would make, with a price cap on each, before anything is charged. On 2026-12-02 it read "Is Rosneft on the EU sanctions list?" as one sanctions-screening call capped at $0.01.
 
 ## AI Services
 - [Liam Tools](https://liam-tools-x402-lab.evangrant69420.workers.dev/v1/numbers) — JSON utilities for agents (numeric summaries, text metrics, normalization, budget checks). HTTP POST to /v1/numbers with {"values":[1,2,3]} returns x402 v2 HTTP 402 with XRP 0.01 on XRPL mainnet (xrpl:0); verified payment returns numeric summary JSON. [Discovery](https://liam-tools-x402-lab.evangrant69420.workers.dev/.well-known/x402) | [OpenAPI](https://liam-tools-x402-lab.evangrant69420.workers.dev/openapi.json).

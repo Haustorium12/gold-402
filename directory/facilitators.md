@@ -8,8 +8,8 @@ Payment verification and settlement services for x402. A facilitator verifies pa
 
 ---
 
-> ★ **Featured — November 2026: [Ultravioleta DAO](https://facilitator.ultravioletadao.xyz)**
-> No key to point at it, and it publishes its own counts at /api/stats, failures included: on 2026-11-18 it showed 59,132 settled and 14,600 failed by its own records. Receipts are signed, with the public keys at /.well-known/receipt-keys.json.
+> ★ **Featured — December 2026: [OpenZeppelin Relayer x402 Plugin](https://github.com/openzeppelin/relayer-plugin-x402-facilitator)**
+> OpenZeppelin's plugin lets a Relayer you run act as an x402 facilitator, paying network fees for the payer; for now it settles on Stellar. Release 0.6.0 (2026-11-03) sends each settlement with an idempotency key, so a resend after a lost reply gets back the same transaction, and calls a settlement still unconfirmed at its deadline "not final" rather than failed.
 
 ## Hosted Facilitators
 

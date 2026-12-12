@@ -6,6 +6,24 @@ Selection criteria are documented in [CONTRIBUTING.md](CONTRIBUTING.md#24k-featu
 
 ---
 
+## December 2026 — The Slate
+
+One pick per shelf. MCP Servers, Frameworks, Security, Ecosystem, The Global Agent Economy, Learning, Community, Market Data and Aggregators & Proxies ran empty.
+
+**APIs & Services — [Bosco Labs](https://api.boscolabs.dev/.well-known/x402)**
+Thirty routes over official records: SEC filings, company registers in the UK, Denmark and Norway, EU and Dutch law, sanctions lists, FDA drug safety and US federal awards. A free planner turns a plain question into the exact calls it would make, with a price cap on each, before anything is charged. On 2026-12-02 it read "Is Rosneft on the EU sanctions list?" as one sanctions-screening call capped at $0.01.
+
+**SDKs & Libraries — [r402](https://github.com/qntx/r402)**
+x402 in Rust, split into 22 crates, with separate ones for each chain family from EVM and Solana to Stellar, NEAR, Hedera, Tron and XRPL. Release 0.22.0 on 2026-11-28 closed six RustSec security advisories in its dependencies.
+
+**Facilitators — [OpenZeppelin Relayer x402 Plugin](https://github.com/openzeppelin/relayer-plugin-x402-facilitator)**
+OpenZeppelin's plugin lets a Relayer you run act as an x402 facilitator, paying network fees for the payer; for now it settles on Stellar. Release 0.6.0 (2026-11-03) sends each settlement with an idempotency key, so a resend after a lost reply gets back the same transaction, and calls a settlement still unconfirmed at its deadline "not final" rather than failed.
+
+**Tools — [x402-proxy](https://github.com/cascade-protocol/x402-proxy)**
+It works like curl for paid APIs. When an answer comes back 402 it pays, streams the body to stdout and writes the payment details to stderr, so pipes stay clean; it speaks x402 and MPP and also runs as an MCP proxy for agents. npm counted 1,539 downloads from 2026-11-02 to 2026-12-01.
+
+---
+
 ## November 2026 — The Slate
 
 One pick per shelf. MCP Servers, Security, Ecosystem, The Global Agent Economy, Community, Market Data and Aggregators & Proxies ran empty.

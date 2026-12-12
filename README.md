@@ -91,22 +91,22 @@ We index that world too, including surfaces no English-language directory carrie
 
 ## Featured This Month
 
-[![24K Featured](https://img.shields.io/badge/24K_Featured-2026--11-C0C0C0?style=plastic)](FEATURED.md)
+[![24K Featured](https://img.shields.io/badge/24K_Featured-2026--12-C0C0C0?style=plastic)](FEATURED.md)
 
-**November 2026 — one pick per shelf.** Each shelf opens with its pick and the write-up. Selection is the maintainers' judgment: well-built, actively used, worth a second look. A shelf with no pick that clears the bar runs empty — the empty slot is also a verdict.
+**December 2026 — one pick per shelf.** Each shelf opens with its pick and the write-up. Selection is the maintainers' judgment: well-built, actively used, worth a second look. A shelf with no pick that clears the bar runs empty — the empty slot is also a verdict.
 
-| Shelf | November pick |
+| Shelf | December pick |
 |---|---|
-| APIs & Services | [zaref](https://zaref.dev/.well-known/x402.json) |
+| APIs & Services | [Bosco Labs](https://api.boscolabs.dev/.well-known/x402) |
 | MCP Servers | — |
-| SDKs & Libraries | [pay-kit](https://github.com/solana-foundation/pay-kit) |
-| Facilitators | [Ultravioleta DAO](https://facilitator.ultravioletadao.xyz) |
-| Frameworks | [Agent Commerce Gateway](https://github.com/devlab-group/agent-commerce) |
-| Tools | [Red Team Blue Team Agent Fabric](https://github.com/msaleme/red-team-blue-team-agent-fabric) |
+| SDKs & Libraries | [r402](https://github.com/qntx/r402) |
+| Facilitators | [OpenZeppelin Relayer x402 Plugin](https://github.com/openzeppelin/relayer-plugin-x402-facilitator) |
+| Frameworks | — |
+| Tools | [x402-proxy](https://github.com/cascade-protocol/x402-proxy) |
 | Security | — |
 | Ecosystem | — |
 | The Global Agent Economy | — |
-| Learning | [Settlens payment-policy regression guide](https://settlens.com/blog/check-x402-payment-policy) |
+| Learning | — |
 | Community | — |
 | Market Data | — |
 | Aggregators & Proxies | — |
