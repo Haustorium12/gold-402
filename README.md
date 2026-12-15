@@ -120,7 +120,7 @@ We index that world too, including surfaces no English-language directory carrie
 
 **This week** (Dec 14—20)
 
-_No new listings yet._
+- **[Holosol](https://holosol.xyz)** — Pay-per-call x402 v2 multi-chain JSON-RPC, WebSockets, and Yellowstone gRPC gateway covering Solana and 13 EVM chains (Ethereum, Base, Arbitrum, Optimism, Polygon, Avalanche, BNB, Monad, Sei, X Layer, HyperEVM, Elysium, Robinhood Chain) with 100x+ auto-chunked read limits (`10k getMultipleAccounts`, `500k eth_getLogs`), zero API keys, and live settlement verified across PayAI, Kobaru, and Ultravioleta (`$0.0001`/call base). Live production proof: [ftl.holosol.xyz](https://ftl.holosol.xyz). ([OpenAPI](https://holosol.xyz/openapi.json)) ([llms.txt](https://holosol.xyz/llms.txt)) ([Discovery](https://holosol.xyz/.well-known/x402)) ([MCP](https://holosol.xyz/mcp)) ([x402scan](https://www.x402scan.com/server/ae55301d-d896-4e4d-a738-12a731d73def))
 
 **Last week** (Dec 7—13)
 
