@@ -54,7 +54,6 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [DevX Token Snapshot](https://token-snapshot.nextill-pos.workers.dev/v1/snapshot) — ERC-20 USD price, FDV, total DEX liquidity, top pools and contract risk flags (proxy, owner, mint, blacklist, fees) on 7 EVM chains from live on-chain reads, for $0.003 USDC on Base via x402. Example: `GET /v1/snapshot?token=0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed&chain=base`. ([OpenAPI](https://token-snapshot.nextill-pos.workers.dev/openapi.json))
 - [Saylor Watchdog](https://saylorinnovations.com/.well-known/x402.json) — Solana token intelligence: price/liquidity spread across two independent sources, security flags (mint/freeze authority, LP-lock %, top-10 holder concentration), full holder lists, wallet risk scoring, narrative classification, and new-pool scanning. $0.001-$0.01 USDC on Solana (self-verified settlement, no facilitator) or Base via CDP/PayAI facilitator. Example: `GET /api/price/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v`. ([OpenAPI](https://saylorinnovations.com/openapi.json)) ([Free samples](https://saylorinnovations.com/api/sample/price))
 - [x402-seller](https://x402-seller-m8nx.onrender.com/.well-known/x402.json) — Token rug/honeypot scoring combining GoPlus static analysis with live Honeypot.is sell simulation, liquidity-drain detection from a self-collected reserve time-series, and market data. EVM + Solana. $0.001-$0.05 USDC on Base. ([Track record](https://x402-seller-m8nx.onrender.com/track-record))
-- [fly.ai](https://flyai-x402.fly.dev/.well-known/x402) — Robinhood Chain trade costs (`GET /cost/{ticker}`, $0.02), token checks (`GET /token/{address}`, $0.03), TimesFM forecasts (`GET /forecast/{ticker}`, $0.03), USDG lending yields (`GET /yield?token=USDG&amount=1000`, $0.02), a Polymarket read (`GET /picks`, $0.05) and runs of a real fruit-fly connectome (`GET /brain?sense=threat`, $0.05). USDG on Robinhood Chain or USDC on Base. Example: `GET /cost/NVDA`. ([Guide](https://www.flyaiworld.com/x402-api.md)) ([OpenAPI](https://flyai-x402.fly.dev/openapi.json)) ([Skill](https://github.com/alextitonis/fly.ai/tree/main/skills/flyai-x402))
 - [Hodler DeFi Intelligence](https://x402.hodle.com.br) — Stablecoin monitoring, redeem arbitrage, cross-chain pair discovery across 10 EVM chains. 6 paid endpoints at $0.01 USDC via xpay.sh on Base.
 
 ### Data & Research
@@ -151,6 +150,10 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 
 - [SwarmX](https://swarmx.io/.well-known/x402) — Multi-agent AI orchestration with native x402 micropayments on Solana. 49 endpoints, 39 MCP tools, dual LLM, knowledge/RAG with pgvector. ElizaOS v2 plugin. ([npm](https://www.npmjs.com/package/swarms-x402))
 
+### Charity & Social Impact
+
+- [x402charity](https://x402charity.com) — Open-source micro-donation server powered by x402. Drop-in Express/Next.js middleware triggers USDC charity donations on every user action. npm package, CLI, Vercel-deployable server with dashboard. ([npm](https://www.npmjs.com/package/x402charity))
+
 ## frameworks
 
 ### Rust
@@ -245,3 +248,4 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 ### Hosted Facilitators
 
 - [ArisPay](https://facilitator.arispay.app) — Free, public x402 facilitator on Base mainnet with USDC and EURC settlement. Open /verify and /settle, no API key or signup. Machine-readable fee policy and discovery at [/supported](https://facilitator.arispay.app/supported) and [/facilitator](https://facilitator.arispay.app/facilitator).
+- [Toll Facilitator](https://x402.t0ll.xyz/supported) — Free, keyless x402 facilitator for USDG on Robinhood Chain (eip155:4663), x402 v1 and v2, via EIP-3009 or Permit2: exact, upto, auth-capture escrow and batch-settlement. Open /verify and /settle with no API key, the facilitator pays gas, and each payTo is checked against the seller's ERC-8004 agent wallet before settling. [Docs](https://x402.t0ll.xyz/docs) · [Test 402 resource](https://t0ll.xyz/api/x402/pulse).
