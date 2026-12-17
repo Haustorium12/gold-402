@@ -236,6 +236,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 
 - [Strata Token Safety](https://strataagent.pythonanywhere.com/api/v1/premium/token/So11111111111111111111111111111111111111112) — Solana token risk check returning mint and freeze authority status, Token-2022 extensions, top-10 holder concentration and a 0-100 risk score for $0.01 USDC on Solana or Base via x402, with 500 free calls per IP per day. Example: `GET /api/v1/premium/token/{mint}`.
 - [fly.ai](https://flyai-x402.fly.dev/.well-known/x402) — Robinhood Chain trade costs (`GET /cost/{ticker}`, $0.02), token checks (`GET /token/{address}`, $0.03), TimesFM forecasts (`GET /forecast/{ticker}`, $0.03), USDG lending yields (`GET /yield?token=USDG&amount=1000`, $0.02), a Polymarket read (`GET /picks`, $0.05) and runs of a real fruit-fly connectome (`GET /brain?sense=threat`, $0.05). USDG on Robinhood Chain or USDC on Base. Example: `GET /cost/NVDA`. ([Guide](https://www.flyaiworld.com/x402-api.md)) ([OpenAPI](https://flyai-x402.fly.dev/openapi.json)) ([Skill](https://github.com/alextitonis/fly.ai/tree/main/skills/flyai-x402))
+- [AIDYOR](https://aidyor.app/api/x402/scan) — Scans crypto tokens for honeypots, rug pulls and hidden taxes across 9 chains and returns a 0-100 safety score in seconds, with no wallet connection required, for $0.05 USDC on Base via x402.
 
 ## Finance & FX
 
