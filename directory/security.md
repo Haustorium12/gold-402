@@ -80,6 +80,8 @@ Security tools, spending controls, audit resources, and best practices for x402 
 ---
 - [x402 Trust](https://x402-trust.com/.well-known/x402) — Autonomous trust and reliability scoring for every publicly listed x402 endpoint, derived from continuous live probing and on-chain USDC settlement. Live report via POST /v1/x402-trust, free preview via GET /v1/x402-trust-preview.
 
+- [SIMSUE x402](https://simsue-x402.simsuelabs.workers.dev/.well-known/x402) — Two pay-per-call security endpoints for agents on Base mainnet, USDC via x402 v2: `GET /phish?domain=` returns a phishing/drainer verdict (score, matched brand, evidence) from the SIMSUE phish-watch feed for $0.005, and `GET /contract?address=` returns code presence, balance, nonce and known-malicious matches for $0.01. OpenAPI at `/openapi.json`, catalog at `/catalog`. No signup, no API key; the phish verdict is observed feed data, not an audit.
+
 ## Compliance & Sanctions
 
 - [CYBERA Compliance API](https://compliance-api-ruddy.vercel.app) — VASP address identification (20,468 addresses, 29 chains), risk scoring, sanctions/mixer screening. $0.01 USDC on Base.
