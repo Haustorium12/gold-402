@@ -373,6 +373,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [FastAF](https://api.fastaf.co/x402/v1/serp) — Google results as JSON: search, Maps, news, jobs, shopping, Scholar, patents and images, plus page scraping. $0.003–$0.06 USDC per call on Base. ([Site](https://fastaf.co)) ([Manifest](https://api.fastaf.co/.well-known/x402))
 - [ip402](https://ip402.xyz/v1/geo) — Location and network owner for one IPv4 or IPv6 address. $0.01 USDC per call on Base, Solana, Polygon and other chains. ([Site](https://ip402.xyz))
 - [WebLens](https://api.weblens.dev/search) — Page fetch and rendering, search, site crawling, PDF text and research with sources. From $0.0015 USDC per call on Base and Solana. ([Manifest](https://api.weblens.dev/.well-known/x402))
+- [Odile Direct](https://api.odilelabs.com/a2a/v1/x402/audit) — Checks a business website for booking access, metadata and mobile speed when available via `POST /a2a/v1/x402/audit {"site":"https://example.com"}` ($0.25 USDC on Base or Solana), with a homepage-only check at `/a2a/v1/x402/sitecheck` ($0.01).
 
 ## Security
 
