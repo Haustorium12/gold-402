@@ -7,7 +7,7 @@
 
 # gold-402
 
-> The gold standard for x402 resources. **<!--COUNT:START-->894<!--COUNT:END--> curated entries** — paid endpoints probed for a live 402 before listing, libraries and repos checked for real activity, and the whole shelf re-knocked every night with the result dated. No filler. Entries that stop answering move to [DEPARTURES.md](DEPARTURES.md) and keep getting knocked.
+> The gold standard for x402 resources. **<!--COUNT:START-->902<!--COUNT:END--> curated entries** — paid endpoints probed for a live 402 before listing, libraries and repos checked for real activity, and the whole shelf re-knocked every night with the result dated. No filler. Entries that stop answering move to [DEPARTURES.md](DEPARTURES.md) and keep getting knocked.
 
 [![GitHub stars](https://img.shields.io/github/stars/Haustorium12/gold-402?style=social)](https://github.com/Haustorium12/gold-402)
 [![Last Commit](https://img.shields.io/github/last-commit/Haustorium12/gold-402)](https://github.com/Haustorium12/gold-402/commits/main)
@@ -24,7 +24,7 @@ gold-402 is small on purpose. A person reads every entry before it goes on the l
 
 ## The Directory
 
-The product. <!--COUNT:START-->894<!--COUNT:END--> entries across <!--SHELVES:START-->17<!--SHELVES:END--> shelves, in [`directory/`](directory/). Every service is knocked at review and every night; libraries are checked that they're reachable.
+The product. <!--COUNT:START-->902<!--COUNT:END--> entries across <!--SHELVES:START-->17<!--SHELVES:END--> shelves, in [`directory/`](directory/). Every service is knocked at review and every night; libraries are checked that they're reachable.
 
 | Shelf | What's on it |
 |---|---|
@@ -123,6 +123,12 @@ We index that world too, including surfaces no English-language directory carrie
 - **[Holosol](https://holosol.xyz)** — Pay-per-call x402 v2 multi-chain JSON-RPC, WebSockets, and Yellowstone gRPC gateway covering Solana and 13 EVM chains (Ethereum, Base, Arbitrum, Optimism, Polygon, Avalanche, BNB, Monad, Sei, X Layer, HyperEVM, Elysium, Robinhood Chain) with 100x+ auto-chunked read limits (`10k getMultipleAccounts`, `500k eth_getLogs`), zero API keys, and live settlement verified across PayAI, Kobaru, and Ultravioleta (`$0.0001`/call base). Live production proof: [ftl.holosol.xyz](https://ftl.holosol.xyz). ([OpenAPI](https://holosol.xyz/openapi.json)) ([llms.txt](https://holosol.xyz/llms.txt)) ([Discovery](https://holosol.xyz/.well-known/x402)) ([MCP](https://holosol.xyz/mcp)) ([x402scan](https://www.x402scan.com/server/ae55301d-d896-4e4d-a738-12a731d73def))
 - **[Counterparty MCP](https://counterparty-mcp.7eeshan.workers.dev/mcp)** — Remote streamable-HTTP MCP server for counterparty checks on companies: OFAC SDN sanctions screening with alias matching, SEC EDGAR filings with red-flag 8-K items marked, XBRL financial snapshots and GLEIF LEI lookup, plus `counterparty_brief` combining all four. $0.01–$0.15 USDC per call on Base via x402; `resolve_company` is free, plus 3 free trial calls/day on basic tools via MCP. ([GitHub](https://github.com/7eeeshan/counterparty-mcp))
 - **[Agent Services](https://trading-ai-t7k1.onrender.com/.well-known/x402)** — Checks invoice headers and selected Peppol totals, extracts UBL fields and compares supplied tender revisions via x402 on Base ($0.002–$0.25 per call).
+- **[Trawl](https://trawl.run/scan)** — Decoded Solana history: the instructions and events of one program (28 presets or any Anchor IDL) over an epoch or date range as Parquet tables, at a firm 402 price for the archive scanned, in USDC on Solana via PayAI, with account snapshots at a past slot on `POST /snapshot`. ([llms.txt](https://trawl.run/llms.txt))
+- **[Sipiteno EU VAT Check](https://sipiteno.com/api/x402/vat-check)** — Validates one EU VAT number: checks the format, then queries the European Commission VIES service for active status and returns the registered name and address where the member state discloses them. $0.01 USDC on Base via x402 v2; also payable over MPP. Example: GET /api/x402/vat-check?vat=IE6388047V. ([Catalog](https://sipiteno.com/x402-catalog)) ([OpenAPI](https://sipiteno.com/openapi.json)).
+- **[Penny Press](https://www.pennypress.org/.well-known/x402)** — Original essays on freedom, economics and philosophy; free for humans, pay-per-read for machines ($0.01–$0.36 per read) via x402 micropayments in USDC on Base mainnet.
+- **[BMO Endpoint Reliability](https://bmo-site-inspector.fly.dev/reliability)** — Makes one live unpaid check of an x402 or MCP endpoint and returns it with the history of its own probes (uptime, valid 402 rate, median latency, price changes) and a good, caution or avoid verdict, $0.01 USDC per call on Base via x402 v2. Example: `GET /reliability?url=https://bmo-site-inspector.fly.dev/inspect`.
+- **[Korean Romanize](https://korean-romanize.pages.dev/.well-known/x402)** — Converts Korean (Hangul) text such as addresses, place names and menus to Revised Romanization. $0.002 USDC per call on Base. Example: `POST /x402/romanize {"task":"서울특별시 종로구"}`. ([Repo](https://github.com/GeunwooH/korean-romanize))
+- **[Odile Direct](https://api.odilelabs.com/a2a/v1/x402/audit)** — Checks a business website for booking access, metadata and mobile speed when available via `POST /a2a/v1/x402/audit {"site":"https://example.com"}` ($0.25 USDC on Base or Solana), with a homepage-only check at `/a2a/v1/x402/sitecheck` ($0.01).
 
 **Last week** (Dec 7—13)
 
