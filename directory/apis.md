@@ -165,6 +165,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Datos UY/AR](https://datosuyar.dev/uy/cotizaciones) — Official Uruguay and Argentina data: exchange rates, inflation units, holidays, working days and tax ID checks. $0.001–$0.01 USDC per call on Base. ([Site](https://datosuyar.dev)) ([Manifest](https://datosuyar.dev/.well-known/x402))
 - [Voxight](https://www.voxight.online/api/coin-attention) — How fast X is talking about a coin, with sentiment and signs of coordinated promotion. $0.04–$0.31 USDC per call on Base and Solana. ([Site](https://voxight.online)) ([Manifest](https://www.voxight.online/.well-known/x402))
 
+- [Grounded Extract](https://extract.sentinelintel.org/.well-known/x402) — Extract structured JSON from any text with your own schema, and a grounded map showing which values appear in the source, at 0.005 USDC for POST /extract, 0.0015 USDC for GET /extract/sample, 0.003 USDC for POST /screen, 0.001 USDC for POST /weather, and 0.002 USDC for POST /domain on Base.
+
 ## Crypto & DeFi Data
 
 - [AA Signals](https://signals.brobotapp.com/v1/signal/BTC?tier=premium) — Real-time crypto/Bittensor-subnet trading signals (action, confidence, composite score, regime) for 8 symbols, scored live against Kraken data with REAX (Bittensor Subnet 92) confidence-scaling, backed by a public unpaywalled backtest. $0.01-$0.10 USDC on Base mainnet depending on tier (standard tier has a 3-call/day free allowance; `?tier=premium` always requires payment). ([Backtest](https://signals.brobotapp.com/api/track_record)) ([Manifest](https://signals.brobotapp.com/.well-known/x402)) ([llms.txt](https://signals.brobotapp.com/llms.txt))

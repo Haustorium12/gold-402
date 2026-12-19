@@ -49,6 +49,8 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 - [Base Stock Sentinel MCP](https://base-stock-sentinel-mcp.yan8925298.workers.dev/mcp) — Read-only Streamable HTTP MCP server and x402 v2 API for ~100 Base B20 tokenized stocks: corporate-action multiplier drift, cross-pool DEX spread, slippage curves, and optimal multi-pool execution/TWAP plans ($0.01-$0.02 USDC on Base). ([OpenAPI](https://base-stock-sentinel-mcp.yan8925298.workers.dev/openapi.json)) ([Manifest](https://base-stock-sentinel-mcp.yan8925298.workers.dev/.well-known/x402)) ([GitHub](https://github.com/xgbtxy/base-stock-sentinel-mcp))
 
 
+- [Grounded Extract MCP](https://extract.sentinelintel.org/mcp) — The hosted MCP endpoint serves two tools, and grounded_extract costs 0.005 USDC per call and grounded_screen costs 0.003 USDC per call.
+
 ## Crypto & DeFi Intelligence
 - [Strata Solana Tools](https://strataagent.pythonanywhere.com/mcp) — Remote Streamable HTTP MCP server with six tools: Solana token safety (mint and freeze authority, Token-2022 extensions, top-10 holder share, 0-100 risk score), batch screening of up to five mints, DEX price and liquidity, trending tokens, wallet portfolios and a text readability score. $0.01 USDC per paid call on Solana via x402 v2; 500 free calls per IP per day. ([Manifest](https://strataagent.pythonanywhere.com/.well-known/x402.json)) ([OpenAPI](https://strataagent.pythonanywhere.com/openapi.json)) ([Glama](https://glama.ai/mcp/connectors/com.pythonanywhere.strataagent/strata))
 
