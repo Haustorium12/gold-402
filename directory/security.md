@@ -80,6 +80,7 @@ Security tools, spending controls, audit resources, and best practices for x402 
 
 ---
 - [x402 Trust](https://x402-trust.com/.well-known/x402) — Autonomous trust and reliability scoring for every publicly listed x402 endpoint, derived from continuous live probing and on-chain USDC settlement. Live report via POST /v1/x402-trust, free preview via GET /v1/x402-trust-preview.
+- [ARC Open Governance Check](https://noetica-public.fly.dev/.well-known/x402) — Independent examination of an AI agent's claim, action plan, or artifact that returns an Ed25519-signed receipt anyone can verify; POST /v1/check gives 3 free checks per actor per UTC day, then POST /v1/x402/check costs $0.02 (screen), $0.10 (standard) or $1.00 (deep) in USDC on Base via x402, settled through PayAI. Payment buys scrutiny, never a verdict.
 
 ## Compliance & Sanctions
 
