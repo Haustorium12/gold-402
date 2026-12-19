@@ -164,6 +164,9 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Korea API](https://api.koreaapi.dev/v1/holidays) — South Korean data: company lookup, public tenders, grants, holidays, apartment sales, and name and number formatting. $0.001–$0.02 USDC per call on Base. ([Site](https://koreaapi.dev))
 - [Datos UY/AR](https://datosuyar.dev/uy/cotizaciones) — Official Uruguay and Argentina data: exchange rates, inflation units, holidays, working days and tax ID checks. $0.001–$0.01 USDC per call on Base. ([Site](https://datosuyar.dev)) ([Manifest](https://datosuyar.dev/.well-known/x402))
 - [Voxight](https://www.voxight.online/api/coin-attention) — How fast X is talking about a coin, with sentiment and signs of coordinated promotion. $0.04–$0.31 USDC per call on Base and Solana. ([Site](https://voxight.online)) ([Manifest](https://www.voxight.online/.well-known/x402))
+- [Pay Floor 2027](https://bmo-workshop.fly.dev/pay-floor) — US minimum wage and tipped cash wage in force for a place on a date from December 2026 through 2027, with the next change, the official source link and the exact quote, for federal, 29 states, DC and some cities and counties, $0.01 USDC per lookup or $1 for the full table on Base. Example: `GET /pay-floor?place=Denver%2C+CO&date=2027-01-01`.
+- [CleanDoc](https://bmo-workshop.fly.dev/pdf-tables) — Extracts tables from a PDF at a public https address as JSON or CSV with page numbers and positions, up to 15 MB and 30 pages per call, $0.05 USDC per call on Base. Example: `GET /pdf-tables?url=https://example.com/report.pdf&pages=1-5`.
+- [Dry Window](https://bmo-workshop.fly.dev/weather-window) — Ranks the dry, calm, daylight windows of the next 6 days for a US place from the National Weather Service forecast, against the caller's rain, wind and temperature limits, $0.01 USDC per place on Base. Example: `GET /weather-window?place=Denver%2C+CO&hours_needed=3`.
 
 ## Crypto & DeFi Data
 
