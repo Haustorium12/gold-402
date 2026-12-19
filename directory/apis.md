@@ -168,6 +168,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [CleanDoc](https://bmo-workshop.fly.dev/pdf-tables) — Extracts tables from a PDF at a public https address as JSON or CSV with page numbers and positions, up to 15 MB and 30 pages per call, $0.05 USDC per call on Base. Example: `GET /pdf-tables?url=https://example.com/report.pdf&pages=1-5`.
 - [Dry Window](https://bmo-workshop.fly.dev/weather-window) — Ranks the dry, calm, daylight windows of the next 6 days for a US place from the National Weather Service forecast, against the caller's rain, wind and temperature limits, $0.01 USDC per place on Base. Example: `GET /weather-window?place=Denver%2C+CO&hours_needed=3`.
 
+- [Grounded Extract](https://extract.sentinelintel.org/.well-known/x402) — Extract structured JSON from any text with your own schema, and a grounded map showing which values appear in the source, at 0.005 USDC for POST /extract, 0.0015 USDC for GET /extract/sample, 0.003 USDC for POST /screen, 0.001 USDC for POST /weather, and 0.002 USDC for POST /domain on Base.
+
 ## Crypto & DeFi Data
 
 - [AA Signals](https://signals.brobotapp.com/v1/signal/BTC?tier=premium) — Real-time crypto/Bittensor-subnet trading signals (action, confidence, composite score, regime) for 8 symbols, scored live against Kraken data with REAX (Bittensor Subnet 92) confidence-scaling, backed by a public unpaywalled backtest. $0.01-$0.10 USDC on Base mainnet depending on tier (standard tier has a 3-call/day free allowance; `?tier=premium` always requires payment). ([Backtest](https://signals.brobotapp.com/api/track_record)) ([Manifest](https://signals.brobotapp.com/.well-known/x402)) ([llms.txt](https://signals.brobotapp.com/llms.txt))
