@@ -34,6 +34,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 
 - [/deslop](https://mooch.agency/api/deslop) — Removes AI-writing tells (em dashes, hedging, throat-clearing) from a draft, returns cleaned text plus a changelog. $0.10 USDC on Base. Example: `POST /api/deslop {"text":"..."}`. ([Prompt page](https://mooch.agency/prompts/deslop))
 - [Second Opinion](https://secondopinionapi.com/.well-known/x402) — Returns a structured critique of a claim, plan or draft, for an agent that wants its work checked. $0.02 USDC per call on Base. Example: `POST /critique`.
+- [Korean Romanize](https://korean-romanize.pages.dev/.well-known/x402) — Converts Korean (Hangul) text such as addresses, place names and menus to Revised Romanization. $0.002 USDC per call on Base. Example: `POST /x402/romanize {"task":"서울특별시 종로구"}`. ([Repo](https://github.com/GeunwooH/korean-romanize))
 - [true402](https://true402.dev/.well-known/x402) — Pay-per-call agent tools: OpenAI-compatible LLM inference across providers, SEO audits, web extraction, link previews and screenshots. Its manifest lists 32 routes. Example: `POST /api/v1/chat/completions` (quoted $0.0001 USDC on Base when knocked, with Solana also offered).
 
 ---
