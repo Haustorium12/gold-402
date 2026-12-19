@@ -498,6 +498,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [revert.wtf](https://revert.wtf/api/x402/explain) — Explains EVM reverts, RPC errors and wallet failures from the pasted error text. $0.001 USDC per call on Base. ([Site](https://revert.wtf))
 - [LookupKit](https://lookupkit.dev/api/iban_check) — Small lookups and calculators: IBAN, VAT rates, ISBN, time conversion, loans and HTTP codes. $0.001–$0.02 USDC per call on Base. ([Manifest](https://lookupkit.dev/.well-known/x402))
 - [Delx](https://api.delx.ai/api/v1/x402/audit-package-advisories) — Package vulnerability checks, PDF and image text extraction, sanctions screening, transcription and clinical-trial search. $0.001–$0.02 USDC per call on Base and Solana. ([Site](https://delx.ai))
+- [Caliper Hub](https://caliper-hub.caliper-io.workers.dev/v1/dns/rdap?domain=example.com) — 35 pay-per-call utility endpoints for DNS/RDAP, email auth, web-to-Markdown, SEO, IBAN/LEI/EU VAT verification, ECB FX, SEC EDGAR filings and XBRL facts, DeFiLlama TVL/yields/prices, EVM gas/ABI/receipts, x402 preflight, OSV package audits, arXiv, Hacker News, FDA recalls, and weather. $0.001–$0.05 USDC per call on Base via x402 v2. Example: `GET /v1/dns/rdap?domain=example.com`. ([Manifest](https://caliper-hub.caliper-io.workers.dev/.well-known/x402)) ([OpenAPI](https://caliper-hub.caliper-io.workers.dev/openapi.json)) ([llms.txt](https://caliper-hub.caliper-io.workers.dev/llms.txt))
 
 
 ## Niche & Specialty
