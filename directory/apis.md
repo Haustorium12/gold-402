@@ -164,6 +164,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Korea API](https://api.koreaapi.dev/v1/holidays) — South Korean data: company lookup, public tenders, grants, holidays, apartment sales, and name and number formatting. $0.001–$0.02 USDC per call on Base. ([Site](https://koreaapi.dev))
 - [Datos UY/AR](https://datosuyar.dev/uy/cotizaciones) — Official Uruguay and Argentina data: exchange rates, inflation units, holidays, working days and tax ID checks. $0.001–$0.01 USDC per call on Base. ([Site](https://datosuyar.dev)) ([Manifest](https://datosuyar.dev/.well-known/x402))
 - [Voxight](https://www.voxight.online/api/coin-attention) — How fast X is talking about a coin, with sentiment and signs of coordinated promotion. $0.04–$0.31 USDC per call on Base and Solana. ([Site](https://voxight.online)) ([Manifest](https://www.voxight.online/.well-known/x402))
+- [XFeedAPI](https://api.xfeedapi.com/twitter/user/info?userName=github) — Look up a public X (Twitter) profile by username for 0.002 USDC per request on Base. ([Docs](https://xfeedapi.com/docs/x402))
 
 ## Crypto & DeFi Data
 
