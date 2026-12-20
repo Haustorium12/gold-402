@@ -289,6 +289,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [FortiBlox](https://app.fortiblox.com/api/tokens) — Swap quotes, token lists and daily router volume for the X1 blockchain. $0.001–$0.01 USDC per call on Base and Solana. ([Site](https://fortiblox.com))
 - [Degen Scanner](https://intel.degenscan.io/v1/pulse) — Hyperliquid candles and liquidation maps, funding alerts, whale moves and an economic calendar. $0.001–$0.03 USDC per call on Base and Solana. ([Site](https://degenscan.io))
 - [ochinimus](https://x402.ochinimus.app/api/sol-price) — Solana, Bitcoin and Hyperliquid market data: spot prices, funding, liquidations and open interest. From $0.0005 USDC per call on Base, Solana, Polygon and other chains. ([Site](https://ochinimus.app)) ([Manifest](https://x402.ochinimus.app/.well-known/x402))
+- [Extra Market Pulse](https://extra-market-pulse.extra-toolforge-4fba.workers.dev/v1/market/brief) — Perpetual funding rates, cross-venue funding arbitrage, options summaries, and crypto market briefs, $0.005 USDC per call on Base and Solana. ([Manifest](https://extra-market-pulse.extra-toolforge-4fba.workers.dev/.well-known/x402))
+- [Extra Chain Intel](https://extra-chain-intel.extra-toolforge-4fba.workers.dev/v1/token/risk) — On-chain token risk scoring, wallet KYT, DeFi yields, protocol metrics, and stablecoin peg checks, $0.004 USDC per call on Base and Solana. ([Manifest](https://extra-chain-intel.extra-toolforge-4fba.workers.dev/.well-known/x402))
 
 ## Finance & FX
 
@@ -381,6 +383,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [WebLens](https://api.weblens.dev/search) — Page fetch and rendering, search, site crawling, PDF text and research with sources. From $0.0015 USDC per call on Base and Solana. ([Manifest](https://api.weblens.dev/.well-known/x402))
 - [Odile Direct](https://api.odilelabs.com/a2a/v1/x402/audit) — Checks a business website for booking access, metadata and mobile speed when available via `POST /a2a/v1/x402/audit {"site":"https://example.com"}` ($0.25 USDC on Base or Solana), with a homepage-only check at `/a2a/v1/x402/sitecheck` ($0.01).
 - [Minifetch](https://minifetch.com/api/v1/x402/extract/url-content) — Page text, links, metadata and SEO audits for a URL. $0.001–$0.01 USDC per call on Base and Solana. ([Site](https://minifetch.com)) ([Manifest](https://minifetch.com/.well-known/x402))
+- [Extra World Pulse](https://extra-world-pulse.extra-toolforge-4fba.workers.dev/v1/weather/current) — Live weather, FX rates, public holidays, country profiles, IP intelligence, and SEC EDGAR filings, $0.004 USDC per call on Base and Solana. ([Manifest](https://extra-world-pulse.extra-toolforge-4fba.workers.dev/.well-known/x402))
 
 ## Security
 
@@ -420,6 +423,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [InsumerAPI](https://api.insumermodel.com/v1/attest) — Signed yes-or-no answers about what a wallet holds, across many chains. From $0.05 USDC per call on Base, Solana, Polygon and other chains. ([Site](https://insumermodel.com)) ([Manifest](https://api.insumermodel.com/.well-known/x402))
 - [RugBuster](https://x402.rugbuster.io/x402/solana/check) — Token risk checks for Solana and TRON, including what a Solana token's creator did with the supply. $0.01–$0.02 USDC per call on Base. ([Site](https://rugbuster.io))
 - [NetIntel](https://netintel.dev/dns/lookup) — DNS, SSL, WHOIS, email security and website fingerprinting lookups, plus general data and AI routes. $0.001–$0.65 USDC per call on Base and Solana. ([Site](https://netintel.dev)) ([Manifest](https://netintel.dev/.well-known/x402))
+- [Extra Inbox Guard](https://extra-inbox-guard.gangkor1991.workers.dev/v1/scan) — Prompt-injection scanner and sanitizer for untrusted emails, web pages, and agent inputs, $0.005–$0.01 USDC per call on Base and Solana. ([Manifest](https://extra-inbox-guard.gangkor1991.workers.dev/.well-known/x402))
 
 ## Business Intelligence
 
@@ -456,6 +460,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Duo Leads Keywords](https://keywords.duoleads.com/v1/keyword-overview) — Search volume, keyword difficulty, Google rankings, trends and backlinks. $0.012–$0.25 USDC per call on Base. ([Site](https://duoleads.com)) ([Manifest](https://keywords.duoleads.com/.well-known/x402))
 - [JapanAgent Bridge](https://data.japanagent.dev/corp/search) — Company lookup across jurisdictions, and sanctions screening that follows the ownership chain. $0.002–$0.05 USDC per call on Base. ([Site](https://japanagent.dev)) ([Manifest](https://data.japanagent.dev/.well-known/x402))
 - [Lansary](https://mcp.lansary.com/agent/v1/lookup) — Company records by number, ticker, LEI or domain: officers, filings, contracts, patents and market events. $0.002–$0.05 USDC per call on Base, Polygon, Arbitrum and Avalanche. ([Site](https://lansary.com)) ([Manifest](https://mcp.lansary.com/.well-known/x402))
+- [Extra Enterprise Intel](https://extra-enterprise-intel.extra-toolforge-4fba.workers.dev/v1/kyb/entity-search) — KYB entity search, vendor trust, OSS due diligence, government procurement tenders, and sanctions screening, $0.005 USDC per call on Base and Solana. ([Manifest](https://extra-enterprise-intel.extra-toolforge-4fba.workers.dev/.well-known/x402))
 
 ## Infrastructure APIs
 
@@ -501,6 +506,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [LookupKit](https://lookupkit.dev/api/iban_check) — Small lookups and calculators: IBAN, VAT rates, ISBN, time conversion, loans and HTTP codes. $0.001–$0.02 USDC per call on Base. ([Manifest](https://lookupkit.dev/.well-known/x402))
 - [Delx](https://api.delx.ai/api/v1/x402/audit-package-advisories) — Package vulnerability checks, PDF and image text extraction, sanctions screening, transcription and clinical-trial search. $0.001–$0.02 USDC per call on Base and Solana. ([Site](https://delx.ai))
 - [Caliper Hub](https://caliper-hub.caliper-io.workers.dev/v1/dns/rdap?domain=example.com) — 35 pay-per-call utility endpoints for DNS/RDAP, email auth, web-to-Markdown, SEO, IBAN/LEI/EU VAT verification, ECB FX, SEC EDGAR filings and XBRL facts, DeFiLlama TVL/yields/prices, EVM gas/ABI/receipts, x402 preflight, OSV package audits, arXiv, Hacker News, FDA recalls, and weather. $0.001–$0.05 USDC per call on Base via x402 v2. Example: `GET /v1/dns/rdap?domain=example.com`. ([Manifest](https://caliper-hub.caliper-io.workers.dev/.well-known/x402)) ([OpenAPI](https://caliper-hub.caliper-io.workers.dev/openapi.json)) ([llms.txt](https://caliper-hub.caliper-io.workers.dev/llms.txt))
+- [Extra TxKit](https://extra-txkit.gangkor1991.workers.dev/v1/web/extract) — Dual-chain x402 v2 API with web extraction, domain risk, and EVM/Solana transaction preflight endpoints, $0.005–$0.05 USDC on Base and Solana. ([Manifest](https://extra-txkit.gangkor1991.workers.dev/.well-known/x402))
 
 
 ## Niche & Specialty
