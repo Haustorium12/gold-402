@@ -170,6 +170,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Dry Window](https://bmo-workshop.fly.dev/weather-window) — Ranks the dry, calm, daylight windows of the next 6 days for a US place from the National Weather Service forecast, against the caller's rain, wind and temperature limits, $0.01 USDC per place on Base. Example: `GET /weather-window?place=Denver%2C+CO&hours_needed=3`.
 
 - [Grounded Extract](https://extract.sentinelintel.org/.well-known/x402) — Extract structured JSON from any text with your own schema, and a grounded map showing which values appear in the source, at 0.005 USDC for POST /extract, 0.0015 USDC for GET /extract/sample, 0.003 USDC for POST /screen, 0.001 USDC for POST /weather, and 0.002 USDC for POST /domain on Base.
+- [Goofish Hardware Prices](https://dmcu.cn/.well-known/x402) — Second-hand hardware price feed scraped from Goofish (Xianyu, 闲鱼): per-keyword daily low/median series for 18 hardware categories (DDR3, NVMe, Xeon, GPU), updated roughly hourly. $0.01 USDC per 7-day snapshot (GET /xy/quick) or $0.05 per full feed with raw listings (GET /xy/full) on Base via x402. Example: `GET /xy/quick?keyword=3090`. ([OpenAPI](https://dmcu.cn/openapi.json)) ([llms.txt](https://dmcu.cn/llms.txt))
 
 ## Crypto & DeFi Data
 
