@@ -81,6 +81,7 @@ Security tools, spending controls, audit resources, and best practices for x402 
 
 ---
 - [x402 Trust](https://x402-trust.com/.well-known/x402) — Autonomous trust and reliability scoring for every publicly listed x402 endpoint, derived from continuous live probing and on-chain USDC settlement. Live report via POST /v1/x402-trust, free preview via GET /v1/x402-trust-preview.
+- [ARC Open Governance Check](https://noetica-public.fly.dev/.well-known/x402) — Independent examination of an AI agent's claim, action plan, or artifact that returns an Ed25519-signed receipt anyone can verify; POST /v1/check gives 3 free checks per actor per UTC day, then POST /v1/x402/check costs $0.02 (screen), $0.10 (standard) or $1.00 (deep) in USDC on Base via x402, settled through PayAI. Payment buys scrutiny, never a verdict.
 - [Agent Risk Tools](https://x402-endpoints.agenttools-52465f.workers.dev/.well-known/x402) — Pay-per-call crypto risk checks for AI agents over HTTP and a remote MCP server at `/mcp`, USDC on Base via x402 ($0.002-$0.10 per call): address safety verdict (safe/caution/avoid), token risk with buy/sell simulation, safe-to-sign verdict, scam and OFAC screening, contract inspection, wallet approvals, and Aave/Morpho health. 3 free calls per day; scam check 100 free per day.
 
 ## Compliance & Sanctions
