@@ -291,6 +291,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [FortiBlox](https://app.fortiblox.com/api/tokens) — Swap quotes, token lists and daily router volume for the X1 blockchain. $0.001–$0.01 USDC per call on Base and Solana. ([Site](https://fortiblox.com))
 - [Degen Scanner](https://intel.degenscan.io/v1/pulse) — Hyperliquid candles and liquidation maps, funding alerts, whale moves and an economic calendar. $0.001–$0.03 USDC per call on Base and Solana. ([Site](https://degenscan.io))
 - [ochinimus](https://x402.ochinimus.app/api/sol-price) — Solana, Bitcoin and Hyperliquid market data: spot prices, funding, liquidations and open interest. From $0.0005 USDC per call on Base, Solana, Polygon and other chains. ([Site](https://ochinimus.app)) ([Manifest](https://x402.ochinimus.app/.well-known/x402))
+- [AuthiChain Signal](https://signal.authichain.com/api/x402/discovery) — Ranked Base launchpad tape (last rejections, LP, and bytecode) for 0.01 USDC on Base via x402 v2. Unpaid GET returns HTTP 402. ([Manifest](https://signal.authichain.com/.well-known/x402.json)) ([Offer](https://signal.authichain.com/offer)) ([OpenAPI](https://signal.authichain.com/openapi.json)) ([llms.txt](https://signal.authichain.com/llms.txt))
 
 ## Finance & FX
 
