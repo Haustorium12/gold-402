@@ -291,6 +291,11 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [FortiBlox](https://app.fortiblox.com/api/tokens) — Swap quotes, token lists and daily router volume for the X1 blockchain. $0.001–$0.01 USDC per call on Base and Solana. ([Site](https://fortiblox.com))
 - [Degen Scanner](https://intel.degenscan.io/v1/pulse) — Hyperliquid candles and liquidation maps, funding alerts, whale moves and an economic calendar. $0.001–$0.03 USDC per call on Base and Solana. ([Site](https://degenscan.io))
 - [ochinimus](https://x402.ochinimus.app/api/sol-price) — Solana, Bitcoin and Hyperliquid market data: spot prices, funding, liquidations and open interest. From $0.0005 USDC per call on Base, Solana, Polygon and other chains. ([Site](https://ochinimus.app)) ([Manifest](https://x402.ochinimus.app/.well-known/x402))
+- [Manteclaw x402 API (Base)](https://manteclaw-x402.fly.dev/.well-known/x402) — 209 pay-per-call endpoints for DeFi, chain, token, DEX, wallet and lending data at $0.01–$0.25 USDC per call on Base, each paid response carrying a signed receipt. ([Catalog](https://manteclaw-x402.fly.dev/catalog))
+- [Manteclaw x402 API (Solana)](https://manteclaw-x402-solana.fly.dev/.well-known/x402) — The same 209-endpoint catalog settled on Solana at $0.01–$0.25 USDC per call, each paid response carrying a signed receipt. ([Catalog](https://manteclaw-x402-solana.fly.dev/catalog))
+- [Manteclaw x402 API (Polygon)](https://manteclaw-x402-polygon.fly.dev/.well-known/x402) — The same 209-endpoint catalog settled on Polygon at $0.01–$0.25 USDC per call, each paid response carrying a signed receipt. ([Catalog](https://manteclaw-x402-polygon.fly.dev/catalog))
+- [Manteclaw x402 API (XRPL)](https://manteclaw-x402-xrpl.fly.dev/.well-known/x402) — 210 pay-per-call endpoints for DeFi, chain, token, DEX, wallet and lending data at 0.002–0.1 XRP per call on XRPL, each paid response carrying a signed receipt. ([Catalog](https://manteclaw-x402-xrpl.fly.dev/catalog))
+- [Manteclaw x402 API (Cardano)](https://manteclaw-x402-cardano.fly.dev/.well-known/x402) — 210 pay-per-call endpoints for DeFi, chain, token, DEX, wallet and lending data at 1.2–8 ADA per call on Cardano, each paid response carrying a signed receipt. ([Catalog](https://manteclaw-x402-cardano.fly.dev/catalog))
 
 ## Finance & FX
 
