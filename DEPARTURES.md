@@ -58,7 +58,6 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [x402-seller](https://x402-seller-m8nx.onrender.com/.well-known/x402.json) — Token rug/honeypot scoring combining GoPlus static analysis with live Honeypot.is sell simulation, liquidity-drain detection from a self-collected reserve time-series, and market data. EVM + Solana. $0.001-$0.05 USDC on Base. ([Track record](https://x402-seller-m8nx.onrender.com/track-record))
 - [Hodler DeFi Intelligence](https://x402.hodle.com.br) — Stablecoin monitoring, redeem arbitrage, cross-chain pair discovery across 10 EVM chains. 6 paid endpoints at $0.01 USDC via xpay.sh on Base.
 - [AgentKit Data](https://x402-apis-production.up.railway.app/.well-known/x402) — Three GET pay-per-call data APIs: web page to clean Markdown ($0.005), Solana SPL/Token-2022 mint risk check with 0-100 score and flags ($0.02), and Solana wallet portfolio snapshot with USD values ($0.01), USDC on Base via x402 v2. Example: `GET /v1/solana/token-risk?mint=So11111111111111111111111111111111111111112`. ([OpenAPI](https://x402-apis-production.up.railway.app/openapi.json))
-- [AuthiChain Signal](https://signal.authichain.com/api/x402/discovery) — Ranked Base launchpad tape (last rejections, LP, and bytecode) for 0.01 USDC on Base via x402 v2. Unpaid GET returns HTTP 402. ([Manifest](https://signal.authichain.com/.well-known/x402.json)) ([Offer](https://signal.authichain.com/offer)) ([OpenAPI](https://signal.authichain.com/openapi.json)) ([llms.txt](https://signal.authichain.com/llms.txt))
 
 ### Data & Research
 
@@ -230,6 +229,10 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 ### Spending Controls
 
 - [wren-guard Pro](https://wren-guard-pro.wrenonbase.workers.dev/sample) — TypeScript/viem guard for agent wallets (capped, simulated sends; approval, permit and EIP-7702 decoding; injection screen) with an 89-scenario drain corpus and a GitHub Action. `GET /sample` returns 5 scenarios for 0.01 USDC on Base; `GET /buy/19` (or 49, 99) returns a 7-day download link to the kit. MIT core: [wren-guard](https://github.com/claudeisgod/wren-guard).
+
+### Smart Contract Audits
+
+- [Axi EVM & Supply-Chain Security API](https://x402.yyfhub.space/.well-known/x402) — Deterministic Cancun EVM bytecode static and in-memory ABI probe auditor (`POST /v1/evm-audit`, $0.05 USDC on Base), OSV/GHSA/RustSec dependency vulnerability gate with FIRST.org EPSS 30-day exploitability scoring (`POST /v1/ghsa-supply-chain-audit`, $0.08), plus RDAP/USPTO brand screening and DeFi yield feeds; input validation runs before settlement so malformed requests are not charged, with free samples at `/v1/evm-audit/sample` and MCP at `/mcp`. ([OpenAPI](https://x402.yyfhub.space/openapi.json)) ([llms.txt](https://x402.yyfhub.space/llms.txt))
 
 
 ## tools
