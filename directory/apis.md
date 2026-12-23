@@ -67,6 +67,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Sumvid](https://api.sumvid.app/v1/summarize) — Summaries and full transcripts of YouTube videos in the language you ask for, and new-upload checks for a channel. $0.002–$0.03 USDC per call on Base. ([Site](https://sumvid.app)) ([Manifest](https://api.sumvid.app/.well-known/x402))
 - [Treza](https://www.trezalabs.com/api/x402/image) — Images, music, speech and short video from a text prompt. $0.02–$0.42 USDC per call on Base and Solana. ([Site](https://trezalabs.com))
 - [x402ai](https://api.x402ai.dev/api/summarize) — Text embeddings, summaries, short question answering and a rule-based policy check for agent actions. $0.01–$0.04 USDC per call on Base. ([Site](https://x402ai.dev)) ([Manifest](https://api.x402ai.dev/.well-known/x402))
+- [aichat.fyi](https://aichat.fyi/.well-known/x402.json) — OpenAI-compatible chat, Anthropic Messages and OpenRouter completions paid per request via x402 on Solana and Base ($0.0001 USDC per call), with no account or API key.
 
 ## Data & Research
 
