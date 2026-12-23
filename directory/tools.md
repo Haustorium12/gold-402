@@ -4,8 +4,8 @@ Development tools, CLI utilities, monitoring, analytics, and CI/CD integrations 
 
 ---
 
-> ★ **Featured — November 2026: [Red Team Blue Team Agent Fabric](https://github.com/msaleme/red-team-blue-team-agent-fabric)**
-> A security harness for agent endpoints that will not count a test as passed when the target never answered it. Its README says that against a v1 or v2 x402 server only 5 of its x402 probes grade and the rest report INCONCLUSIVE with a reason. Last commit 2026-11-11.
+> ★ **Featured — December 2026: [x402-proxy](https://github.com/cascade-protocol/x402-proxy)**
+> It works like curl for paid APIs. When an answer comes back 402 it pays, streams the body to stdout and writes the payment details to stderr, so pipes stay clean; it speaks x402 and MPP and also runs as an MCP proxy for agents. npm counted 1,539 downloads from 2026-11-02 to 2026-12-01.
 
 ## CLI Tools
 
@@ -38,6 +38,9 @@ Development tools, CLI utilities, monitoring, analytics, and CI/CD integrations 
 - [ToolMeter](https://snappedai.com/toolmeter/) — MCP/x402 seller-readiness tool with pricing metadata, `.well-known/x402`, OpenAPI, agent metadata, listing kit, and buyer-safety checks for paid endpoint launches.
 - [agenteconomy.to](https://agenteconomy.to) — Real-time dashboard tracking agentic economy across x402, ERC-8004, ERC-8183, and MPP protocols on 8 chains. Refreshes every 6 hours.
 - [Dune Analytics x402](https://dune.com/x402) — On-chain metrics: transaction volumes, chain-by-chain analytics, facilitator comparison, revenue/fee metrics.
+- [x402-payer-signals](https://github.com/cipherhouse-hq/x402-payer-signals) — Python library and CLI that scores each payer of an x402 seller on Base with seven onchain signals, such as a shared funder, mechanical payment cadence and wallet age, and reports an estimated organic share of its traffic, not proof; Apache-2.0.
+- [Agent Spend Guard](https://github.com/petrik0982/agent-spend-guard) — Client-side spend controls for x402 agents with daily budgets, payee allow-lists, loop limits, an audit log and a separate key-holding signer.
+- [BMO Endpoint Reliability](https://bmo-site-inspector.fly.dev/reliability) — Makes one live unpaid check of an x402 or MCP endpoint and returns it with the history of its own probes (uptime, valid 402 rate, median latency, price changes) and a good, caution or avoid verdict, $0.01 USDC per call on Base via x402 v2. Example: `GET /reliability?url=https://bmo-site-inspector.fly.dev/inspect`.
 
 ---
 
@@ -51,6 +54,7 @@ Development tools, CLI utilities, monitoring, analytics, and CI/CD integrations 
 - [Tate Programs x402 Surface Checks](https://the402.tateprograms.com/.well-known/x402.json) — Paid launch-readiness checks of a public x402, MPP, Pay.sh or A2A surface, plus a 402 Index health watch and an agent-skill trust check. Its manifest lists four routes, $0.01 USDC per call on Base. Example: `POST /api/x402/triage`.
 - [swornly](https://swornly.luci.ws/.well-known/x402) — Testnet only (Base Sepolia, test USDC). Deterministic checks for agent builders: a dry run that says whether a shell or git command is destructive, a breaking-change diff of an MCP tool list, a stable fingerprint of an MCP tool list, and Markdown to PDF. Its manifest lists four routes, 0.005 to 0.02 test USDC per call. Example: `POST /convert`.
 - [AI Code Review API](https://x402-code-review.x402-cr.workers.dev/.well-known/x402.json) — Testnet only (Base Sepolia, test USDC). AI code review in two depths: a quick pass on naming, style and basic complexity, and a deep pass on security, performance, architecture and error handling. 0.01 test USDC for the quick review, 0.05 for the deep one. Example: `POST /review/quick`.
+- [PayGate402](https://paygate402.com/docs/seller/testnet-demo) — Publishes an existing HTTPS API as an x402 HTTP endpoint and MCP tool, with a public synthetic forecast demo using Base Sepolia test USDC.
 
 ---
 

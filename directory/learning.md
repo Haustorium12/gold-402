@@ -4,9 +4,6 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 
 ---
 
-> ★ **Featured — November 2026: [Settlens payment-policy regression guide](https://settlens.com/blog/check-x402-payment-policy)**
-> How to test x402 payment terms before a release: change the price or the recipient and watch the decision flip, with curl and no wallet. Published 2026-10-15. We ran its approved case and a doubled price on 2026-11-18 and got pay, then do_not_pay.
-
 ## Quick Start Guides
 
 - [x402-starter-kit](https://github.com/dabit3/x402-starter-kit) — Widely-referenced x402 starter kit by Nader Dabit. Full end-to-end example for getting a payment-gated API running quickly. 181★

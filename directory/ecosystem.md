@@ -81,4 +81,3 @@ Infrastructure, A2A protocols, multi-agent orchestration, and marketplace platfo
 
 ## Charity & Social Impact
 
-- [x402charity](https://x402charity.com) — Open-source micro-donation server powered by x402. Drop-in Express/Next.js middleware triggers USDC charity donations on every user action. npm package, CLI, Vercel-deployable server with dashboard. ([npm](https://www.npmjs.com/package/x402charity))
