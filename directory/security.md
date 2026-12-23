@@ -60,7 +60,8 @@ Security tools, spending controls, audit resources, and best practices for x402 
 - [MoneySwitch](https://github.com/dongsheng123132/moneyswitch) — Self-hosted x402 payer with per-agent spending keys, budget and host limits, revocation, and human approval for payments above a configured threshold.
 
 - [MoneyTools x402-guard](https://www.npmjs.com/package/@moneytools-dev/x402-guard) — Buyer-side TypeScript hook that attaches to an official x402Client's onBeforePaymentCreation hook to run Pay Precheck, local per-payment and daily caps, optional Approval Relay, and a payment log before anything is signed; it never loads a key or sends a payment.
-
+- [TrustStile](https://github.com/bklee-droid/truststile) — Buyer-side Python SDK (`pip install truststile`) that wraps the official x402 client transport and checks the payTo wallet before anything is signed: OFAC SDN and UK sanctions lists, 1-2 hop transfers to or from listed wallets, payTo changes against the Bazaar catalog, and a community blocklist; payees with no history get small per-payment and daily caps ($2/$10 by default). Free API key; it never loads a private key. MIT.
+  
 ---
 
 ## Trust & Reputation
