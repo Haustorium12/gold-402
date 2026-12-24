@@ -552,7 +552,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [bitcoind.app](https://www.bitcoind.app/api/v1/methods) — The full list of Bitcoin Core RPC commands in one call. $0.001 USDC per call on Base. ([Site](https://bitcoind.app))
 - [GAMEMAXXING](https://gamemaxxing.baes.so/api/agent/v1/search) — Search over a knowledge base on game design, the games business and game culture. $0.001 USDC per call on Base.
 - [Offline Commerce Cutover QA Kit](https://gptenv-x402-catalog.defcronyke.workers.dev/commerce-kit/v1/download) — Downloads a ZIP with offline CSV import checks, inventory export reconciliation, and a cutover sign-off worksheet for 49 USDC on Base.
-
+- [LGDA Music](https://lgda-music.fly.dev/play) — Human-recorded calm/focus music session play and daily HRV/RMSSD measured check-in, $0.05 USDC per call on Base via x402, signed receipt, no account; /stream downloads also sold there — 27 tracks at $5.99, 9 albums at $14.99. Example: `GET /play` and `GET /check-in` (both answer 402 unpaid). ([Manifest](https://lgda-music.fly.dev/.well-known/x402.json)) ([OpenAPI](https://lgda-music.fly.dev/openapi.json))
 
 ## Production Deployments (High Volume)
 
