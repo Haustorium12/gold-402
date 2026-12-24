@@ -122,6 +122,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [x402 pre-trade token check](https://x402-token-check-production.loudtzu.workers.dev/check) — Pre-trade risk verdict for a Base or Solana token: liquidity from DexScreener, with GeckoTerminal and onchain-reserve fallbacks marked estimated, pool age, honeypot and sell tax, mint and freeze authority, top-holder concentration, and labeled exchange-wallet flags, plus a 0–100 score and reasons. $0.01 USDC on Base via x402. Facts only, not a buy or sell recommendation. Example: `GET /check?chain=base&token=0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b`. ([OpenAPI](https://x402-token-check-production.loudtzu.workers.dev/openapi.json)) ([Discovery](https://x402-token-check-production.loudtzu.workers.dev/.well-known/x402))
 - [RelayShield](https://api.relayshield.net/.well-known/x402.json) — Threat intelligence API with 32 pay-per-call x402 endpoints: phishing and malware URL scans, data-breach lookups, crypto wallet risk, token security, and secret scanning. $0.05–$5.50 USDC per call on Base and Solana. ([Docs](https://api.relayshield.net/docs))
 - [SignalHarness.ai](https://signalharness.ai/.well-known/x402) — Publishes 330 production x402 API services for AI agents covering web and data processing, validation, AI utilities, and blockchain and crypto utilities.
+- [DDG Agent-Payable Services](https://agents.daedalusdevelopmentgroup.com) — Machine-readable security and commerce primitives for AI agents. x402 checkout-conformance audits, MCP/tool security preflight, spend-authorization contracts, browser-agent completion proofs, bounded artifact/model orders. Identity-first (403→402→receipt), 5 settlement networks. $0.01-$5.00 USDC per call. [MCP](https://mcp.daedalusdevelopmentgroup.com/mcp)
 
 ### Web & Geospatial
 
@@ -227,6 +228,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [TaskMarket Trust Score](https://95-217-164-43.sslip.io) — Requester reputation scoring for TaskMarket (taskmarket.dev): given a requester wallet address, returns a 0-100 trust score from on-platform payment history (completed tasks, cancellations-after-submission, expirations, self-awards). $0.001 USDC per call on Base, self-facilitated EIP-3009 exact scheme. Example: `GET /trust/0xADDRESS`. Discovery: `GET /.well-known/x402`.
 
 ### Trust & Reputation
+- [Verdix](https://api.verdixapi.com/.well-known/x402.json) — Checks an EVM address on Base before an agent sends funds to it: OFAC sanctions, scam/phishing lists, live address-poisoning detection, and flagged deployers, answering safe, caution, or danger, $0.01-$0.50 USDC per call, never charged if the check can't complete.
 
 ### Spending Controls
 
