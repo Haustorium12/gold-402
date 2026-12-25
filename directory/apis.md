@@ -423,6 +423,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [InsumerAPI](https://api.insumermodel.com/v1/attest) — Signed yes-or-no answers about what a wallet holds, across many chains. From $0.05 USDC per call on Base, Solana, Polygon and other chains. ([Site](https://insumermodel.com)) ([Manifest](https://api.insumermodel.com/.well-known/x402))
 - [RugBuster](https://x402.rugbuster.io/x402/solana/check) — Token risk checks for Solana and TRON, including what a Solana token's creator did with the supply. $0.01–$0.02 USDC per call on Base. ([Site](https://rugbuster.io))
 - [NetIntel](https://netintel.dev/dns/lookup) — DNS, SSL, WHOIS, email security and website fingerprinting lookups, plus general data and AI routes. $0.001–$0.65 USDC per call on Base and Solana. ([Site](https://netintel.dev)) ([Manifest](https://netintel.dev/.well-known/x402))
+- [RAEN Tool Worker](https://serverless-worker-red.vercel.app/.well-known/x402.json) — Pay-per-call x402 tools for AI agents on Base: EVM address hygiene and poisoning lookalike check ($0.001), Base transaction receipt verification with decoded USDC transfers ($0.001), x402 endpoint scan and grade ($0.01), liveness ping ($0.001); free MCP server at /api/mcp. Example: `GET /api/address-check?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`. ([OpenAPI](https://serverless-worker-red.vercel.app/openapi.json) | [llms.txt](https://serverless-worker-red.vercel.app/llms.txt))
 
 ## Business Intelligence
 
