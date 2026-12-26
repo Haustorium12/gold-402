@@ -20,6 +20,7 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 ## Interactive Learning
 
 - [LearnAI x402 Course](https://www.uselearnai.com/course/x402-protocol) — Interactive AI-guided course covering the x402 payment flow, EIP-3009 gasless transfers, facilitator setup (Coinbase CDP, Cloudflare), middleware integration (Express, Next.js, FastAPI), and AI agent-to-agent payments. Free, no account required.
+- [SafeRoute x402 Payment Checker](https://usesaferoute.com/x402-checker) — Walks sellers through an unpaid GET or POST to their own Base endpoint and explains the USDC challenge, redirect warnings, retry identifiers and discovery metadata.
 
 ---
 
