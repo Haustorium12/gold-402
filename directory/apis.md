@@ -336,6 +336,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [NBU Data by Navistri](https://nbu.navistri.com/v1/rates) — National Bank of Ukraine exchange rates, key rate, inflation and bond auction results. $0.001–$0.003 USDC per call on Base.
 - [Contas da Lia](https://contasdalia.com.br/api/x402/v1/salario-liquido) — Brazilian payroll and tax calculators: net salary, 13th salary, vacation, notice period and Simples Nacional. $0.005 USDC per call on Base and Solana. ([Site](https://contasdalia.com.br)) ([Manifest](https://contasdalia.com.br/.well-known/x402))
 - [QuantX402](https://quantx402.app/api/v1/brief) — Short-term price forecasts and market briefs for crypto pairs and US stocks. From $0.01 USDC per call on Base and Solana. ([Site](https://quantx402.app)) ([Manifest](https://quantx402.app/.well-known/x402))
+- [All AI Data API](https://allai-api.allaihq.workers.dev/.well-known/x402) — Pay-per-call finance, payment-file and validation tools (IBAN and VAT validation, SEPA pain.001 and NACHA files, Swiss QR bills, loan schedules, NPV/IRR, depreciation, cash-flow forecasts); each tool has its own URL, GET or POST. $0.001-$0.25 USDC on Base, 3 free trial calls a day. Example: `POST /v1/tools/iban_validate` with `{"ibans":["GB82WEST12345698765432"]}`. OpenAPI and MCP at /mcp.
 
 ## Web & Geospatial
 
