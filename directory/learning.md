@@ -47,6 +47,7 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 - [Agentic Economy Timeline](https://www.xpay.sh/resources/agentic-economy-timeline/) — Key milestones from early agent research to production x402 deployments.
 - [Agentic Payments Are Finally Useful](https://shorupan.hashnode.dev/agentic-payments-are-finally-useful-what-x402-means-for-founders-in-2026) — What x402 means for founders in 2026.
 - [James Bachini: Why x402 Is An Important Opportunity For Developers](https://www.linkedin.com/pulse/why-x402-important-opportunity-developers-james-bachini-fsjpe) — LinkedIn overview.
+- [Milysec](https://milysec.com/blog/how-x402-works-australia) — Explainer of the x402 version 2 payment flow, the PayAI facilitator, and AUD stablecoin settlement on Solana, with an Australian pay-per-call API as the worked example.
 
 ---
 
