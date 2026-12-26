@@ -463,6 +463,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [JapanAgent Bridge](https://data.japanagent.dev/corp/search) — Company lookup across jurisdictions, and sanctions screening that follows the ownership chain. $0.002–$0.05 USDC per call on Base. ([Site](https://japanagent.dev)) ([Manifest](https://data.japanagent.dev/.well-known/x402))
 - [Lansary](https://mcp.lansary.com/agent/v1/lookup) — Company records by number, ticker, LEI or domain: officers, filings, contracts, patents and market events. $0.002–$0.05 USDC per call on Base, Polygon, Arbitrum and Avalanche. ([Site](https://lansary.com)) ([Manifest](https://mcp.lansary.com/.well-known/x402))
 - [Stablecoin Gateways Data](https://api.stablecoingateways.com/v1/counterparty-check) — Company and domain checks: WHOIS, sanctions lists, LEI records, business days and currency rates. $0.001–$0.01 USDC per call on Base. ([Site](https://stablecoingateways.com)) ([Manifest](https://api.stablecoingateways.com/.well-known/x402))
+- [GetDayKit](https://getdaykit.com/.well-known/x402) — Document evidence, PDF comparison, CSV reconciliation and invoice audits among 27 paid REST endpoints on Base via x402 ($0.005–$0.03 USDC per successful call), with 15 separate free MCP tools. ([OpenAPI](https://getdaykit.com/openapi.json)) ([Examples](https://getdaykit.com/agent-workflows.json))
 
 ## Infrastructure APIs
 
