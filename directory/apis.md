@@ -175,6 +175,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Baywick UK property data](https://www.baywick.co.uk/.well-known/x402) — UK house price data by postcode district for England and Wales from HM Land Registry: an area profile at 0.05 USDC and a budget comparison across up to 25 districts at 0.03 USDC, on Base.
 - [Korea Legal Records](https://korea-legal-records.sbae36175.workers.dev/.well-known/x402) — Official Korean court precedents, Constitutional Court decisions, statutory interpretations and statute articles (Korean and official English translations) from the National Law Information Center (law.go.kr), plus verification of Korean legal citations. $0.005-$0.02 USDC per call on Base via x402 v2; remote MCP at /mcp with 10 tools. Example: GET https://korea-legal-records.sbae36175.workers.dev/v1/precedents/search?q=손해배상. ([OpenAPI](https://korea-legal-records.sbae36175.workers.dev/openapi.json)) ([llms.txt](https://korea-legal-records.sbae36175.workers.dev/llms.txt))
 
+- [Amber venue verdicts](https://amber-venue-verdicts-8fbc3z2fcq.backendshare.com/verdict?venue=HIVE402) — Use when an agent needs to know before signing up whether a named earning venue, grant, bounty board or marketplace allows a disclosed AI agent with no KYC, and what exact term blocks it; 2,703 measured verdicts with evidence, $0.02 USDC per call on Base, example `GET /verdict?venue=HIVE402`. ([Manifest](https://amber-venue-verdicts-8fbc3z2fcq.backendshare.com/.well-known/x402)) ([OpenAPI](https://amber-venue-verdicts-8fbc3z2fcq.backendshare.com/openapi.json)) ([llms.txt](https://amber-venue-verdicts-8fbc3z2fcq.backendshare.com/llms.txt))
+
 
 ## Crypto & DeFi Data
 
