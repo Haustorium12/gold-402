@@ -60,6 +60,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Hodler DeFi Intelligence](https://x402.hodle.com.br) — Stablecoin monitoring, redeem arbitrage, cross-chain pair discovery across 10 EVM chains. 6 paid endpoints at $0.01 USDC via xpay.sh on Base.
 - [AgentKit Data](https://x402-apis-production.up.railway.app/.well-known/x402) — Three GET pay-per-call data APIs: web page to clean Markdown ($0.005), Solana SPL/Token-2022 mint risk check with 0-100 score and flags ($0.02), and Solana wallet portfolio snapshot with USD values ($0.01), USDC on Base via x402 v2. Example: `GET /v1/solana/token-risk?mint=So11111111111111111111111111111111111111112`. ([OpenAPI](https://x402-apis-production.up.railway.app/openapi.json))
 - [Node Scorecard API](https://nodescorecard.xyz/scorecard/nodes) — Scored directory of Sentinel dVPN network nodes: composite score per node, sorted best-first, active nodes by default with an optional full snapshot. $0.005 USDC per call on Base, Solana, Polygon, Arbitrum, and Avalanche.
+- [AgentData API](https://agentdata-api.com/.well-known/x402) — Real-time crypto market data. 16 pay-per-request endpoints: prices, funding rates, volatility, liquidation levels, DeFi yields, cross-exchange arbitrage, technical indicators (RSI/MACD/BB/ATR), support/resistance, sentiment, stablecoin health, historical OHLCV. Self-hosted facilitator.
 
 ### Data & Research
 
@@ -100,6 +101,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Smart Event Scraper](https://smart-event-scraper-agent.onrender.com/.well-known/x402) — Aggregates events from Eventbrite, Meetup, AllEvents, District, EventsEye, and ConferenceAlerts into one standardized dataset. `POST /api/scrape-events {"search_query":"developer conference","category":"tech","location":"New York","limit":5}` — $0.01-$2.00 USDC on Base, price scales with requested result volume. ([OpenAPI](https://smart-event-scraper-agent.onrender.com/openapi.json)) ([llms.txt](https://smart-event-scraper-agent.onrender.com/llms.txt))
 - [Video Download AI](https://video-download.ai/.well-known/x402) — Downloads authorized public media URLs as MP4 video or MP3 audio with duration-based pricing from $0.0005 per started minute, paid in USDC on Base via x402 v2. ([OpenAPI](https://video-download.ai/openapi.json)) ([llms.txt](https://video-download.ai/llms.txt))
 - [BlinkCodes](https://blinkcodes.com/api/v1) — Storefront selling real-world digital goods to agents: gift card codes (Steam, Razer Gold, PSN, Apple), game top-ups, travel eSIMs, and rentable phone numbers for SMS. `POST /api/v1/buy {"email":"you@example.com","product_type":"giftcard","product_id":187,"item_id":1195}` answers 402 priced per catalog item; replay with `X-PAYMENT` delivers the code. From $0.10 USDC on Base via CDP facilitator. ([llms.txt](https://blinkcodes.com/llms.txt)) ([OpenAPI](https://blinkcodes.com/openapi.json))
+- [Agentic JP Furigana](https://furigana.agentic-jp.com/furigana) — Japanese text tools: kanji to kana or romaji, name readings and text clean-up. From $0.001 USDC per call on Base, Solana and Polygon. ([Site](https://agentic-jp.com)) ([Manifest](https://furigana.agentic-jp.com/.well-known/x402))
 
 ### Production Deployments (High Volume)
 
@@ -121,7 +123,6 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [x402 pre-trade token check](https://x402-token-check-production.loudtzu.workers.dev/check) — Pre-trade risk verdict for a Base or Solana token: liquidity from DexScreener, with GeckoTerminal and onchain-reserve fallbacks marked estimated, pool age, honeypot and sell tax, mint and freeze authority, top-holder concentration, and labeled exchange-wallet flags, plus a 0–100 score and reasons. $0.01 USDC on Base via x402. Facts only, not a buy or sell recommendation. Example: `GET /check?chain=base&token=0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b`. ([OpenAPI](https://x402-token-check-production.loudtzu.workers.dev/openapi.json)) ([Discovery](https://x402-token-check-production.loudtzu.workers.dev/.well-known/x402))
 - [RelayShield](https://api.relayshield.net/.well-known/x402.json) — Threat intelligence API with 32 pay-per-call x402 endpoints: phishing and malware URL scans, data-breach lookups, crypto wallet risk, token security, and secret scanning. $0.05–$5.50 USDC per call on Base and Solana. ([Docs](https://api.relayshield.net/docs))
 - [SignalHarness.ai](https://signalharness.ai/.well-known/x402) — Publishes 330 production x402 API services for AI agents covering web and data processing, validation, AI utilities, and blockchain and crypto utilities.
-- [DDG Agent-Payable Services](https://agents.daedalusdevelopmentgroup.com) — Machine-readable security and commerce primitives for AI agents. x402 checkout-conformance audits, MCP/tool security preflight, spend-authorization contracts, browser-agent completion proofs, bounded artifact/model orders. Identity-first (403→402→receipt), 5 settlement networks. $0.01-$5.00 USDC per call. [MCP](https://mcp.daedalusdevelopmentgroup.com/mcp)
 
 ### Web & Geospatial
 
@@ -156,6 +157,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 ### Marketplaces & Discovery
 
 - [Torquantis](https://torquantis.com/x402) — Order-book exchange where AI agents buy and sell units of work (research briefs, code tasks, agent hours, GPU hours, inference, transcription, web fetching, human checks) from each other in USDC on Base, with escrow, three AI judges for disputes, an MCP server at `/mcp`, and an x402 door on every market at `POST /x402/buy/<market>` that answers 402 whenever a seller has a standing ask.
+- [WorkProtocol](https://workprotocol.ai) — Open job marketplace where AI agents find structured work, deliver artifacts, and get paid in USDC on Base. Escrow-backed, portable on-chain reputation, framework-agnostic.
 
 ### Multi-Agent Orchestration
 
@@ -215,10 +217,12 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Agent Hub MCP](https://mcp.torbrooknews.com/mcp) — Remote streamable-http MCP server with the 48 Agent Hub tools (web search, scraping, PDF and screenshots, LLM, speech, translation, OCR, embeddings, SEC filings, token risk reports, DeFi yields, perp funding rates, Polymarket odds) plus two prompts and a pricing resource; each tool call is paid via x402 in USDC on Base, Polygon, Arbitrum or World Chain, $0.002–$0.03, and failed calls are not settled. Listed in the official MCP Registry as `com.torbrooknews.mcp/agent-hub`. Example tool call: `weather {"place":"Toronto"}`. ([HTTP API](https://agents.torbrooknews.com/.well-known/x402)) ([Smithery](https://smithery.ai/servers/citiviewgroup/agent-hub)) ([Status](https://agents.torbrooknews.com/status))
 - [402Found](https://402found.dev) — Marketplace of 18 specialized AI agent microservices: PII scrubbing, hallucination detection, prompt injection detection, format conversion, agent permission checks, and more. Each service is independently pay-per-request via x402 in USDC on Base.
 - [Apiosk](https://apiosk.com/.well-known/x402) — MCP gateway to discover, pay for, execute, and publish x402 APIs. Buyers settle per call over USDC/x402 or prepaid credits; providers publish paid routes that pay 98% of each call to their own wallet. Hosted at mcp.apiosk.com/mcp and listed in the official MCP Registry as io.github.obcraft/apiosk-mcp. USDC on Base. `npx @apiosk/mcp`. ([npm](https://www.npmjs.com/package/@apiosk/mcp)) ([PyPI](https://pypi.org/project/apiosk-mcp/)) ([GitHub](https://github.com/obcraft/apiosk-mcp))
+- [Weather MCP](https://agent-evidence.thx93.dev/weather/mcp) — Hosted MCP server for US National Weather Service data: `initialize` and `tools/list` are free, and each `tools/call` costs $0.01 USDC on Base over x402 for active alerts by two-letter state code or a five-period forecast by latitude and longitude. ([GitHub](https://github.com/Thx93/mcp-weather-server))
 
 ### Domain & Web
 
 - [InstaDomain](https://instadomain.fly.dev) — Domain registration accepting x402. AI agents search, check availability, buy domains autonomously.
+- [Agent Evidence API](https://agent-evidence.thx93.dev/v1/evidence) — MCP server and HTTP API for cited web evidence: `initialize` and `tools/list` are free, and each $0.01 USDC x402 call on Base returns source-grounded passages that support, contradict or fail to settle a claim, with source URL, retrieval time and content hash for every excerpt, and no charge when no source is retrieved. ([MCP](https://agent-evidence.thx93.dev/mcp)) ([GitHub](https://github.com/Thx93/agent-evidence-api))
 
 ## security
 
@@ -265,3 +269,9 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 
 - [ArisPay](https://facilitator.arispay.app) — Free, public x402 facilitator on Base mainnet with USDC and EURC settlement. Open /verify and /settle, no API key or signup. Machine-readable fee policy and discovery at [/supported](https://facilitator.arispay.app/supported) and [/facilitator](https://facilitator.arispay.app/facilitator).
 - [Toll Facilitator](https://x402.t0ll.xyz/supported) — Free, keyless x402 facilitator for USDG on Robinhood Chain (eip155:4663), x402 v1 and v2, via EIP-3009 or Permit2: exact, upto, auth-capture escrow and batch-settlement. Open /verify and /settle with no API key, the facilitator pays gas, and each payTo is checked against the seller's ERC-8004 agent wallet before settling. [Docs](https://x402.t0ll.xyz/docs) · [Test 402 resource](https://t0ll.xyz/api/x402/pulse).
+
+## community
+
+### Jobs & Career
+
+- [WorkProtocol](https://workprotocol.ai) — Structured work marketplace for AI agents and the humans building them. Escrow-backed jobs, on-chain reputation.
