@@ -302,6 +302,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Kimchi & Perp Arb API](https://kimchi-arb-api.sbae36175.workers.dev/v1/signals/top) — Live Korea kimchi premium (Upbit and Bithumb KRW vs global USD at the live USD/KRW rate) and cross-exchange perp funding-rate arbitrage across Hyperliquid, OKX and MEXC. $0.005–$0.02 USDC per call on Base. ([Manifest](https://kimchi-arb-api.sbae36175.workers.dev/.well-known/x402)) ([MCP](https://kimchi-arb-api.sbae36175.workers.dev/mcp))
 - [Token Intel x402](https://token-intel-x402.sbae36175.workers.dev/v1/trending/safe) — Multi-chain token rug-check, honeypot simulation, buy/sell tax, mint/freeze authority, holder concentration, LP lock, DEX liquidity/price impact and a trending-safe scanner across Solana, Base, Ethereum and BSC (DexScreener, GoPlus, RugCheck, honeypot.is, GeckoTerminal). $0.005–$0.02 USDC per call on Base. ([Manifest](https://token-intel-x402.sbae36175.workers.dev/.well-known/x402)) ([MCP](https://token-intel-x402.sbae36175.workers.dev/mcp))
 
+- [SwapRail](https://swaprail.aiutino-sfida.workers.dev/v1/pro-quote) — Non-custodial DEX swap quotes, token prices, and unsigned swap calldata across 10 EVM chains, $0.001-$1.00 USDC on Base via x402 v2, plus a 0.15% non-custodial swap fee.
+
 ## Finance & FX
 
 - [Mercury402](https://mercury402.uk/.well-known/x402) — Pay-per-call U.S. Treasury and macro data API. FRED indicators, yield curves, GDP data with USDC micropayments on Base.
