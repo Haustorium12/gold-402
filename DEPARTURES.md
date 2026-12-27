@@ -30,6 +30,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Zugabot Image Generation](https://zugabot.ai/api/x402/agent/image-generate) — Text-to-image generation via x402: FLUX Schnell ($0.15) or FLUX 2 Pro ($0.50), returns image URL plus dimensions and seed. USDC on Base. `POST` to the endpoint; storefront at [zugabot.ai/x402](https://zugabot.ai/x402).
 - [Liam Tools](https://liam-tools-x402-lab.evangrant69420.workers.dev/v1/numbers) — JSON utilities for agents (numeric summaries, text metrics, normalization, budget checks). HTTP POST to /v1/numbers with {"values":[1,2,3]} returns x402 v2 HTTP 402 with XRP 0.01 on XRPL mainnet (xrpl:0); verified payment returns numeric summary JSON. [Discovery](https://liam-tools-x402-lab.evangrant69420.workers.dev/.well-known/x402) | [OpenAPI](https://liam-tools-x402-lab.evangrant69420.workers.dev/openapi.json).
 - [TinyOps Automation Integration Preflight](https://x402-preflight.tinyopsstudio.com/analyze) — Inspects a public webpage for automation readiness: integration links, forms, robots policy, security headers, and implementation acceptance criteria. `POST` only, $0.03 USDC on Base mainnet. Example: `{"url":"https://example.com"}`. ([Service page](https://tinyopsstudio.com/automation-preflight-api.html))
+- [Second Opinion](https://secondopinionapi.com/.well-known/x402) — Returns a structured critique of a claim, plan or draft, for an agent that wants its work checked. $0.02 USDC per call on Base. Example: `POST /critique`.
 
 ### Business Intelligence
 
@@ -58,7 +59,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [x402-seller](https://x402-seller-m8nx.onrender.com/.well-known/x402.json) — Token rug/honeypot scoring combining GoPlus static analysis with live Honeypot.is sell simulation, liquidity-drain detection from a self-collected reserve time-series, and market data. EVM + Solana. $0.001-$0.05 USDC on Base. ([Track record](https://x402-seller-m8nx.onrender.com/track-record))
 - [Hodler DeFi Intelligence](https://x402.hodle.com.br) — Stablecoin monitoring, redeem arbitrage, cross-chain pair discovery across 10 EVM chains. 6 paid endpoints at $0.01 USDC via xpay.sh on Base.
 - [AgentKit Data](https://x402-apis-production.up.railway.app/.well-known/x402) — Three GET pay-per-call data APIs: web page to clean Markdown ($0.005), Solana SPL/Token-2022 mint risk check with 0-100 score and flags ($0.02), and Solana wallet portfolio snapshot with USD values ($0.01), USDC on Base via x402 v2. Example: `GET /v1/solana/token-risk?mint=So11111111111111111111111111111111111111112`. ([OpenAPI](https://x402-apis-production.up.railway.app/openapi.json))
-- [AuthiChain Signal](https://signal.authichain.com/api/x402/discovery) — Ranked Base launchpad tape (last rejections, LP, and bytecode) for 0.01 USDC on Base via x402 v2. Unpaid GET returns HTTP 402. ([Manifest](https://signal.authichain.com/.well-known/x402.json)) ([Offer](https://signal.authichain.com/offer)) ([OpenAPI](https://signal.authichain.com/openapi.json)) ([llms.txt](https://signal.authichain.com/llms.txt))
+- [Node Scorecard API](https://nodescorecard.xyz/scorecard/nodes) — Scored directory of Sentinel dVPN network nodes: composite score per node, sorted best-first, active nodes by default with an optional full snapshot. $0.005 USDC per call on Base, Solana, Polygon, Arbitrum, and Avalanche.
 
 ### Data & Research
 
@@ -76,7 +77,6 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Genuine Good Grants](https://genuinegood.online/v1/grants/preflight) — Sourced U.S. federal grant search, official notice detail, transparent mission-fit signals, application briefs, and deterministic shortlist preflight checks from current Grants.gov public records, priced from $0.05 to $5.00 USDC on Base through x402 v2. ([Manifest](https://genuinegood.online/.well-known/x402)) ([OpenAPI](https://genuinegood.online/openapi.json)) ([llms.txt](https://genuinegood.online/llms.txt))
 - [Veriton HTML→JSON](https://veriton-html-json-api.netlify.app/v1/html-to-json) — Metered HTML to structured JSON for agents (title/meta/links/headings/images); $0.02 body / $0.05 fetch USDC on Base; prepaid credits or HTTP 402. Example: `POST /v1/html-to-json {"html":"<html><title>Hi</title><h1>X</h1></html>","selector":"h1"}` . ([Docs](https://veriton-dev.github.io/veriton-micro-dev/api/)) ([OpenAPI](https://veriton-html-json-api.netlify.app/openapi.json)) ([Manifest](https://veriton-html-json-api.netlify.app/.well-known/x402)) ([MCP](https://veriton-html-json-api.netlify.app/mcp)) ([GitHub](https://github.com/veriton-dev/veriton-micro-dev))
 - [zaref](https://zaref.dev/.well-known/x402.json) — South African reference data as cited JSON: fuel prices, repo and prime rates, CPI, tax tables, VAT, tolls, municipal tariffs, wages and grants, plus calculators and history. Its manifest lists 71 routes, from $0.005 USDC per call on Base. Example: `GET /v1/fuel-prices`.
-- [TrollBridge](https://mini-tollbooth.onrender.com/.well-known/x402) — 101 pay-per-call intel lanes for AI agents on Base and Solana ($0.005–$30, most at $0.02–$0.10, USDC via x402 v2, CDP facilitator), covering bounty boards, verdicts, token and contract safety screens, and DeFi data. Example: `GET /gas?network=base`. [OpenAPI](https://mini-tollbooth.onrender.com/openapi.json) · [Manifest](https://mini-tollbooth.onrender.com/.well-known/x402) · [MCP](https://trollbridge-mcp-http.onrender.com) · [GitHub](https://github.com/eric-tijerina/mini-tollbooth)
 
 ### Finance & FX
 
@@ -121,6 +121,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [x402 pre-trade token check](https://x402-token-check-production.loudtzu.workers.dev/check) — Pre-trade risk verdict for a Base or Solana token: liquidity from DexScreener, with GeckoTerminal and onchain-reserve fallbacks marked estimated, pool age, honeypot and sell tax, mint and freeze authority, top-holder concentration, and labeled exchange-wallet flags, plus a 0–100 score and reasons. $0.01 USDC on Base via x402. Facts only, not a buy or sell recommendation. Example: `GET /check?chain=base&token=0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b`. ([OpenAPI](https://x402-token-check-production.loudtzu.workers.dev/openapi.json)) ([Discovery](https://x402-token-check-production.loudtzu.workers.dev/.well-known/x402))
 - [RelayShield](https://api.relayshield.net/.well-known/x402.json) — Threat intelligence API with 32 pay-per-call x402 endpoints: phishing and malware URL scans, data-breach lookups, crypto wallet risk, token security, and secret scanning. $0.05–$5.50 USDC per call on Base and Solana. ([Docs](https://api.relayshield.net/docs))
 - [SignalHarness.ai](https://signalharness.ai/.well-known/x402) — Publishes 330 production x402 API services for AI agents covering web and data processing, validation, AI utilities, and blockchain and crypto utilities.
+- [DDG Agent-Payable Services](https://agents.daedalusdevelopmentgroup.com) — Machine-readable security and commerce primitives for AI agents. x402 checkout-conformance audits, MCP/tool security preflight, spend-authorization contracts, browser-agent completion proofs, bounded artifact/model orders. Identity-first (403→402→receipt), 5 settlement networks. $0.01-$5.00 USDC per call. [MCP](https://mcp.daedalusdevelopmentgroup.com/mcp)
 
 ### Web & Geospatial
 
@@ -226,10 +227,15 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [TaskMarket Trust Score](https://95-217-164-43.sslip.io) — Requester reputation scoring for TaskMarket (taskmarket.dev): given a requester wallet address, returns a 0-100 trust score from on-platform payment history (completed tasks, cancellations-after-submission, expirations, self-awards). $0.001 USDC per call on Base, self-facilitated EIP-3009 exact scheme. Example: `GET /trust/0xADDRESS`. Discovery: `GET /.well-known/x402`.
 
 ### Trust & Reputation
+- [Verdix](https://api.verdixapi.com/.well-known/x402.json) — Checks an EVM address on Base before an agent sends funds to it: OFAC sanctions, scam/phishing lists, live address-poisoning detection, and flagged deployers, answering safe, caution, or danger, $0.01-$0.50 USDC per call, never charged if the check can't complete.
 
 ### Spending Controls
 
 - [wren-guard Pro](https://wren-guard-pro.wrenonbase.workers.dev/sample) — TypeScript/viem guard for agent wallets (capped, simulated sends; approval, permit and EIP-7702 decoding; injection screen) with an 89-scenario drain corpus and a GitHub Action. `GET /sample` returns 5 scenarios for 0.01 USDC on Base; `GET /buy/19` (or 49, 99) returns a 7-day download link to the kit. MIT core: [wren-guard](https://github.com/claudeisgod/wren-guard).
+
+### Smart Contract Audits
+
+- [Axi EVM & Supply-Chain Security API](https://x402.yyfhub.space/.well-known/x402) — Deterministic Cancun EVM bytecode static and in-memory ABI probe auditor (`POST /v1/evm-audit`, $0.05 USDC on Base), OSV/GHSA/RustSec dependency vulnerability gate with FIRST.org EPSS 30-day exploitability scoring (`POST /v1/ghsa-supply-chain-audit`, $0.08), plus RDAP/USPTO brand screening and DeFi yield feeds; input validation runs before settlement so malformed requests are not charged, with free samples at `/v1/evm-audit/sample` and MCP at `/mcp`. ([OpenAPI](https://x402.yyfhub.space/openapi.json)) ([llms.txt](https://x402.yyfhub.space/llms.txt))
 
 
 ## tools
