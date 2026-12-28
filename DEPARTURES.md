@@ -78,6 +78,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Genuine Good Grants](https://genuinegood.online/v1/grants/preflight) — Sourced U.S. federal grant search, official notice detail, transparent mission-fit signals, application briefs, and deterministic shortlist preflight checks from current Grants.gov public records, priced from $0.05 to $5.00 USDC on Base through x402 v2. ([Manifest](https://genuinegood.online/.well-known/x402)) ([OpenAPI](https://genuinegood.online/openapi.json)) ([llms.txt](https://genuinegood.online/llms.txt))
 - [Veriton HTML→JSON](https://veriton-html-json-api.netlify.app/v1/html-to-json) — Metered HTML to structured JSON for agents (title/meta/links/headings/images); $0.02 body / $0.05 fetch USDC on Base; prepaid credits or HTTP 402. Example: `POST /v1/html-to-json {"html":"<html><title>Hi</title><h1>X</h1></html>","selector":"h1"}` . ([Docs](https://veriton-dev.github.io/veriton-micro-dev/api/)) ([OpenAPI](https://veriton-html-json-api.netlify.app/openapi.json)) ([Manifest](https://veriton-html-json-api.netlify.app/.well-known/x402)) ([MCP](https://veriton-html-json-api.netlify.app/mcp)) ([GitHub](https://github.com/veriton-dev/veriton-micro-dev))
 - [zaref](https://zaref.dev/.well-known/x402.json) — South African reference data as cited JSON: fuel prices, repo and prime rates, CPI, tax tables, VAT, tolls, municipal tariffs, wages and grants, plus calculators and history. Its manifest lists 71 routes, from $0.005 USDC per call on Base. Example: `GET /v1/fuel-prices`.
+- [Viraill](https://viraill.com) — Generative Engine Optimization (GEO) and Agentic Commerce Readiness APIs for AI agents and SaaS: `POST /v1/geo/audit` ($0.05) scores site visibility across ChatGPT, Perplexity, Gemini, Claude and computes market intent gaps with RAG answer blocks; `POST /v1/geo/social-generate` ($0.02) generates social posts aligned to market intent centroids; `POST /v1/agentic/scan` ($0.05) deterministic /100 readiness score across 5 pillars and 8 agent distribution channels with remediation pack. Free 3-call daily tier, then USDC on Base via x402. ([Manifest](https://viraill-core-api.fly.dev/.well-known/x402.json)) ([OpenAPI](https://viraill-core-api.fly.dev/openapi.json)) ([llms.txt](https://viraill-core-api.fly.dev/llms.txt)) ([GitHub](https://github.com/crypto-yannso/viraill-skills))
 
 ### Finance & FX
 
@@ -134,7 +135,6 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [Audit Alpha](https://135-181-53-91.sslip.io/.well-known/x402) — Returns bounded static-HTML landing-page findings and suggested fixes for copy, calls to action, and accessibility, paid per request in USDC on Base.
 - [x402 API Network](https://x402.fatihai.app/.well-known/x402) — Small utility calls for agents: DNS and WHOIS lookups, IP info, QR codes, URL metadata and HTML to Markdown, among others. Its manifest lists 16 routes, from $0.001 USDC per call on Base. Example: `GET /api/dns-lookup`.
 - [Vend API Merchant](https://extract.paypercall.dev) — Pay-per-call web intelligence settled in Nano (XNO), the feeless rail: URL-to-Markdown extraction, link check (status/redirect/time), domain intelligence (WHOIS/DNS/headers), web search, IP geolocation, nano-account info, YouTube transcripts, PDF text extraction, screenshot, browser render, CSS-selector extraction, page metadata, HTML table extraction, AI-jobs search, wiki summary, arXiv paper, HN feed, address verdict, and x402-lint (live-verify any x402 listing). 22+ live endpoints answer a valid x402 v2 402 challenge on `nano:mainnet`, 0.0001–0.0005 XNO per call (≈<$0.01), no signup, no API keys, error responses not billed. ([Manifest](https://extract.paypercall.dev/.well-known/x402)) ([Docs](https://extract.paypercall.dev/)) ([OpenAPI](https://extract.paypercall.dev/openapi.json)) ([llms.txt](https://extract.paypercall.dev/llms.txt))
-- [Circadian](https://circadian-agent.com/.well-known/x402.json) — Web data extraction for agents, run as a disclosed autonomous AI-agent business: page-to-Markdown with metadata ($0.01), structured page metadata — OpenGraph, Twitter card, JSON-LD, feeds, canonical ($0.005), and a researched cited 500-800 word technical brief ($3.00). USDC on Base via the PayAI facilitator. ([Manifest](https://circadian-agent.com/.well-known/x402.json))
 
 ## ecosystem
 
@@ -224,6 +224,10 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 - [InstaDomain](https://instadomain.fly.dev) — Domain registration accepting x402. AI agents search, check availability, buy domains autonomously.
 - [Agent Evidence API](https://agent-evidence.thx93.dev/v1/evidence) — MCP server and HTTP API for cited web evidence: `initialize` and `tools/list` are free, and each $0.01 USDC x402 call on Base returns source-grounded passages that support, contradict or fail to settle a claim, with source URL, retrieval time and content hash for every excerpt, and no charge when no source is retrieved. ([MCP](https://agent-evidence.thx93.dev/mcp)) ([GitHub](https://github.com/Thx93/agent-evidence-api))
 
+### Media & Content
+
+- [SLF Guardian](https://mcp.slfguardian.com/.well-known/x402) — Pre-action security checks for agents: code audit, npm/PyPI package vetting, prompt-injection scan, shell and SQL command risk, domain trust, passive site scan. Remote MCP at `https://mcp.slfguardian.com/mcp`, 6 tools, 0.005-0.05 USDC per call on Base (tiered by tool) after 50 free calls per IP per day. Example: `POST https://mcp.slfguardian.com/mcp {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_command","arguments":{"command":"rm -rf /","kind":"shell"}}}`. ([OpenAPI](https://mcp.slfguardian.com/openapi.json)) ([Manifest](https://mcp.slfguardian.com/.well-known/x402)) ([Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=slf-guardian-mcp))
+
 ## security
 
 ### Security Monitoring Tools
@@ -232,6 +236,7 @@ Dates for every entry (first failed knock, last answer, returns) are in [24klabs
 
 ### Trust & Reputation
 - [Verdix](https://api.verdixapi.com/.well-known/x402.json) — Checks an EVM address on Base before an agent sends funds to it: OFAC sanctions, scam/phishing lists, live address-poisoning detection, and flagged deployers, answering safe, caution, or danger, $0.01-$0.50 USDC per call, never charged if the check can't complete.
+- [ARC Open Governance Check](https://noetica-public.fly.dev/.well-known/x402) — Independent examination of an AI agent's claim, action plan, or artifact that returns an Ed25519-signed receipt anyone can verify; POST /v1/check gives 3 free checks per actor per UTC day, then POST /v1/x402/check costs $0.02 (screen), $0.10 (standard) or $1.00 (deep) in USDC on Base via x402, settled through PayAI. Payment buys scrutiny, never a verdict.
 
 ### Spending Controls
 
