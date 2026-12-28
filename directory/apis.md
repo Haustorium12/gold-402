@@ -406,6 +406,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Odile Direct](https://api.odilelabs.com/a2a/v1/x402/audit) — Checks a business website for booking access, metadata and mobile speed when available via `POST /a2a/v1/x402/audit {"site":"https://example.com"}` ($0.25 USDC on Base or Solana), with a homepage-only check at `/a2a/v1/x402/sitecheck` ($0.01).
 - [Minifetch](https://minifetch.com/api/v1/x402/extract/url-content) — Page text, links, metadata and SEO audits for a URL. $0.001–$0.01 USDC per call on Base and Solana. ([Site](https://minifetch.com)) ([Manifest](https://minifetch.com/.well-known/x402))
 
+- [x402 Weather Agent](https://x402-weather-agent.onrender.com/.well-known/x402) — Weather and Polymarket temperature-market data for AI agents: free settlement checker and any-city two-day forecasts, paid routes at $0.01 (briefing), $0.03 (market brief) and $0.02-$0.05 (signals) USDC on Base and Celo via x402. Example: GET /briefing?city=NYC. ([Site](https://x402-weather-agent.onrender.com)) ([OpenAPI](https://x402-weather-agent.onrender.com/openapi.json)) ([MCP](https://x402-weather-agent.onrender.com/mcp)) ([GitHub](https://github.com/pedieth/x402-weather-agent))
+
 ## Security
 
 - [ShieldAPI](https://shield.vainplex.dev/.well-known/x402.json) — Security intelligence for AI agents. Password breach (900M+ HIBP hashes), email breach, domain/IP reputation, URL safety, prompt injection detection, skill security analysis. $0.001-$0.02 USDC on Base. [MCP Server](https://www.npmjs.com/package/shieldapi-mcp)
