@@ -314,6 +314,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Token Intel x402](https://token-intel-x402.sbae36175.workers.dev/v1/trending/safe) — Multi-chain token rug-check, honeypot simulation, buy/sell tax, mint/freeze authority, holder concentration, LP lock, DEX liquidity/price impact and a trending-safe scanner across Solana, Base, Ethereum and BSC (DexScreener, GoPlus, RugCheck, honeypot.is, GeckoTerminal). $0.005–$0.02 USDC per call on Base. ([Manifest](https://token-intel-x402.sbae36175.workers.dev/.well-known/x402)) ([MCP](https://token-intel-x402.sbae36175.workers.dev/mcp))
 
 - [SwapRail](https://swaprail.aiutino-sfida.workers.dev/v1/pro-quote) — Non-custodial DEX swap quotes, token prices, and unsigned swap calldata across 10 EVM chains, $0.001-$1.00 USDC on Base via x402 v2, plus a 0.15% non-custodial swap fee.
+- [Birdeye Data](https://public-api.birdeye.so/x402/defi/price?address=So11111111111111111111111111111111111111112) — Returns onchain token prices, OHLCV, liquidity, trades, holders, token security, and wallet PnL across 70 routes for Solana and EVM chains, for $0.003 USDC per call on Solana via x402 v2. Example: `GET /x402/defi/price?address=So11111111111111111111111111111111111111112`. ([Docs](https://data.birdeye.so/docs/resources/x402)) ([Route list](https://public-api.birdeye.so/x402/discover))
 
 ## Finance & FX
 
