@@ -31,6 +31,8 @@ Server-side integrations for accepting x402 payments, and agent frameworks with 
 
 ### FastAPI
 - [FastAPI example](https://github.com/x402-foundation/x402/tree/main/examples/python) — Official complete FastAPI implementation with x402 payment middleware.
+- [x402-api-pack1](https://github.com/rogzd7dev/x402-api-pack1) — Offline-first Python prototype of x402-style paid API endpoints with mock payment verification and no real on-chain settlement, not intended for production (MIT).
+
 
 ---
 
