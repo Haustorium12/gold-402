@@ -486,6 +486,8 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Stablecoin Gateways Data](https://api.stablecoingateways.com/v1/counterparty-check) — Company and domain checks: WHOIS, sanctions lists, LEI records, business days and currency rates. $0.001–$0.01 USDC per call on Base. ([Site](https://stablecoingateways.com)) ([Manifest](https://api.stablecoingateways.com/.well-known/x402))
 - [GetDayKit](https://getdaykit.com/.well-known/x402) — Document evidence, PDF comparison, CSV reconciliation and invoice audits among paid REST endpoints on Base via x402 ($0.005–$0.03 USDC per successful call), with 15 separate free MCP tools. ([OpenAPI](https://getdaykit.com/openapi.json)) ([Examples](https://getdaykit.com/agent-workflows.json))
 
+- [Porchlight x402 Toll](https://porchlightbots.com/x402/verify_contractor_license?name=Test%20Electric&state=TX) — Pay-per-call confirmed-data API with 212 datasets and no account or API key, including `verify_business` ($0.02) and `verify_contractor_license` ($0.02, contractor-license verdicts from state registries covering 654,701 licenses in CT, TX, WA, OR, CO, NY, IL and DE) in USDC on Base via x402 v2. Example: `GET /x402/verify_contractor_license?name=Test%20Electric&state=TX`. ([Pricing](https://porchlightbots.com/x402/pricing))
+
 ## Infrastructure APIs
 
 - [Arch Tools](https://archtools.dev/.well-known/x402) — 58 production API tools for AI agents. Web scraping, AI generation, crypto data, OCR, browser automation. Patent-pending agent auth. 15+ chains. ([GitHub](https://github.com/Deesmo/Arch-AI-Tools))
