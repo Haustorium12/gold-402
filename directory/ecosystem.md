@@ -36,6 +36,8 @@ Infrastructure, A2A protocols, multi-agent orchestration, and marketplace platfo
 - [ATXP](https://github.com/atxp-dev/atxp) — Agent identity and funding platform. One command gives an agent a USDC wallet, `@atxp.email` inbox, phone number, and 100+ paid tools. x402-compatible, $5 free credit, no KYC. ([Docs](https://docs.atxp.ai))
 - [Open Solid](https://opensolid.ai) — Agent wallet holding USDC on Base and Solana that pays x402 APIs from the agent's balance within a per-payment limit set by its human owner, alongside a US bank account, prepaid cards and payouts through Laso Finance. ([Docs](https://opensolid.ai/docs/paid-apis))
 
+- [Shinjuku Shield](https://github.com/ShinjukuStaition/shinjuku-shield) — Self-custody wallet and local MCP server that pays x402 v2 `exact` sellers on Solana in USDC from a shielded balance; Shinjuku pays the seller from its own account, so no on-chain transaction names the buyer's wallet. ([npm](https://www.npmjs.com/package/shinjuku-shield), [Agent guide](https://shinjukustaition.com/skill.md))
+
 ---
 
 ## Agent-to-Agent (A2A)
