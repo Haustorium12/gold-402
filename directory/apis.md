@@ -383,6 +383,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [StableEnrich](https://stableenrich.dev/.well-known/x402) — Google Maps, Places, Solar and Aerial View data served per call, 15 routes from $0.002 to $0.28 USDC on Base and Solana. Example: `GET /api/google-maps/solar/building-insights`.
 - [x402 Atlas Web Search](https://websearch.use.x402atlas.com/.well-known/x402) — Web search, bulk search, deep research and page-to-markdown reading for agents, $0.01–$0.108 USDC per call on Base, Solana, Polygon and Arbitrum. Example: `GET /search`.
 - [WebExtract](https://api.webextract.dev/.well-known/x402) — Web page to clean Markdown or fixed-schema JSON (product price, tables, article metadata), $0.002–$0.005 USDC per call via x402 v2 on Base, Polygon, Arbitrum, Optimism, Avalanche, World Chain and Monad. Example: `GET /v1/markdown?url=https://example.com`. ([Docs](https://webextract.dev/docs)) ([OpenAPI](https://api.webextract.dev/openapi.json)) ([llms.txt](https://webextract.dev/llms.txt))
+- [Master AI Labs Store](https://masterailabs.com/.well-known/x402) — 32 pay-per-call tools for agents, from website, DNS, SSL and e-mail domain checks to page reading, company look-up and weather, $0.01-$0.05 USDC on Base or Solana.
 
 ---
 - [Exa](https://api.exa.ai/search) — Exa's web search and page-contents endpoints sold per call over x402, $0.001–$0.007 USDC on Base, Solana and two other chains. Example: `POST /search`.
