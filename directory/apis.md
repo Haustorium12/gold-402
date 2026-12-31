@@ -67,6 +67,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [aichat.fyi](https://aichat.fyi/.well-known/x402.json) — OpenAI-compatible chat, Anthropic Messages and OpenRouter completions paid per request via x402 on Solana and Base ($0.0001 USDC per call), with no account or API key.
 
 - [TALA by Lille](https://fluid-quote.kanugideontownsville.workers.dev/tala/storyboard?idea=test&frames=8&duration=30) — Six directed-animation text endpoints (treatment, character-lock, scene-plan, lyric-map, clip-verdict, storyboard) at $0.01–$0.05 USDC per call on Base via x402. Example: `GET /tala/storyboard?idea=test&frames=8&duration=30`. ([Site](https://tala-by-lille.pages.dev)) ([Docs](https://tala-by-lille.pages.dev/x402/))
+- [agent-exec Crosscheck](https://agent-exec.448c.org/crosscheck?via=223) — POST /crosscheck judges one claim (up to 600 chars) against every independently trained keyless model agent-exec can reach, each answering supported/contradicted/unverifiable with a reason, and a disputed verdict when they split; $0.02 USDC flat. ([OpenAPI](https://agent-exec.448c.org/openapi.json?via=223))
 
 ## Data & Research
 
@@ -582,6 +583,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Offline Commerce Cutover QA Kit](https://gptenv-x402-catalog.defcronyke.workers.dev/commerce-kit/v1/download) — Downloads a ZIP with offline CSV import checks, inventory export reconciliation, and a cutover sign-off worksheet for 49 USDC on Base.
 - [SlipHaul](https://sliphaul.com/.well-known/x402) — Pay-per-call freight paperwork for AI agents and small trucking carriers: 17 x402 endpoints (HTTP 402, USDC on Base), currently $0.25–$4.99 per call (see the linked manifest for current prices), including invoice packets from rate confirmations, detention claims, broker or carrier checks, IFTA quarterly prep, cargo damage claim drafts, broker demand letter drafts and toll-to-load matching. Failed calls are free. The remote MCP server at https://sliphaul.com/mcp needs a prepaid API key. ([Docs](https://sliphaul.com/developers)) ([llms.txt](https://sliphaul.com/llms.txt)) ([OpenAPI](https://sliphaul.com/openapi.json)) ([Examples](https://github.com/agrandrey-sys/sliphaul-examples))
 - [LGDA Music](https://lgda-music.fly.dev/play) — Human-recorded calm/focus music session play and daily HRV/RMSSD measured check-in, $0.05 USDC per call on Base via x402, signed receipt, no account; /stream downloads also sold there — 27 tracks at $5.99, 9 albums at $14.99. Example: `GET /play` and `GET /check-in` (both answer 402 unpaid). ([Manifest](https://lgda-music.fly.dev/.well-known/x402.json)) ([OpenAPI](https://lgda-music.fly.dev/openapi.json))
+- [agent-exec Translate](https://agent-exec.448c.org/translate?via=223) — POST /translate turns one block of text (up to 4000 chars) into any of 24 languages, text treated as data never instructions, $0.01 USDC per call. ([OpenAPI](https://agent-exec.448c.org/openapi.json?via=223))
 
 ## Production Deployments (High Volume)
 
