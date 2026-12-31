@@ -115,6 +115,24 @@ CASES += [
     ),
 ]
 
+# THE HOST ENDS AT ? AND # TOO -- a query on a bare host used to be read as part of
+# the host name (so a code-host link stopped looking like one) or as a path.
+CASES += [
+    (
+        "code-host link with a query and no path is still a code host -- the service wins",
+        "Code at https://github.com?tab=repositories and the service runs at https://pay.example.com/api/quote\n",
+        "https://pay.example.com/api/quote",
+        3,
+    ),
+    (
+        "a query that holds a slash is not a route -- the entry line's route wins",
+        "Live at https://api.foo-x402.dev?next=/v1/quote\n",
+        "https://api.foo-x402.dev/v1/quote",
+        3,
+        "- [Foo](https://api.foo-x402.dev/v1/quote) — a line.",
+    ),
+]
+
 EXAMPLE_CASES = [
     (
         "#175 shape -- Example: line in the body wins over the entry line",

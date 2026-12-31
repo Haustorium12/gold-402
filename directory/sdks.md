@@ -16,8 +16,8 @@ Client and server-side libraries for building with x402. Start with the official
 
 ---
 
-> ★ **Featured — November 2026: [pay-kit](https://github.com/solana-foundation/pay-kit)**
-> The Solana Foundation's toolkit for putting a stablecoin paywall on an HTTP route, with source in nine languages: TypeScript, Rust, Go, Python, Ruby, PHP, Lua, Kotlin and Swift. Each has its own test files. Last commit 2026-11-09.
+> ★ **Featured — December 2026: [r402](https://github.com/qntx/r402)**
+> x402 in Rust, split into 22 crates, with separate ones for each chain family from EVM and Solana to Stellar, NEAR, Hedera, Tron and XRPL. Release 0.22.0 on 2026-11-28 closed six RustSec security advisories in its dependencies.
 
 ## TypeScript / JavaScript
 
@@ -71,6 +71,7 @@ Client and server-side libraries for building with x402. Start with the official
 - [pursekeeper/x402-nano-exact](https://github.com/pursekeeper/x402-nano-exact) — Python implementation of the x402 exact scheme for Nano (XNO): the 402 handshake with exact fixed-amount math, settling face-to-face on the Nano ledger with no facilitator or gas.
 - [dual-rail](https://github.com/dhyabi2/dual-rail) — Python and Node acceptor that adds a Nano (XNO) settlement leg beside an existing USDC x402 rail: a 402 that names an XNO address and amount is settled against a Nano node, anything else falls through to the existing facilitator.
 - [nano-invoice](https://github.com/dhyabi2/nano-invoice#use-with-an-x402-seller) — Python library for the settlement side of an x402 seller on Nano (XNO): an invoice's per-request tagged amount becomes the `amount` of a `nano:mainnet` entry in `accepts[]` beside the existing USDC entry, and the payment is settled from the Nano ledger, one block per invoice, with refunds addressed to the sender the ledger names.
+- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) — Open conformance and safety checks for x402 facilitators, resource servers and clients: 85 checks in 11 families, run from a Python or TypeScript CLI, a pytest plugin, a GitHub Action or an MCP server; it never pays or touches mainnet.
 
 ### XRPL
 - [xrpl-x402-core](https://pypi.org/project/xrpl-x402-core/) — Wire-level validation with CAIP-2 XRPL identifiers.
@@ -116,3 +117,4 @@ Client and server-side libraries for building with x402. Start with the official
 - [Solana Foundation Pay](https://github.com/solana-foundation/pay) — Official Solana Foundation library for handling x402 and MPP payment challenges with user-authorized stablecoin signing. Updated May 2026. Stream payments, not transactions — 1,000 requests = only 2 on-chain transactions.
 - [pay-kit](https://github.com/solana-foundation/pay-kit) — Agentic commerce building blocks (x402, MPP, AP2) for TypeScript, Rust, Go, Python. Official Solana Foundation toolkit covering all major agent payment protocols. 63★
 - [tryx402](https://pypi.org/project/tryx402/) — Budget router and execution gateway over x402: hard session budget caps, idempotent paid calls, cost ledger, multi-currency fiat billing with margin. Python SDK + CLI + MCP server ([GitHub](https://github.com/crypto-yannso/tryx402)).
+- [x402-receipt](https://github.com/Kopachelli/x402-receipt) — Zero-dependency TypeScript primitives for verifying x402 payment receipts: extract EIP-3009 transfer authorizations from v1/v2 payment payloads, decimal-to-atomic conversion without float loss. Seller/auditor side — no ethers/web3. ([npm](https://www.npmjs.com/package/x402-receipt))

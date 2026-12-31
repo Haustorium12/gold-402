@@ -4,9 +4,6 @@ Server-side integrations for accepting x402 payments, and agent frameworks with 
 
 ---
 
-> ★ **Featured — November 2026: [Agent Commerce Gateway](https://github.com/devlab-group/agent-commerce)**
-> A self-hosted gateway that puts x402 in front of an HTTP API you already run and serves it over HTTP or MCP, with funds going straight to your wallet. It ships a doctor command and an adversarial-payment test among 184 test files. Release 2.7.2 landed 2026-11-14.
-
 ## Node.js / TypeScript
 
 ### Multi-Framework
@@ -26,6 +23,7 @@ Server-side integrations for accepting x402 payments, and agent frameworks with 
 - [Zuplo x402](https://zuplo.com/blog/mcp-api-payments-with-x402) — API gateway with x402 paywalls. Add pay-per-request monetization to any API or MCP server. Sub-cent transaction fees on Base and Solana. ([Docs](https://zuplo.com/docs/articles/monetization))
 - [Agent Commerce Gateway](https://github.com/devlab-group/agent-commerce) — Self-hosted, non-custodial TypeScript gateway that puts x402 v2 payments in front of an existing HTTP API and serves it to agents over HTTP, MCP and A2A.
 - [Payzum x402](https://payzum.com/x402/) — Hosted no-code x402 proxy that puts a per-call USDC price on Base in front of an existing HTTP API, verifies payment through an external facilitator (currently Coinbase's) and forwards the paid call to the origin with its stored API credential. ([Docs](https://merchant.payzum.com/docs/agents/x402-overview))
+- [Radius Merchant Console](https://app.radiustech.xyz) — Console for configuring policies and x402 pricing for API endpoints, with a seller SDK that enforces the published policy. [Documentation](https://docs.radiustech.xyz/merchant-console).
 
 ---
 

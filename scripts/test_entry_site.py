@@ -72,6 +72,8 @@ SITE_CASES = [
     ("same workers.dev host is one site (Softbot)", "https://softbot-reader-mainnet.softbot.workers.dev/.well-known/x402", "https://softbot-reader-mainnet.softbot.workers.dev/v1/read", True),
     ("co.uk is a second-level suffix", "https://api.shop.co.uk/x", "https://other.co.uk/x", False),
     ("different domains are different sites", "https://live.example/x", "https://dead.example/x", False),
+    ("a query on a bare host is not part of the site", "https://api.foo.com?city=paris", "https://api.foo.com/v1/weather", True),
+    ("a fragment on a workers.dev host is not part of the site", "https://a.workers.dev#docs", "https://a.workers.dev/v1/x", True),
 ]
 
 GATE_CASES = [

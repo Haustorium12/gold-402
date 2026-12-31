@@ -4,9 +4,6 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 
 ---
 
-> ★ **Featured — November 2026: [Settlens payment-policy regression guide](https://settlens.com/blog/check-x402-payment-policy)**
-> How to test x402 payment terms before a release: change the price or the recipient and watch the decision flip, with curl and no wallet. Published 2026-10-15. We ran its approved case and a doubled price on 2026-11-18 and got pay, then do_not_pay.
-
 ## Quick Start Guides
 
 - [x402-starter-kit](https://github.com/dabit3/x402-starter-kit) — Widely-referenced x402 starter kit by Nader Dabit. Full end-to-end example for getting a payment-gated API running quickly. 181★
@@ -50,6 +47,7 @@ Tutorials, videos, articles, blog posts, and interactive learning tools for x402
 - [Agentic Economy Timeline](https://www.xpay.sh/resources/agentic-economy-timeline/) — Key milestones from early agent research to production x402 deployments.
 - [Agentic Payments Are Finally Useful](https://shorupan.hashnode.dev/agentic-payments-are-finally-useful-what-x402-means-for-founders-in-2026) — What x402 means for founders in 2026.
 - [James Bachini: Why x402 Is An Important Opportunity For Developers](https://www.linkedin.com/pulse/why-x402-important-opportunity-developers-james-bachini-fsjpe) — LinkedIn overview.
+- [Milysec](https://milysec.com/blog/how-x402-works-australia) — Explainer of the x402 version 2 payment flow, the PayAI facilitator, and AUD stablecoin settlement on Solana, with an Australian pay-per-call API as the worked example.
 
 ---
 

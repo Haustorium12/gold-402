@@ -191,6 +191,14 @@ def safe_open(req, timeout=PROBE_TIMEOUT):
     return _OPENER.open(req, timeout=timeout)
 
 
+def _without_www(netloc):
+    """Drop one leading `www.` label. Not str.lstrip("www."): that strips any run
+    of `w` and `.` characters, so `w402.ai` became `402.ai` and `www.wapi.dev`
+    became `api.dev` -- two different operators read as one listing."""
+    netloc = netloc.lower()
+    return netloc[4:] if netloc.startswith("www.") else netloc
+
+
 def check_already_listed(resource_url):
     """Return True if this exact endpoint URL is already in the curated
     directory (directory/*.md). Matches on host+path, not just host --
@@ -198,7 +206,7 @@ def check_already_listed(resource_url):
     """
     try:
         parsed = urllib.parse.urlparse(resource_url)
-        low_host = parsed.netloc.lower().lstrip("www.")
+        low_host = _without_www(parsed.netloc)
         low_path = parsed.path.lower().rstrip("/")
         md_url_re = re.compile(r"\((https?://[^)\s]+)\)")
         for name in os.listdir("directory"):
@@ -207,7 +215,7 @@ def check_already_listed(resource_url):
             with open(os.path.join("directory", name), "r", encoding="utf-8") as f:
                 for m in md_url_re.finditer(f.read()):
                     sp = urllib.parse.urlparse(m.group(1))
-                    if sp.netloc.lower().lstrip("www.") == low_host and \
+                    if _without_www(sp.netloc) == low_host and \
                        sp.path.lower().rstrip("/") == low_path:
                         return True, name
         return False, None
@@ -218,6 +226,13 @@ def check_already_listed(resource_url):
 def _one_request(url, method, body):
     """A single HTTP attempt. Returns (status, note); status is None if the
     request never completed."""
+    return _knock(url, method, body)[:2]
+
+
+def _knock(url, method, body):
+    """_one_request, plus the url that actually answered: safe_open follows
+    redirects, so that is the last hop, not necessarily `url`.
+    Returns (status, note, answered_at)."""
     req = urllib.request.Request(
         url,
         data=body if method == "POST" else None,
@@ -230,13 +245,14 @@ def _one_request(url, method, body):
     )
     try:
         resp = safe_open(req, timeout=PROBE_TIMEOUT)
-        return resp.getcode(), "2xx"
+        return resp.getcode(), "2xx", resp.geturl() or url
     except urllib.error.HTTPError as e:
-        return e.code, "http error"
+        # The error is raised by the hop that answered, so it carries that url.
+        return e.code, "http error", e.filename or url
     except urllib.error.URLError as e:
-        return None, str(e.reason)
+        return None, str(e.reason), url
     except Exception as e:
-        return None, str(e)
+        return None, str(e), url
 
 
 def probe_for_402(url, probe_body=b"{}"):
@@ -261,12 +277,27 @@ def probe_for_402(url, probe_body=b"{}"):
 
     Returns (status, note). status is an int code or None if neither attempt
     completed."""
-    status, note = _one_request(url, "POST", probe_body)
+    return probe_where(url, probe_body)[:2]
+
+
+def probe_where(url, probe_body=b"{}"):
+    """probe_for_402, plus the url that gave the final answer (after redirects).
+    Returns (status, note, answered_at)."""
+    status, note, at = _knock(url, "POST", probe_body)
     if status in (405, 404):
-        get_status, get_note = _one_request(url, "GET", None)
+        get_status, get_note, get_at = _knock(url, "GET", None)
         if get_status is not None:
-            return get_status, f"POST gave {status}, retried GET -- {get_note}"
-    return status, note
+            return get_status, f"POST gave {status}, retried GET -- {get_note}", get_at
+    return status, note, at
+
+
+def answered_off_site(answered_at, entry, mode):
+    """True when a service-mode knock was answered on a different site than the
+    entry line. The same-site check in main() looks at the url before it is
+    knocked; a redirect can still hand the knock to another operator's server,
+    and a 402 from there says nothing about the service being listed."""
+    return bool(mode == "service" and entry and answered_at
+                and not same_site(answered_at, entry))
 
 
 def looks_like_manifest(url):
@@ -498,7 +529,7 @@ def main():
             fail(f"{err}. A manifest at /.well-known/x402 must be valid JSON "
                  f"declaring the endpoints it sells.")
         print(f"[submit_check] manifest declares {len(doors)} resource(s)")
-        tried = []
+        tried, off_site = [], []
         if mode == "service" and entry:
             foreign = [r for r, _ in doors if not same_site(r, entry)]
             doors = [(r, sc) for r, sc in doors if same_site(r, entry)]
@@ -516,7 +547,7 @@ def main():
                 print(f"[submit_check] skipping {r} -- resolves to private/reserved IP ({ip_addr})")
                 continue
             print(f"[submit_check] knocking {r} for HTTP 402...")
-            code, note = probe_for_402(r, probe_body)
+            code, note, at = probe_where(r, probe_body)
             # A 400/422 on the empty probe is the route asking for a body. If the
             # manifest declared one, build it and knock once more. Nothing here can
             # turn a dead door into a pass: the second knock still has to say 402.
@@ -525,9 +556,13 @@ def main():
                 if built:
                     print(f"[submit_check] {r} wants a body -- retrying with one built "
                           f"from the manifest's input schema")
-                    code2, note2 = probe_for_402(r, built)
+                    code2, note2, at2 = probe_where(r, built)
                     if code2 is not None:
-                        code, note = code2, f"{code} on empty body, {note2} with schema body"
+                        code, note, at = code2, f"{code} on empty body, {note2} with schema body", at2
+            if code == 402 and answered_off_site(at, entry, mode):
+                tried.append(f"{r} -> 402 from {at}, after a redirect to another site")
+                off_site.append(at)
+                continue
             tried.append(f"{r} -> {code if code else note}")
             if code == 402:
                 ok(f"manifest at {url} declares {len(doors)} resource(s); "
@@ -538,6 +573,10 @@ def main():
             hint = (" A 400/422 means the route checked the request before the "
                     "402. Add an `Example: {...}` line to the PR body with values "
                     "the route accepts, and the gate will knock with it.")
+        if off_site:
+            review(f"manifest at {url}: the only 402 came from another site than the "
+                   f"line this PR adds ({site(entry)}), after a redirect ({detail}). "
+                   f"The gate only passes a 402 answered by the service being listed.")
         fail(f"manifest at {url} is readable, but none of the endpoints it declares "
              f"answered HTTP 402 ({detail}).{hint}")
 
@@ -550,7 +589,11 @@ def main():
     else:
         print(f"[submit_check] Probing {url} for HTTP 402...")
 
-    code, note = probe_for_402(url, probe_body)
+    code, note, at = probe_where(url, probe_body)
+    if code == 402 and answered_off_site(at, entry, mode):
+        review(f"{url} answered HTTP 402 only after a redirect to {at}, which is not on "
+               f"the same site as the line this PR adds ({site(entry)}). The gate only "
+               f"passes a 402 answered by the service being listed.")
     if code is None:
         if note and "timed out" in note.lower():
             fail(f"endpoint timed out after {PROBE_TIMEOUT}s -- "

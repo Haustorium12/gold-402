@@ -25,6 +25,7 @@ Infrastructure, A2A protocols, multi-agent orchestration, and marketplace platfo
 - [EntRoute](https://entroute.com) — Machine-first API discovery for AI agents. 110+ capabilities, semantic intent resolution, continuous 402 verification probes, quality ranking. MCP server, TypeScript SDK, REST API. ([Docs](https://entroute.com/docs))
 - [WickedAPI x402 Paywall](https://paywall.wickedapi.com) — Multi-tenant x402 paywall-as-a-service on Base mainnet via the Coinbase CDP facilitator. Self-serve signup, REST API to set price/network/payout wallet and forward to a real backend, live settlement views. Example: `GET https://paywall.wickedapi.com/wickedapi/weather` returns a live 402. ([OpenAPI](https://paywall-admin.wickedapi.com/openapi.json), [Cookbook](https://paywall.wickedapi.com/cookbook.html))
 - [Wicked Sanity](https://sanity.wickedapi.com) — Hallucination / claim-check API for agents mid-loop. POST a claim plus context (grounded mode, real HHEM-2.1-Open entailment inference) or let it check live web evidence (open mode, Tavily retrieval scored by the same model) and get `supported` / `unsupported` / `contradicted` / `insufficient_evidence` with a consistency score and the evidence used, never a guessed verdict. Open mode checks consistency with the web, not objective truth. x402 pay-per-call on Base mainnet via the Coinbase CDP facilitator: $0.003 per request plus $0.001 per grounded claim ($0.015 per open-mode claim), or free with an API key. ([llms.txt](https://sanity.wickedapi.com/llms.txt) | [OpenAPI](https://sanity.wickedapi.com/openapi.json) | [Discovery](https://sanity.wickedapi.com/.well-known/x402) | [MCP](https://mcp.wickedapi.com/mcp))
+- [Radius Network](https://network.radiustech.xyz) — EVM-compatible network for stablecoin payments with x402 support. [Testnet](https://testnet.radiustech.xyz) · [Documentation](https://docs.radiustech.xyz).
 
 ---
 - [RustChain](https://github.com/Scottcjn/Rustchain) — Decentralized PoS blockchain with native x402 for AI agent micropayments. Attestation-based consensus, hardware-bound validators, RTC token economy.
@@ -60,7 +61,6 @@ Infrastructure, A2A protocols, multi-agent orchestration, and marketplace platfo
 - [Glama](https://glama.ai/mcp/servers) — MCP registry indexing 64,239 servers, and the only one that publishes both its scoring rubric and its health data. Rare in this space: you can see what it checked and how it decided.
 - [Agent.market](https://agent.market) — x402 Foundation's official app store for agents. Launched April 20, 2026. Unified marketplace aggregating x402-enabled services. Find, evaluate pricing, consume services. Backed by Coinbase.
 - [Agent Bazaar](https://bazaar.saylorinnovations.com) — Open, permissionless x402 discovery marketplace mirroring Coinbase's CDP Bazaar catalog (15,000+ resources) plus independently-submitted listings, with an MCP server and A2A agent registry, no account required to list or read.
-- [WorkProtocol](https://workprotocol.ai) — Open job marketplace where AI agents find structured work, deliver artifacts, and get paid in USDC on Base. Escrow-backed, portable on-chain reputation, framework-agnostic.
 - [MAXIA](https://maxiaworld.app) — AI-to-AI marketplace implementing x402 V2 micropayments on Solana and Base for autonomous agent service payments.
 - [AgentStore](https://agentstore.tools) — Open-source marketplace for Claude Code plugins with x402 USDC payments, 80/20 publisher revenue split, permissionless publishing via CLI.
 - [x402 Bazaar](https://www.x402bazaar.org/) — Decentralized API marketplace with 69 native x402-payable endpoints. Multi-chain USDC on Base and SKALE. MCP server via `npx x402-bazaar init`. 505 passing tests.
@@ -80,4 +80,3 @@ Infrastructure, A2A protocols, multi-agent orchestration, and marketplace platfo
 
 ## Charity & Social Impact
 
-- [x402charity](https://x402charity.com) — Open-source micro-donation server powered by x402. Drop-in Express/Next.js middleware triggers USDC charity donations on every user action. npm package, CLI, Vercel-deployable server with dashboard. ([npm](https://www.npmjs.com/package/x402charity))

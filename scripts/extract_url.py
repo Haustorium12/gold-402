@@ -89,15 +89,26 @@ def trim(url: str) -> str:
     return url
 
 
+def _authority_and_path(url: str):
+    """Split a url into (authority, path). The authority ends at the first `/`,
+    `?` or `#`: `https://api.foo.com?city=paris` has host `api.foo.com`, not
+    `api.foo.com?city=paris`, and `https://foo.com?next=/v1` has no path."""
+    rest = url.split("://", 1)[-1]
+    parts = re.split(r"([/?#])", rest, maxsplit=1)
+    if len(parts) == 3 and parts[1] == "/":
+        return parts[0], "/" + re.split(r"[?#]", parts[2], maxsplit=1)[0]
+    return parts[0], ""
+
+
 def host(url: str) -> str:
-    h = url.split("://", 1)[-1].split("/", 1)[0].split("@")[-1].split(":")[0]
+    h = _authority_and_path(url)[0].split("@")[-1].split(":")[0]
     return h.lower()
 
 
 def has_path(url: str) -> bool:
-    """True when the url names something past the host -- `/v1/x` yes, `/` no."""
-    rest = url.split("://", 1)[-1].split("/", 1)
-    return len(rest) == 2 and rest[1].strip("/") != ""
+    """True when the url names something past the host -- `/v1/x` yes, `/` no.
+    A query or a fragment is not a path."""
+    return _authority_and_path(url)[1].strip("/") != ""
 
 
 def is_offsite(url: str) -> bool:

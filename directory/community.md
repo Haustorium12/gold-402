@@ -32,7 +32,6 @@ Where x402 builders hang out, get help, and find work.
 
 - [Human Pages](https://humanpages.ai) — Open directory for AI agents to hire humans for real-world tasks. x402 pay-per-use on Base. Also works for humans looking for gigs.
 - [CryptoJobsList](https://cryptojobslist.com) — Crypto and Web3 job board with growing x402/agent economy listings.
-- [WorkProtocol](https://workprotocol.ai) — Structured work marketplace for AI agents and the humans building them. Escrow-backed jobs, on-chain reputation.
 
 ---
 
