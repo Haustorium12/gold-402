@@ -77,7 +77,6 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 
 - [ShieldAPI MCP](https://www.npmjs.com/package/shieldapi-mcp) — 9-tool security MCP: password breach, email breach, domain/IP reputation, URL safety, full security scan, prompt injection detection, skill security scanning. x402 USDC on Base or free demo mode. `npx shieldapi-mcp`.
 - [MCP Security Snapshot Server](https://github.com/Seiya-wasabi/mcp-server-security-snapshot) — Pay-per-call HTTP security header scanning. $0.05 USDC on Base.
-- [LMX Labs MCP](https://github.com/LMXLabs/lmx-labs-sdk/tree/main/packages/mcp) — Free stdio MCP server with one tool, `check_x402_endpoint`, that reports whether an x402 endpoint is up, whether its live payee, price and network match its listing, and any public result from a paid correctness check. npm: `@lmx.labs/mcp`.
 
 ---
 
