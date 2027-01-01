@@ -72,6 +72,7 @@ x402-enabled MCP servers. AI agents (Claude, Cursor, any MCP client) can call th
 
 ---
 - [CoinGecko Long-Tail Agent](https://coingecko-longtail-agent.yan8925298.workers.dev/.well-known/x402) — Solana long-tail token due-diligence, 3-tier Jupiter exit-liquidity simulation, and multi-token comparison MCP server powered by CoinGecko API with Solana USDC x402 v2 settlement.
+- [AgentGuard Alpha402 MCP](https://api.windleaf.eu.cc/.well-known/x402) — Remote streamable-HTTP MCP server and x402 v2 API with two free risk tools (`ev_audit`, `hwm_risk_check`) and two paid intelligence tools (`token_safety_check` via GoPlus and DexScreener, `live_prediction_spreads` from Polymarket) at $0.01 USDC on Base or $0.01 USDT on BSC per call. ([MCP](https://api.windleaf.eu.cc/mcp)) ([GitHub](https://github.com/cjc-0/alpha402-agent))
 
 ## Security
 
