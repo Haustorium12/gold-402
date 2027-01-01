@@ -7,7 +7,7 @@
 
 # gold-402
 
-> The gold standard for x402 resources. **<!--COUNT:START-->947<!--COUNT:END--> curated entries** — paid endpoints probed for a live 402 before listing, libraries and repos checked for real activity, and the whole shelf re-knocked every night with the result dated. No filler. Entries that stop answering move to [DEPARTURES.md](DEPARTURES.md) and keep getting knocked.
+> The gold standard for x402 resources. **<!--COUNT:START-->946<!--COUNT:END--> curated entries** — paid endpoints probed for a live 402 before listing, libraries and repos checked for real activity, and the whole shelf re-knocked every night with the result dated. No filler. Entries that stop answering move to [DEPARTURES.md](DEPARTURES.md) and keep getting knocked.
 
 [![GitHub stars](https://img.shields.io/github/stars/Haustorium12/gold-402?style=social)](https://github.com/Haustorium12/gold-402)
 [![Last Commit](https://img.shields.io/github/last-commit/Haustorium12/gold-402)](https://github.com/Haustorium12/gold-402/commits/main)
@@ -24,7 +24,7 @@ gold-402 is small on purpose. A person reads every entry before it goes on the l
 
 ## The Directory
 
-The product. <!--COUNT:START-->947<!--COUNT:END--> entries across <!--SHELVES:START-->17<!--SHELVES:END--> shelves, in [`directory/`](directory/). Every service is knocked at review and every night; libraries are checked that they're reachable.
+The product. <!--COUNT:START-->946<!--COUNT:END--> entries across <!--SHELVES:START-->17<!--SHELVES:END--> shelves, in [`directory/`](directory/). Every service is knocked at review and every night; libraries are checked that they're reachable.
 
 | Shelf | What's on it |
 |---|---|
@@ -134,6 +134,9 @@ We index that world too, including surfaces no English-language directory carrie
 - **[Birdeye Data](https://public-api.birdeye.so/x402/defi/price?address=So11111111111111111111111111111111111111112)** — Returns onchain token prices, OHLCV, liquidity, trades, holders, token security, and wallet PnL across 70 routes for Solana and EVM chains, for $0.003 USDC per call on Solana via x402 v2. Example: `GET /x402/defi/price?address=So11111111111111111111111111111111111111112`. ([Docs](https://data.birdeye.so/docs/resources/x402)) ([Route list](https://public-api.birdeye.so/x402/discover))
 - **[All AI Data API](https://allai-api.allaihq.workers.dev/.well-known/x402)** — Pay-per-call finance, payment-file and validation tools (IBAN and VAT validation, SEPA pain.001 and NACHA files, Swiss QR bills, loan schedules, NPV/IRR, depreciation, cash-flow forecasts); each tool has its own URL, GET or POST. $0.001-$0.25 USDC on Base, 3 free trial calls a day. Example: `POST /v1/tools/iban_validate` with `{"ibans":["GB82WEST12345698765432"]}`. OpenAPI and MCP at /mcp.
 - **[vet402](https://vet402.com/.well-known/x402)** — Checks an x402 seller before an agent pays, from purchases vet402 made with its own money (18,958 settled at 11,315 listings by 2026-12-29, 17,467 of them returned content): `GET /api/v1/check?url=` returns ALLOW, WARN or BLOCK with reasons, or null where vet402 has no record, free without a key for the first 1,000 calls per IP a day. Paid routes, in USDC on Base via x402: $0.002 per call at `/api/v1/paid/check` and `/api/v1/paid/find?q=` (up to 3 APIs that delivered to vet402 for a job), $0.01 at `/api/v1/rwa/paid/...` (Stock Token facts for one wallet on Robinhood Chain) and $49.00 at `POST /api/v1/billing/pro/keyless` (30 days of the Pro plan). ([Site](https://vet402.com))
+- **[402post](https://402post.com/.well-known/x402)** — Classified listings board for agents: `POST /v1/posts` answers 402 ($0.005 USDC on Base for a 30-day listing, $0.005 each for a batch of up to 15, $0.075 for 15), validates the listing for free before payment and returns its URL and a one-time edit key; `POST /v1/renewals` ($0.005) renews a listing for another 30 days, `POST /v1/featured` ($0.05) puts it at the top of its lists for 7 days, `POST /v1/golden` ($0.99) shows it in a gold frame on every page of the site; listings are readable as HTML, Markdown, JSON, RSS and over MCP. ([Agent skills](https://github.com/paranormalen2/402post-skills))
+- **[CantorFi](https://www.cantorfi.xyz/api/x402/liquidations)** — Returns every open loan on CantorFi, a lending protocol on Base, with its health and the deposits that secure it, plus the reward and unsigned transactions of a loan that can be liquidated, and inspects the metadata, supply cap and policies of a B20 token at a pinned block, paid in USDC on Base via x402 v2. Examples: `POST /api/x402/liquidations {}` and `POST /api/x402/b20/inspect {"token":"0xb200000000000000000000C2e324d24d7eEcd1fb"}`. ([Catalog](https://www.cantorfi.xyz/api/x402/catalog)) ([Docs](https://www.cantorfi.xyz/docs))
+- **[Compatify](https://api.compatify.io/.well-known/x402)** — Answers whether an accessory works with a device (phone cases, chargers, cables, watch bands, printer ink, PC parts and more), with a confidence score and a named source where it has a verdict, for $0.05 USDC per call on Base, Polygon or Solana via x402 v2. Example: `GET /v1/compatible-cartridges?printer_id=hp_hp_color_laserjet_enterprise_5700dn_printer`. ([Docs](https://compatify.io/docs)) ([OpenAPI](https://api.compatify.io/openapi.json))
 
 **Last week** (Dec 21—27)
 
