@@ -72,6 +72,7 @@ Client and server-side libraries for building with x402. Start with the official
 - [dual-rail](https://github.com/dhyabi2/dual-rail) — Python and Node acceptor that adds a Nano (XNO) settlement leg beside an existing USDC x402 rail: a 402 that names an XNO address and amount is settled against a Nano node, anything else falls through to the existing facilitator.
 - [nano-invoice](https://github.com/dhyabi2/nano-invoice#use-with-an-x402-seller) — Python library for the settlement side of an x402 seller on Nano (XNO): an invoice's per-request tagged amount becomes the `amount` of a `nano:mainnet` entry in `accepts[]` beside the existing USDC entry, and the payment is settled from the Nano ledger, one block per invoice, with refunds addressed to the sender the ledger names.
 - [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) — Open conformance and safety checks for x402 facilitators, resource servers and clients: 85 checks in 11 families, run from a Python or TypeScript CLI, a pytest plugin, a GitHub Action or an MCP server; it never pays or touches mainnet.
+- [mcp-x402-pack1](https://github.com/rogzd7dev/mcp-x402-pack1) — Offline-first Python prototype MCP server that gates tool calls behind x402-style payment headers with mock payment verification and no real on-chain settlement, not intended for production (MIT).
 
 ### XRPL
 - [xrpl-x402-core](https://pypi.org/project/xrpl-x402-core/) — Wire-level validation with CAIP-2 XRPL identifiers.
