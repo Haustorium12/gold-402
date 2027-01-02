@@ -71,6 +71,7 @@ Infrastructure, A2A protocols, multi-agent orchestration, and marketplace platfo
 - [Agent Wallet Index](https://agentwalletindex.fyi) — Index of agent wallets and payment rails, including x402 wallets, with source-linked facts and a REST API and MCP endpoint.
 - [SatBotly](https://satbotly.com/apis) — Free, source-checked directory of what AI agents can pay for on their own: x402, L402 and MPP pay-per-call APIs priced from their unpaid HTTP 402 challenge (nothing is paid to read a price), plus agent wallets, payment services and MCP servers. ([llms.txt](https://satbotly.com/llms.txt))
 - [YourAITools](https://api.youraitools.co/.well-known/x402) — 25+ pay-per-call agent tools on api.youraitools.co, such as WebRead (web page to clean text), InjectScan (prompt-injection scan), PayGuard (payee address risk), TokenVerdict (token risk), FXRate and CryptoPrice. Each answers HTTP 402 and takes USDC on Base, with Polygon, Arbitrum and Solana on most routes, and has its own manifest, OpenAPI and remote MCP endpoint. ([OpenAPI](https://api.youraitools.co/openapi.json), [Status](https://youraitools.co/status/feed.json))
+- [AgentNuma](https://agentnuma.com) — AI agent directory and marketplace with x402 support; publishes an open AGNM-on-Solana x402 payment scheme (non-custodial).
 
 ## Notable Implementations
 
