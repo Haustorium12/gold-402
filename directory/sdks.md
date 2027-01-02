@@ -30,6 +30,7 @@ Client and server-side libraries for building with x402. Start with the official
 ### HTTP Clients
 - [cipher-x402-client](https://github.com/cryptomotifs/cipher-x402-client) — Lightweight TS/JS x402 v2 client. Zero runtime deps, native fetch, ESM + CJS dual build. 34 tests, 89% coverage. Node 18+ / browsers. Optional `ethers` peer dep for signing.
 - [x402-got](https://www.npmjs.com/package/x402-got) — Got HTTP client integration for x402.
+- [@lmx.labs/sdk](https://github.com/LMXLabs/lmx-labs-sdk) — MIT wrapper for the fetch an x402 client pays with: looks up each endpoint with LMX Labs before payment, warns or blocks on a payee mismatch or failed check, and keeps local per-call, per-seller and daily spend caps. Also available as a free MCP server, `@lmx.labs/mcp`.
 
 ### AI Agent SDKs
 - [x402-mcp](https://www.npmjs.com/package/x402-mcp) — Vercel's library for adding x402 paywalls to MCP servers via the AI SDK. The `paidTool` primitive — declare a price on any MCP tool, require payment before execution. ([Blog](https://vercel.com/blog/introducing-x402-mcp-open-protocol-payments-for-mcp-tools))
